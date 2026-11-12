@@ -179,7 +179,7 @@ def build_all(out_dir: Path = PROCESSED) -> dict[str, pd.DataFrame]:
         "state_profile": state_profile(),
     }
     for name, df in tables.items():
-        df.to_csv(out_dir / f"{name}.csv", index=False)
+        df.to_csv(out_dir / f"{name}.csv", index=False, lineterminator="\n")
     return tables
 
 

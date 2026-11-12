@@ -182,7 +182,7 @@ def export(out: Path = OUT) -> dict[str, pd.DataFrame]:
         "fact_cpi": fact_cpi(states),
     }
     for name, df in tables.items():
-        df.to_csv(out / f"{name}.csv", index=False, date_format="%Y-%m-%d")
+        df.to_csv(out / f"{name}.csv", index=False, date_format="%Y-%m-%d", lineterminator="\n")
     return tables
 
 
