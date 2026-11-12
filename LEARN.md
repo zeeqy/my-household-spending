@@ -66,7 +66,7 @@ It takes official DOSM data on household income, spending and prices and answers
 
 ## 6. Resume bullets
 - **[data]** Analysed 10 official DOSM datasets (household income, 50k+ monthly CPI records, 156 districts) in Python to show that KL's real median household income fell 5.2% from 2019 to 2024 while the national median rose 9.3%.
-- **[data / BI]** Designed a Power BI star schema (4 facts, 4 dimensions), 30+ DAX measures and row-level security by state, and published a Streamlit dashboard answering 4 cost-of-living questions for Malaysian households.
+- **[data / BI]** Designed a Power BI star schema (4 facts, 4 dimensions), 40 DAX measures and row-level security by state, and published a Streamlit dashboard answering 4 cost-of-living questions for Malaysian households.
 - **[data / fintech]** Built a transparent district scoring model for fintech go-to-market. It ranked 156 districts, put 18 of the top 20 in Sabah and Sarawak, and held up under 3 alternative weightings.
 - **[SWE]** Built a tested Python pipeline (uv, pytest with 16 tests, ruff, GitHub Actions) that caches source data, catches district names that changed between survey years, and checksums a hand-transcribed report table.
 
