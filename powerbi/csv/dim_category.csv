@@ -1,0 +1,15 @@
+category_key,category_name,is_essential,level,sort_order
+01,Food & Beverages,True,Division,1
+02,Alcohol & Tobacco,False,Division,2
+03,Clothing & Footwear,False,Division,3
+04,Housing & Utilities,True,Division,4
+05,Furnishings & Household,False,Division,5
+06,Health,True,Division,6
+07,Transport,True,Division,7
+08,Information & Communication,False,Division,8
+09,Recreation & Culture,False,Division,9
+10,Education,False,Division,10
+11,Restaurants & Accommodation,False,Division,11
+12,Insurance & Financial,False,Division,12
+13,Personal Care & Misc,False,Division,13
+overall,Overall,False,Total,99

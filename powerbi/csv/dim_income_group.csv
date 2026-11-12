@@ -1,0 +1,4 @@
+income_group,description,sort_order
+B40,Bottom 40%,1
+M40,Middle 40%,2
+T20,Top 20%,3

@@ -123,8 +123,26 @@ def expenditure_by_group() -> pd.DataFrame:
     return grp[["year", "income_group", "division", "division_name", "rm_per_month", "share"]]
 
 
+# District names spelled differently between HIES 2022 and 2024 -> one canonical name
+DISTRICT_ALIASES: dict[tuple[str, str], str] = {
+    ("Perak", "Larut & Matang"): "Larut Dan Matang",
+    ("Pulau Pinang", "S.P. Selatan"): "Seberang Perai Selatan",
+    ("Pulau Pinang", "S.P.Tengah"): "Seberang Perai Tengah",
+    ("Pulau Pinang", "S.P.Utara"): "Seberang Perai Utara",
+    ("Sarawak", "Lubok antu"): "Lubok Antu",
+    ("Terengganu", "Hulu"): "Hulu Terengganu",
+}
+
+
+def harmonise_districts(df: pd.DataFrame) -> pd.DataFrame:
+    keys = list(zip(df["state"], df["district"], strict=True))
+    df = df.copy()
+    df["district"] = [DISTRICT_ALIASES.get(k, k[1]) for k in keys]
+    return df
+
+
 def district() -> pd.DataFrame:
-    df = fetch("hies_district")
+    df = harmonise_districts(fetch("hies_district"))
     df["year"] = _year(df["date"])
     return df.drop(columns="date")
 

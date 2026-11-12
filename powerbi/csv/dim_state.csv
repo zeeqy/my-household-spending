@@ -1,0 +1,18 @@
+state_key,state,region,population,households,internet_access_pct,is_national
+1,Johor,Southern,4184400,1130600,99.0,False
+2,Kedah,Northern,2217100,565900,96.7,False
+3,Kelantan,East Coast,1887900,390500,95.4,False
+4,Melaka,Southern,1046700,303600,97.3,False
+5,Negeri Sembilan,Southern,1239500,353200,97.0,False
+6,Pahang,East Coast,1667700,442400,96.1,False
+7,Perak,Northern,2569400,718500,96.1,False
+8,Perlis,Northern,296800,94900,96.9,False
+9,Pulau Pinang,Northern,1800500,545100,99.7,False
+10,Sabah,East Malaysia,3742000,806300,91.6,False
+11,Sarawak,East Malaysia,2517500,656300,91.7,False
+12,Selangor,Central,7362700,2073199,99.6,False
+13,Terengganu,East Coast,1231500,315500,95.4,False
+14,W.P. Kuala Lumpur,Central,2067500,647100,100.0,False
+15,W.P. Labuan,East Malaysia,100800,26700,99.8,False
+16,W.P. Putrajaya,Central,120300,34800,100.0,False
+17,Malaysia,National,34052300,9104599,,True
