@@ -56,7 +56,9 @@ REGION: dict[str, str] = {
 }
 
 # National income deciles -> income groups (DOSM definition: B40 = bottom 4 deciles)
-DECILE_GROUP = {f"d{i:02d}": ("B40" if i <= 4 else "M40" if i <= 8 else "T20") for i in range(1, 11)}
+DECILE_GROUP = {
+    f"d{i:02d}": ("B40" if i <= 4 else "M40" if i <= 8 else "T20") for i in range(1, 11)
+}
 
 # Survey years used for real-income comparison (2020 was a COVID special estimate; excluded)
 INCOME_YEARS = [2016, 2019, 2022, 2024]

@@ -64,10 +64,9 @@ def inflation_pain(
     """
     infl = inflation_since(cpi_monthly, start)
     infl = infl[(infl["basket"] == "Low-income (<RM3k)") & (infl["division"] != "overall")]
-    share = exp[exp["income_group"] == group][["division", "share", "rm_per_month"]]
+    share = exp[exp["income_group"] == group][["division", "share"]]
     df = infl.merge(share, on="division")
     df["contribution_pp"] = df["share"] * df["change_pct"]
-    df["extra_rm_per_month"] = df["rm_per_month"] * df["change_pct"] / 100
     total = df["contribution_pp"].sum()
     df["pct_of_increase"] = df["contribution_pp"] / total * 100
     return df.sort_values("contribution_pp", ascending=False)
