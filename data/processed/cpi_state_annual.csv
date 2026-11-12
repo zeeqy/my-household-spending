@@ -1,0 +1,4229 @@
+state,division,year,index,division_name
+Johor,01,2010,99.99,Food & Beverages
+Johor,01,2011,105.3,Food & Beverages
+Johor,01,2012,108.63,Food & Beverages
+Johor,01,2013,112.95,Food & Beverages
+Johor,01,2014,116.89,Food & Beverages
+Johor,01,2015,122.33,Food & Beverages
+Johor,01,2016,128.31,Food & Beverages
+Johor,01,2017,134.22,Food & Beverages
+Johor,01,2018,136.48,Food & Beverages
+Johor,01,2019,139.08,Food & Beverages
+Johor,01,2020,141.19,Food & Beverages
+Johor,01,2021,143.75,Food & Beverages
+Johor,01,2022,152.58,Food & Beverages
+Johor,01,2023,159.17,Food & Beverages
+Johor,01,2024,161.93,Food & Beverages
+Johor,01,2025,165.78,Food & Beverages
+Johor,02,2010,100.0,Alcohol & Tobacco
+Johor,02,2011,104.83,Alcohol & Tobacco
+Johor,02,2012,105.36,Alcohol & Tobacco
+Johor,02,2013,111.89,Alcohol & Tobacco
+Johor,02,2014,125.29,Alcohol & Tobacco
+Johor,02,2015,142.75,Alcohol & Tobacco
+Johor,02,2016,167.72,Alcohol & Tobacco
+Johor,02,2017,168.02,Alcohol & Tobacco
+Johor,02,2018,168.09,Alcohol & Tobacco
+Johor,02,2019,171.17,Alcohol & Tobacco
+Johor,02,2020,171.94,Alcohol & Tobacco
+Johor,02,2021,172.44,Alcohol & Tobacco
+Johor,02,2022,173.65,Alcohol & Tobacco
+Johor,02,2023,174.78,Alcohol & Tobacco
+Johor,02,2024,175.74,Alcohol & Tobacco
+Johor,02,2025,178.21,Alcohol & Tobacco
+Johor,03,2010,99.98,Clothing & Footwear
+Johor,03,2011,98.63,Clothing & Footwear
+Johor,03,2012,97.92,Clothing & Footwear
+Johor,03,2013,97.57,Clothing & Footwear
+Johor,03,2014,97.67,Clothing & Footwear
+Johor,03,2015,98.86,Clothing & Footwear
+Johor,03,2016,98.81,Clothing & Footwear
+Johor,03,2017,99.93,Clothing & Footwear
+Johor,03,2018,98.46,Clothing & Footwear
+Johor,03,2019,96.5,Clothing & Footwear
+Johor,03,2020,95.49,Clothing & Footwear
+Johor,03,2021,95.19,Clothing & Footwear
+Johor,03,2022,95.63,Clothing & Footwear
+Johor,03,2023,96.36,Clothing & Footwear
+Johor,03,2024,97.72,Clothing & Footwear
+Johor,03,2025,98.62,Clothing & Footwear
+Johor,04,2010,99.98,Housing & Utilities
+Johor,04,2011,101.65,Housing & Utilities
+Johor,04,2012,103.02,Housing & Utilities
+Johor,04,2013,104.62,Housing & Utilities
+Johor,04,2014,108.14,Housing & Utilities
+Johor,04,2015,111.98,Housing & Utilities
+Johor,04,2016,115.93,Housing & Utilities
+Johor,04,2017,118.41,Housing & Utilities
+Johor,04,2018,120.44,Housing & Utilities
+Johor,04,2019,122.68,Housing & Utilities
+Johor,04,2020,120.54,Housing & Utilities
+Johor,04,2021,122.39,Housing & Utilities
+Johor,04,2022,123.96,Housing & Utilities
+Johor,04,2023,126.15,Housing & Utilities
+Johor,04,2024,130.05,Housing & Utilities
+Johor,04,2025,132.76,Housing & Utilities
+Johor,05,2010,99.98,Furnishings & Household
+Johor,05,2011,101.71,Furnishings & Household
+Johor,05,2012,104.22,Furnishings & Household
+Johor,05,2013,105.71,Furnishings & Household
+Johor,05,2014,107.31,Furnishings & Household
+Johor,05,2015,109.98,Furnishings & Household
+Johor,05,2016,112.06,Furnishings & Household
+Johor,05,2017,114.42,Furnishings & Household
+Johor,05,2018,114.59,Furnishings & Household
+Johor,05,2019,115.96,Furnishings & Household
+Johor,05,2020,115.84,Furnishings & Household
+Johor,05,2021,116.38,Furnishings & Household
+Johor,05,2022,121.21,Furnishings & Household
+Johor,05,2023,125.48,Furnishings & Household
+Johor,05,2024,126.72,Furnishings & Household
+Johor,05,2025,128.13,Furnishings & Household
+Johor,06,2010,99.99,Health
+Johor,06,2011,101.89,Health
+Johor,06,2012,104.2,Health
+Johor,06,2013,106.87,Health
+Johor,06,2014,111.04,Health
+Johor,06,2015,117.81,Health
+Johor,06,2016,123.39,Health
+Johor,06,2017,127.57,Health
+Johor,06,2018,127.52,Health
+Johor,06,2019,128.18,Health
+Johor,06,2020,129.71,Health
+Johor,06,2021,129.88,Health
+Johor,06,2022,130.15,Health
+Johor,06,2023,134.58,Health
+Johor,06,2024,136.91,Health
+Johor,06,2025,140.48,Health
+Johor,07,2010,100.01,Transport
+Johor,07,2011,104.41,Transport
+Johor,07,2012,105.42,Transport
+Johor,07,2013,107.98,Transport
+Johor,07,2014,113.98,Transport
+Johor,07,2015,108.41,Transport
+Johor,07,2016,102.88,Transport
+Johor,07,2017,117.2,Transport
+Johor,07,2018,119.13,Transport
+Johor,07,2019,115.36,Transport
+Johor,07,2020,102.39,Transport
+Johor,07,2021,113.89,Transport
+Johor,07,2022,119.98,Transport
+Johor,07,2023,120.82,Transport
+Johor,07,2024,122.61,Transport
+Johor,07,2025,123.73,Transport
+Johor,08,2010,99.99,Information & Communication
+Johor,08,2011,99.66,Information & Communication
+Johor,08,2012,99.27,Information & Communication
+Johor,08,2013,98.79,Information & Communication
+Johor,08,2014,98.23,Information & Communication
+Johor,08,2015,100.26,Information & Communication
+Johor,08,2016,98.32,Information & Communication
+Johor,08,2017,98.11,Information & Communication
+Johor,08,2018,96.64,Information & Communication
+Johor,08,2019,97.0,Information & Communication
+Johor,08,2020,97.9,Information & Communication
+Johor,08,2021,97.99,Information & Communication
+Johor,08,2022,98.0,Information & Communication
+Johor,08,2023,95.01,Information & Communication
+Johor,08,2024,93.78,Information & Communication
+Johor,08,2025,90.39,Information & Communication
+Johor,09,2010,100.0,Recreation & Culture
+Johor,09,2011,103.52,Recreation & Culture
+Johor,09,2012,106.22,Recreation & Culture
+Johor,09,2013,106.38,Recreation & Culture
+Johor,09,2014,108.37,Recreation & Culture
+Johor,09,2015,109.98,Recreation & Culture
+Johor,09,2016,112.06,Recreation & Culture
+Johor,09,2017,113.93,Recreation & Culture
+Johor,09,2018,113.47,Recreation & Culture
+Johor,09,2019,114.88,Recreation & Culture
+Johor,09,2020,116.35,Recreation & Culture
+Johor,09,2021,116.61,Recreation & Culture
+Johor,09,2022,119.48,Recreation & Culture
+Johor,09,2023,121.59,Recreation & Culture
+Johor,09,2024,122.31,Recreation & Culture
+Johor,09,2025,123.98,Recreation & Culture
+Johor,10,2010,100.0,Education
+Johor,10,2011,101.72,Education
+Johor,10,2012,104.37,Education
+Johor,10,2013,107.69,Education
+Johor,10,2014,110.04,Education
+Johor,10,2015,114.63,Education
+Johor,10,2016,118.89,Education
+Johor,10,2017,122.07,Education
+Johor,10,2018,124.12,Education
+Johor,10,2019,126.16,Education
+Johor,10,2020,127.28,Education
+Johor,10,2021,126.56,Education
+Johor,10,2022,127.15,Education
+Johor,10,2023,136.16,Education
+Johor,10,2024,139.66,Education
+Johor,10,2025,148.26,Education
+Johor,11,2010,99.99,Restaurants & Accommodation
+Johor,11,2011,104.58,Restaurants & Accommodation
+Johor,11,2012,107.52,Restaurants & Accommodation
+Johor,11,2013,109.51,Restaurants & Accommodation
+Johor,11,2014,114.29,Restaurants & Accommodation
+Johor,11,2015,119.27,Restaurants & Accommodation
+Johor,11,2016,123.82,Restaurants & Accommodation
+Johor,11,2017,127.24,Restaurants & Accommodation
+Johor,11,2018,130.43,Restaurants & Accommodation
+Johor,11,2019,133.02,Restaurants & Accommodation
+Johor,11,2020,134.22,Restaurants & Accommodation
+Johor,11,2021,134.26,Restaurants & Accommodation
+Johor,11,2022,140.78,Restaurants & Accommodation
+Johor,11,2023,149.02,Restaurants & Accommodation
+Johor,11,2024,152.37,Restaurants & Accommodation
+Johor,11,2025,157.06,Restaurants & Accommodation
+Johor,12,2010,100.0,Insurance & Financial
+Johor,12,2011,100.85,Insurance & Financial
+Johor,12,2012,106.92,Insurance & Financial
+Johor,12,2013,110.78,Insurance & Financial
+Johor,12,2014,115.46,Insurance & Financial
+Johor,12,2015,122.27,Insurance & Financial
+Johor,12,2016,124.2,Insurance & Financial
+Johor,12,2017,124.26,Insurance & Financial
+Johor,12,2018,120.68,Insurance & Financial
+Johor,12,2019,118.1,Insurance & Financial
+Johor,12,2020,118.1,Insurance & Financial
+Johor,12,2021,118.1,Insurance & Financial
+Johor,12,2022,118.8,Insurance & Financial
+Johor,12,2023,119.3,Insurance & Financial
+Johor,12,2024,119.3,Insurance & Financial
+Johor,12,2025,124.15,Insurance & Financial
+Johor,13,2010,100.01,Personal Care & Misc
+Johor,13,2011,102.21,Personal Care & Misc
+Johor,13,2012,105.42,Personal Care & Misc
+Johor,13,2013,107.87,Personal Care & Misc
+Johor,13,2014,110.83,Personal Care & Misc
+Johor,13,2015,117.27,Personal Care & Misc
+Johor,13,2016,121.67,Personal Care & Misc
+Johor,13,2017,123.19,Personal Care & Misc
+Johor,13,2018,121.34,Personal Care & Misc
+Johor,13,2019,121.6,Personal Care & Misc
+Johor,13,2020,123.53,Personal Care & Misc
+Johor,13,2021,123.43,Personal Care & Misc
+Johor,13,2022,125.92,Personal Care & Misc
+Johor,13,2023,129.43,Personal Care & Misc
+Johor,13,2024,133.04,Personal Care & Misc
+Johor,13,2025,139.75,Personal Care & Misc
+Johor,overall,2010,100.01,Overall
+Johor,overall,2011,103.25,Overall
+Johor,overall,2012,105.18,Overall
+Johor,overall,2013,107.75,Overall
+Johor,overall,2014,111.64,Overall
+Johor,overall,2015,114.82,Overall
+Johor,overall,2016,117.99,Overall
+Johor,overall,2017,123.02,Overall
+Johor,overall,2018,124.25,Overall
+Johor,overall,2019,125.08,Overall
+Johor,overall,2020,123.26,Overall
+Johor,overall,2021,126.3,Overall
+Johor,overall,2022,130.62,Overall
+Johor,overall,2023,133.78,Overall
+Johor,overall,2024,136.13,Overall
+Johor,overall,2025,138.8,Overall
+Kedah,01,2010,99.99,Food & Beverages
+Kedah,01,2011,103.93,Food & Beverages
+Kedah,01,2012,106.94,Food & Beverages
+Kedah,01,2013,111.21,Food & Beverages
+Kedah,01,2014,115.0,Food & Beverages
+Kedah,01,2015,117.98,Food & Beverages
+Kedah,01,2016,121.83,Food & Beverages
+Kedah,01,2017,126.91,Food & Beverages
+Kedah,01,2018,125.45,Food & Beverages
+Kedah,01,2019,128.78,Food & Beverages
+Kedah,01,2020,129.65,Food & Beverages
+Kedah,01,2021,131.27,Food & Beverages
+Kedah,01,2022,136.1,Food & Beverages
+Kedah,01,2023,140.02,Food & Beverages
+Kedah,01,2024,140.95,Food & Beverages
+Kedah,01,2025,142.15,Food & Beverages
+Kedah,02,2010,99.99,Alcohol & Tobacco
+Kedah,02,2011,104.67,Alcohol & Tobacco
+Kedah,02,2012,105.17,Alcohol & Tobacco
+Kedah,02,2013,111.38,Alcohol & Tobacco
+Kedah,02,2014,124.39,Alcohol & Tobacco
+Kedah,02,2015,141.98,Alcohol & Tobacco
+Kedah,02,2016,168.87,Alcohol & Tobacco
+Kedah,02,2017,169.88,Alcohol & Tobacco
+Kedah,02,2018,169.14,Alcohol & Tobacco
+Kedah,02,2019,173.43,Alcohol & Tobacco
+Kedah,02,2020,173.93,Alcohol & Tobacco
+Kedah,02,2021,174.4,Alcohol & Tobacco
+Kedah,02,2022,175.07,Alcohol & Tobacco
+Kedah,02,2023,175.68,Alcohol & Tobacco
+Kedah,02,2024,176.53,Alcohol & Tobacco
+Kedah,02,2025,177.54,Alcohol & Tobacco
+Kedah,03,2010,99.99,Clothing & Footwear
+Kedah,03,2011,98.78,Clothing & Footwear
+Kedah,03,2012,97.68,Clothing & Footwear
+Kedah,03,2013,96.79,Clothing & Footwear
+Kedah,03,2014,96.26,Clothing & Footwear
+Kedah,03,2015,95.25,Clothing & Footwear
+Kedah,03,2016,94.22,Clothing & Footwear
+Kedah,03,2017,93.1,Clothing & Footwear
+Kedah,03,2018,91.0,Clothing & Footwear
+Kedah,03,2019,88.02,Clothing & Footwear
+Kedah,03,2020,87.47,Clothing & Footwear
+Kedah,03,2021,87.18,Clothing & Footwear
+Kedah,03,2022,86.86,Clothing & Footwear
+Kedah,03,2023,86.72,Clothing & Footwear
+Kedah,03,2024,85.13,Clothing & Footwear
+Kedah,03,2025,84.52,Clothing & Footwear
+Kedah,04,2010,100.0,Housing & Utilities
+Kedah,04,2011,103.31,Housing & Utilities
+Kedah,04,2012,104.91,Housing & Utilities
+Kedah,04,2013,106.19,Housing & Utilities
+Kedah,04,2014,109.03,Housing & Utilities
+Kedah,04,2015,113.74,Housing & Utilities
+Kedah,04,2016,116.77,Housing & Utilities
+Kedah,04,2017,118.98,Housing & Utilities
+Kedah,04,2018,120.46,Housing & Utilities
+Kedah,04,2019,123.82,Housing & Utilities
+Kedah,04,2020,119.68,Housing & Utilities
+Kedah,04,2021,122.75,Housing & Utilities
+Kedah,04,2022,125.09,Housing & Utilities
+Kedah,04,2023,127.1,Housing & Utilities
+Kedah,04,2024,131.78,Housing & Utilities
+Kedah,04,2025,132.79,Housing & Utilities
+Kedah,05,2010,100.01,Furnishings & Household
+Kedah,05,2011,101.05,Furnishings & Household
+Kedah,05,2012,103.1,Furnishings & Household
+Kedah,05,2013,105.28,Furnishings & Household
+Kedah,05,2014,106.57,Furnishings & Household
+Kedah,05,2015,109.23,Furnishings & Household
+Kedah,05,2016,112.19,Furnishings & Household
+Kedah,05,2017,114.78,Furnishings & Household
+Kedah,05,2018,112.96,Furnishings & Household
+Kedah,05,2019,114.12,Furnishings & Household
+Kedah,05,2020,114.2,Furnishings & Household
+Kedah,05,2021,114.99,Furnishings & Household
+Kedah,05,2022,118.42,Furnishings & Household
+Kedah,05,2023,120.42,Furnishings & Household
+Kedah,05,2024,120.76,Furnishings & Household
+Kedah,05,2025,119.44,Furnishings & Household
+Kedah,06,2010,100.0,Health
+Kedah,06,2011,101.58,Health
+Kedah,06,2012,103.47,Health
+Kedah,06,2013,104.92,Health
+Kedah,06,2014,107.08,Health
+Kedah,06,2015,111.43,Health
+Kedah,06,2016,113.46,Health
+Kedah,06,2017,115.59,Health
+Kedah,06,2018,115.93,Health
+Kedah,06,2019,117.68,Health
+Kedah,06,2020,118.65,Health
+Kedah,06,2021,119.31,Health
+Kedah,06,2022,120.72,Health
+Kedah,06,2023,122.26,Health
+Kedah,06,2024,123.72,Health
+Kedah,06,2025,125.16,Health
+Kedah,07,2010,100.0,Transport
+Kedah,07,2011,103.71,Transport
+Kedah,07,2012,104.32,Transport
+Kedah,07,2013,106.23,Transport
+Kedah,07,2014,111.14,Transport
+Kedah,07,2015,105.72,Transport
+Kedah,07,2016,100.96,Transport
+Kedah,07,2017,112.91,Transport
+Kedah,07,2018,110.88,Transport
+Kedah,07,2019,109.82,Transport
+Kedah,07,2020,99.64,Transport
+Kedah,07,2021,109.49,Transport
+Kedah,07,2022,113.14,Transport
+Kedah,07,2023,114.48,Transport
+Kedah,07,2024,115.79,Transport
+Kedah,07,2025,116.62,Transport
+Kedah,08,2010,100.01,Information & Communication
+Kedah,08,2011,99.73,Information & Communication
+Kedah,08,2012,99.18,Information & Communication
+Kedah,08,2013,98.58,Information & Communication
+Kedah,08,2014,98.02,Information & Communication
+Kedah,08,2015,101.1,Information & Communication
+Kedah,08,2016,99.34,Information & Communication
+Kedah,08,2017,99.03,Information & Communication
+Kedah,08,2018,98.69,Information & Communication
+Kedah,08,2019,98.18,Information & Communication
+Kedah,08,2020,98.9,Information & Communication
+Kedah,08,2021,98.9,Information & Communication
+Kedah,08,2022,98.84,Information & Communication
+Kedah,08,2023,95.7,Information & Communication
+Kedah,08,2024,93.83,Information & Communication
+Kedah,08,2025,89.72,Information & Communication
+Kedah,09,2010,99.99,Recreation & Culture
+Kedah,09,2011,102.57,Recreation & Culture
+Kedah,09,2012,103.35,Recreation & Culture
+Kedah,09,2013,104.08,Recreation & Culture
+Kedah,09,2014,106.02,Recreation & Culture
+Kedah,09,2015,107.71,Recreation & Culture
+Kedah,09,2016,109.48,Recreation & Culture
+Kedah,09,2017,112.03,Recreation & Culture
+Kedah,09,2018,110.85,Recreation & Culture
+Kedah,09,2019,112.83,Recreation & Culture
+Kedah,09,2020,113.57,Recreation & Culture
+Kedah,09,2021,113.82,Recreation & Culture
+Kedah,09,2022,115.47,Recreation & Culture
+Kedah,09,2023,116.44,Recreation & Culture
+Kedah,09,2024,118.09,Recreation & Culture
+Kedah,09,2025,120.68,Recreation & Culture
+Kedah,10,2010,99.96,Education
+Kedah,10,2011,99.24,Education
+Kedah,10,2012,101.06,Education
+Kedah,10,2013,102.18,Education
+Kedah,10,2014,103.55,Education
+Kedah,10,2015,104.78,Education
+Kedah,10,2016,105.1,Education
+Kedah,10,2017,106.26,Education
+Kedah,10,2018,106.58,Education
+Kedah,10,2019,107.48,Education
+Kedah,10,2020,108.4,Education
+Kedah,10,2021,108.57,Education
+Kedah,10,2022,109.35,Education
+Kedah,10,2023,110.77,Education
+Kedah,10,2024,112.05,Education
+Kedah,10,2025,114.35,Education
+Kedah,11,2010,100.0,Restaurants & Accommodation
+Kedah,11,2011,107.29,Restaurants & Accommodation
+Kedah,11,2012,110.22,Restaurants & Accommodation
+Kedah,11,2013,112.76,Restaurants & Accommodation
+Kedah,11,2014,116.46,Restaurants & Accommodation
+Kedah,11,2015,119.78,Restaurants & Accommodation
+Kedah,11,2016,122.17,Restaurants & Accommodation
+Kedah,11,2017,124.53,Restaurants & Accommodation
+Kedah,11,2018,125.59,Restaurants & Accommodation
+Kedah,11,2019,128.21,Restaurants & Accommodation
+Kedah,11,2020,128.24,Restaurants & Accommodation
+Kedah,11,2021,127.92,Restaurants & Accommodation
+Kedah,11,2022,133.83,Restaurants & Accommodation
+Kedah,11,2023,137.99,Restaurants & Accommodation
+Kedah,11,2024,144.67,Restaurants & Accommodation
+Kedah,11,2025,148.13,Restaurants & Accommodation
+Kedah,12,2010,100.0,Insurance & Financial
+Kedah,12,2011,100.1,Insurance & Financial
+Kedah,12,2012,101.88,Insurance & Financial
+Kedah,12,2013,105.06,Insurance & Financial
+Kedah,12,2014,107.27,Insurance & Financial
+Kedah,12,2015,112.55,Insurance & Financial
+Kedah,12,2016,118.12,Insurance & Financial
+Kedah,12,2017,119.6,Insurance & Financial
+Kedah,12,2018,116.92,Insurance & Financial
+Kedah,12,2019,117.8,Insurance & Financial
+Kedah,12,2020,117.8,Insurance & Financial
+Kedah,12,2021,117.8,Insurance & Financial
+Kedah,12,2022,118.5,Insurance & Financial
+Kedah,12,2023,119.0,Insurance & Financial
+Kedah,12,2024,119.2,Insurance & Financial
+Kedah,12,2025,124.5,Insurance & Financial
+Kedah,13,2010,100.0,Personal Care & Misc
+Kedah,13,2011,102.7,Personal Care & Misc
+Kedah,13,2012,105.39,Personal Care & Misc
+Kedah,13,2013,106.28,Personal Care & Misc
+Kedah,13,2014,107.41,Personal Care & Misc
+Kedah,13,2015,112.05,Personal Care & Misc
+Kedah,13,2016,116.2,Personal Care & Misc
+Kedah,13,2017,117.93,Personal Care & Misc
+Kedah,13,2018,115.49,Personal Care & Misc
+Kedah,13,2019,116.79,Personal Care & Misc
+Kedah,13,2020,119.52,Personal Care & Misc
+Kedah,13,2021,119.92,Personal Care & Misc
+Kedah,13,2022,121.31,Personal Care & Misc
+Kedah,13,2023,123.24,Personal Care & Misc
+Kedah,13,2024,126.51,Personal Care & Misc
+Kedah,13,2025,132.82,Personal Care & Misc
+Kedah,overall,2010,100.0,Overall
+Kedah,overall,2011,103.15,Overall
+Kedah,overall,2012,104.98,Overall
+Kedah,overall,2013,107.34,Overall
+Kedah,overall,2014,110.51,Overall
+Kedah,overall,2015,112.5,Overall
+Kedah,overall,2016,114.35,Overall
+Kedah,overall,2017,118.87,Overall
+Kedah,overall,2018,117.87,Overall
+Kedah,overall,2019,119.48,Overall
+Kedah,overall,2020,117.36,Overall
+Kedah,overall,2021,120.36,Overall
+Kedah,overall,2022,123.48,Overall
+Kedah,overall,2023,125.57,Overall
+Kedah,overall,2024,127.2,Overall
+Kedah,overall,2025,128.16,Overall
+Kelantan,01,2010,100.01,Food & Beverages
+Kelantan,01,2011,106.0,Food & Beverages
+Kelantan,01,2012,108.62,Food & Beverages
+Kelantan,01,2013,112.41,Food & Beverages
+Kelantan,01,2014,116.57,Food & Beverages
+Kelantan,01,2015,120.19,Food & Beverages
+Kelantan,01,2016,123.83,Food & Beverages
+Kelantan,01,2017,128.04,Food & Beverages
+Kelantan,01,2018,129.33,Food & Beverages
+Kelantan,01,2019,130.64,Food & Beverages
+Kelantan,01,2020,131.79,Food & Beverages
+Kelantan,01,2021,134.59,Food & Beverages
+Kelantan,01,2022,140.63,Food & Beverages
+Kelantan,01,2023,145.12,Food & Beverages
+Kelantan,01,2024,146.28,Food & Beverages
+Kelantan,01,2025,146.39,Food & Beverages
+Kelantan,02,2010,100.02,Alcohol & Tobacco
+Kelantan,02,2011,105.5,Alcohol & Tobacco
+Kelantan,02,2012,105.85,Alcohol & Tobacco
+Kelantan,02,2013,113.43,Alcohol & Tobacco
+Kelantan,02,2014,129.52,Alcohol & Tobacco
+Kelantan,02,2015,149.39,Alcohol & Tobacco
+Kelantan,02,2016,179.0,Alcohol & Tobacco
+Kelantan,02,2017,179.0,Alcohol & Tobacco
+Kelantan,02,2018,179.6,Alcohol & Tobacco
+Kelantan,02,2019,183.33,Alcohol & Tobacco
+Kelantan,02,2020,183.54,Alcohol & Tobacco
+Kelantan,02,2021,183.81,Alcohol & Tobacco
+Kelantan,02,2022,184.12,Alcohol & Tobacco
+Kelantan,02,2023,184.47,Alcohol & Tobacco
+Kelantan,02,2024,184.62,Alcohol & Tobacco
+Kelantan,02,2025,185.7,Alcohol & Tobacco
+Kelantan,03,2010,99.98,Clothing & Footwear
+Kelantan,03,2011,100.34,Clothing & Footwear
+Kelantan,03,2012,100.96,Clothing & Footwear
+Kelantan,03,2013,101.0,Clothing & Footwear
+Kelantan,03,2014,100.78,Clothing & Footwear
+Kelantan,03,2015,101.65,Clothing & Footwear
+Kelantan,03,2016,101.98,Clothing & Footwear
+Kelantan,03,2017,101.08,Clothing & Footwear
+Kelantan,03,2018,99.37,Clothing & Footwear
+Kelantan,03,2019,98.14,Clothing & Footwear
+Kelantan,03,2020,97.62,Clothing & Footwear
+Kelantan,03,2021,97.15,Clothing & Footwear
+Kelantan,03,2022,97.71,Clothing & Footwear
+Kelantan,03,2023,98.22,Clothing & Footwear
+Kelantan,03,2024,98.61,Clothing & Footwear
+Kelantan,03,2025,98.37,Clothing & Footwear
+Kelantan,04,2010,100.0,Housing & Utilities
+Kelantan,04,2011,102.02,Housing & Utilities
+Kelantan,04,2012,103.56,Housing & Utilities
+Kelantan,04,2013,105.05,Housing & Utilities
+Kelantan,04,2014,107.79,Housing & Utilities
+Kelantan,04,2015,109.63,Housing & Utilities
+Kelantan,04,2016,111.2,Housing & Utilities
+Kelantan,04,2017,112.88,Housing & Utilities
+Kelantan,04,2018,114.68,Housing & Utilities
+Kelantan,04,2019,116.89,Housing & Utilities
+Kelantan,04,2020,113.03,Housing & Utilities
+Kelantan,04,2021,115.72,Housing & Utilities
+Kelantan,04,2022,117.32,Housing & Utilities
+Kelantan,04,2023,117.61,Housing & Utilities
+Kelantan,04,2024,119.94,Housing & Utilities
+Kelantan,04,2025,120.17,Housing & Utilities
+Kelantan,05,2010,100.0,Furnishings & Household
+Kelantan,05,2011,100.54,Furnishings & Household
+Kelantan,05,2012,102.18,Furnishings & Household
+Kelantan,05,2013,103.62,Furnishings & Household
+Kelantan,05,2014,103.98,Furnishings & Household
+Kelantan,05,2015,107.0,Furnishings & Household
+Kelantan,05,2016,108.97,Furnishings & Household
+Kelantan,05,2017,110.54,Furnishings & Household
+Kelantan,05,2018,110.4,Furnishings & Household
+Kelantan,05,2019,110.76,Furnishings & Household
+Kelantan,05,2020,110.95,Furnishings & Household
+Kelantan,05,2021,112.72,Furnishings & Household
+Kelantan,05,2022,115.77,Furnishings & Household
+Kelantan,05,2023,117.65,Furnishings & Household
+Kelantan,05,2024,118.31,Furnishings & Household
+Kelantan,05,2025,119.08,Furnishings & Household
+Kelantan,06,2010,99.99,Health
+Kelantan,06,2011,102.53,Health
+Kelantan,06,2012,105.21,Health
+Kelantan,06,2013,107.23,Health
+Kelantan,06,2014,110.22,Health
+Kelantan,06,2015,114.64,Health
+Kelantan,06,2016,117.64,Health
+Kelantan,06,2017,120.66,Health
+Kelantan,06,2018,122.44,Health
+Kelantan,06,2019,124.22,Health
+Kelantan,06,2020,126.3,Health
+Kelantan,06,2021,126.94,Health
+Kelantan,06,2022,128.48,Health
+Kelantan,06,2023,130.54,Health
+Kelantan,06,2024,131.38,Health
+Kelantan,06,2025,131.99,Health
+Kelantan,07,2010,100.01,Transport
+Kelantan,07,2011,104.47,Transport
+Kelantan,07,2012,105.31,Transport
+Kelantan,07,2013,107.62,Transport
+Kelantan,07,2014,113.35,Transport
+Kelantan,07,2015,107.63,Transport
+Kelantan,07,2016,101.58,Transport
+Kelantan,07,2017,114.88,Transport
+Kelantan,07,2018,116.22,Transport
+Kelantan,07,2019,111.83,Transport
+Kelantan,07,2020,99.52,Transport
+Kelantan,07,2021,112.58,Transport
+Kelantan,07,2022,115.98,Transport
+Kelantan,07,2023,116.8,Transport
+Kelantan,07,2024,117.53,Transport
+Kelantan,07,2025,117.25,Transport
+Kelantan,08,2010,99.99,Information & Communication
+Kelantan,08,2011,100.04,Information & Communication
+Kelantan,08,2012,99.88,Information & Communication
+Kelantan,08,2013,99.63,Information & Communication
+Kelantan,08,2014,99.1,Information & Communication
+Kelantan,08,2015,101.43,Information & Communication
+Kelantan,08,2016,99.04,Information & Communication
+Kelantan,08,2017,98.72,Information & Communication
+Kelantan,08,2018,97.93,Information & Communication
+Kelantan,08,2019,98.46,Information & Communication
+Kelantan,08,2020,99.4,Information & Communication
+Kelantan,08,2021,99.35,Information & Communication
+Kelantan,08,2022,99.25,Information & Communication
+Kelantan,08,2023,97.23,Information & Communication
+Kelantan,08,2024,96.32,Information & Communication
+Kelantan,08,2025,94.07,Information & Communication
+Kelantan,09,2010,100.0,Recreation & Culture
+Kelantan,09,2011,101.08,Recreation & Culture
+Kelantan,09,2012,101.31,Recreation & Culture
+Kelantan,09,2013,101.4,Recreation & Culture
+Kelantan,09,2014,102.57,Recreation & Culture
+Kelantan,09,2015,103.18,Recreation & Culture
+Kelantan,09,2016,104.67,Recreation & Culture
+Kelantan,09,2017,106.82,Recreation & Culture
+Kelantan,09,2018,106.01,Recreation & Culture
+Kelantan,09,2019,106.88,Recreation & Culture
+Kelantan,09,2020,107.83,Recreation & Culture
+Kelantan,09,2021,108.2,Recreation & Culture
+Kelantan,09,2022,109.04,Recreation & Culture
+Kelantan,09,2023,109.64,Recreation & Culture
+Kelantan,09,2024,109.79,Recreation & Culture
+Kelantan,09,2025,110.54,Recreation & Culture
+Kelantan,10,2010,100.0,Education
+Kelantan,10,2011,103.13,Education
+Kelantan,10,2012,108.45,Education
+Kelantan,10,2013,113.66,Education
+Kelantan,10,2014,115.74,Education
+Kelantan,10,2015,119.44,Education
+Kelantan,10,2016,123.61,Education
+Kelantan,10,2017,124.57,Education
+Kelantan,10,2018,125.79,Education
+Kelantan,10,2019,129.42,Education
+Kelantan,10,2020,130.26,Education
+Kelantan,10,2021,131.22,Education
+Kelantan,10,2022,131.92,Education
+Kelantan,10,2023,132.48,Education
+Kelantan,10,2024,132.6,Education
+Kelantan,10,2025,133.22,Education
+Kelantan,11,2010,100.01,Restaurants & Accommodation
+Kelantan,11,2011,104.17,Restaurants & Accommodation
+Kelantan,11,2012,105.75,Restaurants & Accommodation
+Kelantan,11,2013,106.21,Restaurants & Accommodation
+Kelantan,11,2014,108.96,Restaurants & Accommodation
+Kelantan,11,2015,112.3,Restaurants & Accommodation
+Kelantan,11,2016,114.64,Restaurants & Accommodation
+Kelantan,11,2017,116.33,Restaurants & Accommodation
+Kelantan,11,2018,117.55,Restaurants & Accommodation
+Kelantan,11,2019,118.68,Restaurants & Accommodation
+Kelantan,11,2020,119.54,Restaurants & Accommodation
+Kelantan,11,2021,120.67,Restaurants & Accommodation
+Kelantan,11,2022,124.74,Restaurants & Accommodation
+Kelantan,11,2023,128.35,Restaurants & Accommodation
+Kelantan,11,2024,131.06,Restaurants & Accommodation
+Kelantan,11,2025,133.07,Restaurants & Accommodation
+Kelantan,12,2010,100.0,Insurance & Financial
+Kelantan,12,2011,99.8,Insurance & Financial
+Kelantan,12,2012,100.82,Insurance & Financial
+Kelantan,12,2013,105.14,Insurance & Financial
+Kelantan,12,2014,108.85,Insurance & Financial
+Kelantan,12,2015,115.62,Insurance & Financial
+Kelantan,12,2016,118.52,Insurance & Financial
+Kelantan,12,2017,118.8,Insurance & Financial
+Kelantan,12,2018,117.75,Insurance & Financial
+Kelantan,12,2019,117.0,Insurance & Financial
+Kelantan,12,2020,117.0,Insurance & Financial
+Kelantan,12,2021,117.0,Insurance & Financial
+Kelantan,12,2022,117.0,Insurance & Financial
+Kelantan,12,2023,117.0,Insurance & Financial
+Kelantan,12,2024,117.0,Insurance & Financial
+Kelantan,12,2025,119.4,Insurance & Financial
+Kelantan,13,2010,100.0,Personal Care & Misc
+Kelantan,13,2011,103.48,Personal Care & Misc
+Kelantan,13,2012,105.71,Personal Care & Misc
+Kelantan,13,2013,105.06,Personal Care & Misc
+Kelantan,13,2014,104.95,Personal Care & Misc
+Kelantan,13,2015,109.81,Personal Care & Misc
+Kelantan,13,2016,112.49,Personal Care & Misc
+Kelantan,13,2017,113.42,Personal Care & Misc
+Kelantan,13,2018,111.76,Personal Care & Misc
+Kelantan,13,2019,113.32,Personal Care & Misc
+Kelantan,13,2020,117.81,Personal Care & Misc
+Kelantan,13,2021,118.8,Personal Care & Misc
+Kelantan,13,2022,120.85,Personal Care & Misc
+Kelantan,13,2023,124.02,Personal Care & Misc
+Kelantan,13,2024,128.31,Personal Care & Misc
+Kelantan,13,2025,135.16,Personal Care & Misc
+Kelantan,overall,2010,100.01,Overall
+Kelantan,overall,2011,103.94,Overall
+Kelantan,overall,2012,105.72,Overall
+Kelantan,overall,2013,108.09,Overall
+Kelantan,overall,2014,111.62,Overall
+Kelantan,overall,2015,113.58,Overall
+Kelantan,overall,2016,115.35,Overall
+Kelantan,overall,2017,119.31,Overall
+Kelantan,overall,2018,120.09,Overall
+Kelantan,overall,2019,120.55,Overall
+Kelantan,overall,2020,118.78,Overall
+Kelantan,overall,2021,122.48,Overall
+Kelantan,overall,2022,125.88,Overall
+Kelantan,overall,2023,128.0,Overall
+Kelantan,overall,2024,129.29,Overall
+Kelantan,overall,2025,129.73,Overall
+Malaysia,01,1980,33.74,Food & Beverages
+Malaysia,01,1981,37.62,Food & Beverages
+Malaysia,01,1982,40.38,Food & Beverages
+Malaysia,01,1983,40.62,Food & Beverages
+Malaysia,01,1984,42.21,Food & Beverages
+Malaysia,01,1985,41.21,Food & Beverages
+Malaysia,01,1986,41.31,Food & Beverages
+Malaysia,01,1987,41.1,Food & Beverages
+Malaysia,01,1988,42.66,Food & Beverages
+Malaysia,01,1989,44.25,Food & Beverages
+Malaysia,01,1990,46.09,Food & Beverages
+Malaysia,01,1991,48.33,Food & Beverages
+Malaysia,01,1992,51.48,Food & Beverages
+Malaysia,01,1993,52.66,Food & Beverages
+Malaysia,01,1994,55.44,Food & Beverages
+Malaysia,01,1995,58.13,Food & Beverages
+Malaysia,01,1996,61.52,Food & Beverages
+Malaysia,01,1997,63.99,Food & Beverages
+Malaysia,01,1998,69.72,Food & Beverages
+Malaysia,01,1999,72.98,Food & Beverages
+Malaysia,01,2000,74.38,Food & Beverages
+Malaysia,01,2001,74.87,Food & Beverages
+Malaysia,01,2002,75.38,Food & Beverages
+Malaysia,01,2003,76.3,Food & Beverages
+Malaysia,01,2004,77.97,Food & Beverages
+Malaysia,01,2005,80.9,Food & Beverages
+Malaysia,01,2006,83.64,Food & Beverages
+Malaysia,01,2007,86.17,Food & Beverages
+Malaysia,01,2008,93.78,Food & Beverages
+Malaysia,01,2009,97.66,Food & Beverages
+Malaysia,01,2010,99.99,Food & Beverages
+Malaysia,01,2011,104.8,Food & Beverages
+Malaysia,01,2012,107.62,Food & Beverages
+Malaysia,01,2013,111.45,Food & Beverages
+Malaysia,01,2014,115.18,Food & Beverages
+Malaysia,01,2015,119.36,Food & Beverages
+Malaysia,01,2016,123.91,Food & Beverages
+Malaysia,01,2017,128.8,Food & Beverages
+Malaysia,01,2018,130.9,Food & Beverages
+Malaysia,01,2019,133.06,Food & Beverages
+Malaysia,01,2020,134.75,Food & Beverages
+Malaysia,01,2021,137.13,Food & Beverages
+Malaysia,01,2022,145.02,Food & Beverages
+Malaysia,01,2023,152.02,Food & Beverages
+Malaysia,01,2024,155.02,Food & Beverages
+Malaysia,01,2025,158.19,Food & Beverages
+Malaysia,02,1980,18.12,Alcohol & Tobacco
+Malaysia,02,1981,20.46,Alcohol & Tobacco
+Malaysia,02,1982,21.82,Alcohol & Tobacco
+Malaysia,02,1983,26.41,Alcohol & Tobacco
+Malaysia,02,1984,27.41,Alcohol & Tobacco
+Malaysia,02,1985,27.7,Alcohol & Tobacco
+Malaysia,02,1986,28.08,Alcohol & Tobacco
+Malaysia,02,1987,30.11,Alcohol & Tobacco
+Malaysia,02,1988,30.56,Alcohol & Tobacco
+Malaysia,02,1989,31.0,Alcohol & Tobacco
+Malaysia,02,1990,32.02,Alcohol & Tobacco
+Malaysia,02,1991,34.52,Alcohol & Tobacco
+Malaysia,02,1992,37.48,Alcohol & Tobacco
+Malaysia,02,1993,43.08,Alcohol & Tobacco
+Malaysia,02,1994,45.18,Alcohol & Tobacco
+Malaysia,02,1995,46.26,Alcohol & Tobacco
+Malaysia,02,1996,47.28,Alcohol & Tobacco
+Malaysia,02,1997,47.88,Alcohol & Tobacco
+Malaysia,02,1998,49.98,Alcohol & Tobacco
+Malaysia,02,1999,53.92,Alcohol & Tobacco
+Malaysia,02,2000,55.47,Alcohol & Tobacco
+Malaysia,02,2001,58.11,Alcohol & Tobacco
+Malaysia,02,2002,60.5,Alcohol & Tobacco
+Malaysia,02,2003,58.05,Alcohol & Tobacco
+Malaysia,02,2004,64.32,Alcohol & Tobacco
+Malaysia,02,2005,73.36,Alcohol & Tobacco
+Malaysia,02,2006,78.47,Alcohol & Tobacco
+Malaysia,02,2007,84.49,Alcohol & Tobacco
+Malaysia,02,2008,90.71,Alcohol & Tobacco
+Malaysia,02,2009,96.22,Alcohol & Tobacco
+Malaysia,02,2010,100.0,Alcohol & Tobacco
+Malaysia,02,2011,104.61,Alcohol & Tobacco
+Malaysia,02,2012,105.02,Alcohol & Tobacco
+Malaysia,02,2013,111.28,Alcohol & Tobacco
+Malaysia,02,2014,124.22,Alcohol & Tobacco
+Malaysia,02,2015,141.0,Alcohol & Tobacco
+Malaysia,02,2016,165.24,Alcohol & Tobacco
+Malaysia,02,2017,165.49,Alcohol & Tobacco
+Malaysia,02,2018,165.31,Alcohol & Tobacco
+Malaysia,02,2019,167.78,Alcohol & Tobacco
+Malaysia,02,2020,168.31,Alcohol & Tobacco
+Malaysia,02,2021,169.16,Alcohol & Tobacco
+Malaysia,02,2022,170.12,Alcohol & Tobacco
+Malaysia,02,2023,171.22,Alcohol & Tobacco
+Malaysia,02,2024,172.4,Alcohol & Tobacco
+Malaysia,02,2025,174.0,Alcohol & Tobacco
+Malaysia,03,1980,87.0,Clothing & Footwear
+Malaysia,03,1981,94.81,Clothing & Footwear
+Malaysia,03,1982,98.5,Clothing & Footwear
+Malaysia,03,1983,101.97,Clothing & Footwear
+Malaysia,03,1984,103.73,Clothing & Footwear
+Malaysia,03,1985,104.91,Clothing & Footwear
+Malaysia,03,1986,105.39,Clothing & Footwear
+Malaysia,03,1987,105.88,Clothing & Footwear
+Malaysia,03,1988,108.11,Clothing & Footwear
+Malaysia,03,1989,109.97,Clothing & Footwear
+Malaysia,03,1990,111.83,Clothing & Footwear
+Malaysia,03,1991,118.81,Clothing & Footwear
+Malaysia,03,1992,122.34,Clothing & Footwear
+Malaysia,03,1993,122.97,Clothing & Footwear
+Malaysia,03,1994,122.02,Clothing & Footwear
+Malaysia,03,1995,121.99,Clothing & Footwear
+Malaysia,03,1996,121.16,Clothing & Footwear
+Malaysia,03,1997,120.52,Clothing & Footwear
+Malaysia,03,1998,121.14,Clothing & Footwear
+Malaysia,03,1999,118.62,Clothing & Footwear
+Malaysia,03,2000,116.55,Clothing & Footwear
+Malaysia,03,2001,113.54,Clothing & Footwear
+Malaysia,03,2002,110.98,Clothing & Footwear
+Malaysia,03,2003,108.72,Clothing & Footwear
+Malaysia,03,2004,106.72,Clothing & Footwear
+Malaysia,03,2005,105.69,Clothing & Footwear
+Malaysia,03,2006,104.31,Clothing & Footwear
+Malaysia,03,2007,102.9,Clothing & Footwear
+Malaysia,03,2008,102.28,Clothing & Footwear
+Malaysia,03,2009,101.35,Clothing & Footwear
+Malaysia,03,2010,100.01,Clothing & Footwear
+Malaysia,03,2011,99.76,Clothing & Footwear
+Malaysia,03,2012,99.19,Clothing & Footwear
+Malaysia,03,2013,98.62,Clothing & Footwear
+Malaysia,03,2014,98.42,Clothing & Footwear
+Malaysia,03,2015,98.91,Clothing & Footwear
+Malaysia,03,2016,98.52,Clothing & Footwear
+Malaysia,03,2017,98.18,Clothing & Footwear
+Malaysia,03,2018,96.17,Clothing & Footwear
+Malaysia,03,2019,94.32,Clothing & Footwear
+Malaysia,03,2020,93.53,Clothing & Footwear
+Malaysia,03,2021,93.12,Clothing & Footwear
+Malaysia,03,2022,93.24,Clothing & Footwear
+Malaysia,03,2023,93.46,Clothing & Footwear
+Malaysia,03,2024,93.22,Clothing & Footwear
+Malaysia,03,2025,93.04,Clothing & Footwear
+Malaysia,04,1980,48.84,Housing & Utilities
+Malaysia,04,1981,53.57,Housing & Utilities
+Malaysia,04,1982,57.12,Housing & Utilities
+Malaysia,04,1983,60.9,Housing & Utilities
+Malaysia,04,1984,65.11,Housing & Utilities
+Malaysia,04,1985,67.72,Housing & Utilities
+Malaysia,04,1986,68.33,Housing & Utilities
+Malaysia,04,1987,67.9,Housing & Utilities
+Malaysia,04,1988,66.5,Housing & Utilities
+Malaysia,04,1989,65.99,Housing & Utilities
+Malaysia,04,1990,66.23,Housing & Utilities
+Malaysia,04,1991,68.23,Housing & Utilities
+Malaysia,04,1992,68.23,Housing & Utilities
+Malaysia,04,1993,73.19,Housing & Utilities
+Malaysia,04,1994,74.98,Housing & Utilities
+Malaysia,04,1995,77.48,Housing & Utilities
+Malaysia,04,1996,79.96,Housing & Utilities
+Malaysia,04,1997,82.56,Housing & Utilities
+Malaysia,04,1998,86.11,Housing & Utilities
+Malaysia,04,1999,87.5,Housing & Utilities
+Malaysia,04,2000,88.78,Housing & Utilities
+Malaysia,04,2001,90.01,Housing & Utilities
+Malaysia,04,2002,90.63,Housing & Utilities
+Malaysia,04,2003,91.4,Housing & Utilities
+Malaysia,04,2004,92.28,Housing & Utilities
+Malaysia,04,2005,93.38,Housing & Utilities
+Malaysia,04,2006,94.79,Housing & Utilities
+Malaysia,04,2007,96.03,Housing & Utilities
+Malaysia,04,2008,97.49,Housing & Utilities
+Malaysia,04,2009,98.87,Housing & Utilities
+Malaysia,04,2010,100.01,Housing & Utilities
+Malaysia,04,2011,101.78,Housing & Utilities
+Malaysia,04,2012,103.39,Housing & Utilities
+Malaysia,04,2013,105.23,Housing & Utilities
+Malaysia,04,2014,108.8,Housing & Utilities
+Malaysia,04,2015,111.45,Housing & Utilities
+Malaysia,04,2016,114.18,Housing & Utilities
+Malaysia,04,2017,116.71,Housing & Utilities
+Malaysia,04,2018,119.02,Housing & Utilities
+Malaysia,04,2019,121.25,Housing & Utilities
+Malaysia,04,2020,119.15,Housing & Utilities
+Malaysia,04,2021,121.02,Housing & Utilities
+Malaysia,04,2022,123.22,Housing & Utilities
+Malaysia,04,2023,125.26,Housing & Utilities
+Malaysia,04,2024,129.02,Housing & Utilities
+Malaysia,04,2025,131.09,Housing & Utilities
+Malaysia,05,1980,60.08,Furnishings & Household
+Malaysia,05,1981,64.03,Furnishings & Household
+Malaysia,05,1982,66.1,Furnishings & Household
+Malaysia,05,1983,67.78,Furnishings & Household
+Malaysia,05,1984,67.98,Furnishings & Household
+Malaysia,05,1985,68.06,Furnishings & Household
+Malaysia,05,1986,68.49,Furnishings & Household
+Malaysia,05,1987,69.36,Furnishings & Household
+Malaysia,05,1988,71.35,Furnishings & Household
+Malaysia,05,1989,73.27,Furnishings & Household
+Malaysia,05,1990,74.63,Furnishings & Household
+Malaysia,05,1991,77.93,Furnishings & Household
+Malaysia,05,1992,77.93,Furnishings & Household
+Malaysia,05,1993,81.08,Furnishings & Household
+Malaysia,05,1994,82.36,Furnishings & Household
+Malaysia,05,1995,84.67,Furnishings & Household
+Malaysia,05,1996,85.6,Furnishings & Household
+Malaysia,05,1997,85.72,Furnishings & Household
+Malaysia,05,1998,89.02,Furnishings & Household
+Malaysia,05,1999,90.19,Furnishings & Household
+Malaysia,05,2000,90.2,Furnishings & Household
+Malaysia,05,2001,90.33,Furnishings & Household
+Malaysia,05,2002,89.88,Furnishings & Household
+Malaysia,05,2003,90.0,Furnishings & Household
+Malaysia,05,2004,90.45,Furnishings & Household
+Malaysia,05,2005,91.57,Furnishings & Household
+Malaysia,05,2006,92.6,Furnishings & Household
+Malaysia,05,2007,93.58,Furnishings & Household
+Malaysia,05,2008,96.39,Furnishings & Household
+Malaysia,05,2009,99.32,Furnishings & Household
+Malaysia,05,2010,99.94,Furnishings & Household
+Malaysia,05,2011,101.76,Furnishings & Household
+Malaysia,05,2012,103.78,Furnishings & Household
+Malaysia,05,2013,105.42,Furnishings & Household
+Malaysia,05,2014,106.53,Furnishings & Household
+Malaysia,05,2015,109.38,Furnishings & Household
+Malaysia,05,2016,111.96,Furnishings & Household
+Malaysia,05,2017,114.4,Furnishings & Household
+Malaysia,05,2018,114.83,Furnishings & Household
+Malaysia,05,2019,116.44,Furnishings & Household
+Malaysia,05,2020,116.72,Furnishings & Household
+Malaysia,05,2021,118.62,Furnishings & Household
+Malaysia,05,2022,122.82,Furnishings & Household
+Malaysia,05,2023,125.61,Furnishings & Household
+Malaysia,05,2024,126.54,Furnishings & Household
+Malaysia,05,2025,126.82,Furnishings & Household
+Malaysia,06,1980,38.97,Health
+Malaysia,06,1981,42.32,Health
+Malaysia,06,1982,44.72,Health
+Malaysia,06,1983,49.97,Health
+Malaysia,06,1984,50.65,Health
+Malaysia,06,1985,51.88,Health
+Malaysia,06,1986,52.66,Health
+Malaysia,06,1987,53.08,Health
+Malaysia,06,1988,53.89,Health
+Malaysia,06,1989,54.78,Health
+Malaysia,06,1990,56.2,Health
+Malaysia,06,1991,59.2,Health
+Malaysia,06,1992,59.2,Health
+Malaysia,06,1993,64.38,Health
+Malaysia,06,1994,66.59,Health
+Malaysia,06,1995,68.6,Health
+Malaysia,06,1996,71.1,Health
+Malaysia,06,1997,73.7,Health
+Malaysia,06,1998,78.27,Health
+Malaysia,06,1999,80.64,Health
+Malaysia,06,2000,82.28,Health
+Malaysia,06,2001,84.66,Health
+Malaysia,06,2002,86.68,Health
+Malaysia,06,2003,88.04,Health
+Malaysia,06,2004,89.29,Health
+Malaysia,06,2005,90.8,Health
+Malaysia,06,2006,92.79,Health
+Malaysia,06,2007,94.18,Health
+Malaysia,06,2008,96.28,Health
+Malaysia,06,2009,98.41,Health
+Malaysia,06,2010,100.02,Health
+Malaysia,06,2011,102.73,Health
+Malaysia,06,2012,104.82,Health
+Malaysia,06,2013,106.82,Health
+Malaysia,06,2014,109.88,Health
+Malaysia,06,2015,114.75,Health
+Malaysia,06,2016,117.9,Health
+Malaysia,06,2017,120.92,Health
+Malaysia,06,2018,121.88,Health
+Malaysia,06,2019,122.66,Health
+Malaysia,06,2020,124.1,Health
+Malaysia,06,2021,124.64,Health
+Malaysia,06,2022,125.52,Health
+Malaysia,06,2023,128.18,Health
+Malaysia,06,2024,130.48,Health
+Malaysia,06,2025,132.06,Health
+Malaysia,07,1980,38.33,Transport
+Malaysia,07,1981,41.82,Transport
+Malaysia,07,1982,43.32,Transport
+Malaysia,07,1983,44.28,Transport
+Malaysia,07,1984,46.08,Transport
+Malaysia,07,1985,47.14,Transport
+Malaysia,07,1986,47.22,Transport
+Malaysia,07,1987,48.58,Transport
+Malaysia,07,1988,51.88,Transport
+Malaysia,07,1989,55.41,Transport
+Malaysia,07,1990,58.17,Transport
+Malaysia,07,1991,60.66,Transport
+Malaysia,07,1992,60.66,Transport
+Malaysia,07,1993,66.87,Transport
+Malaysia,07,1994,69.94,Transport
+Malaysia,07,1995,71.22,Transport
+Malaysia,07,1996,72.18,Transport
+Malaysia,07,1997,72.6,Transport
+Malaysia,07,1998,72.52,Transport
+Malaysia,07,1999,72.88,Transport
+Malaysia,07,2000,74.39,Transport
+Malaysia,07,2001,77.1,Transport
+Malaysia,07,2002,82.16,Transport
+Malaysia,07,2003,82.22,Transport
+Malaysia,07,2004,82.71,Transport
+Malaysia,07,2005,87.88,Transport
+Malaysia,07,2006,97.54,Transport
+Malaysia,07,2007,99.76,Transport
+Malaysia,07,2008,108.62,Transport
+Malaysia,07,2009,98.41,Transport
+Malaysia,07,2010,100.02,Transport
+Malaysia,07,2011,104.42,Transport
+Malaysia,07,2012,105.14,Transport
+Malaysia,07,2013,107.24,Transport
+Malaysia,07,2014,112.4,Transport
+Malaysia,07,2015,107.32,Transport
+Malaysia,07,2016,102.43,Transport
+Malaysia,07,2017,115.92,Transport
+Malaysia,07,2018,117.68,Transport
+Malaysia,07,2019,114.0,Transport
+Malaysia,07,2020,102.62,Transport
+Malaysia,07,2021,113.92,Transport
+Malaysia,07,2022,119.24,Transport
+Malaysia,07,2023,120.53,Transport
+Malaysia,07,2024,121.68,Transport
+Malaysia,07,2025,122.23,Transport
+Malaysia,08,1980,,Information & Communication
+Malaysia,08,1981,,Information & Communication
+Malaysia,08,1982,,Information & Communication
+Malaysia,08,1983,,Information & Communication
+Malaysia,08,1984,,Information & Communication
+Malaysia,08,1985,,Information & Communication
+Malaysia,08,1986,,Information & Communication
+Malaysia,08,1987,,Information & Communication
+Malaysia,08,1988,,Information & Communication
+Malaysia,08,1989,,Information & Communication
+Malaysia,08,1990,,Information & Communication
+Malaysia,08,1991,,Information & Communication
+Malaysia,08,1992,,Information & Communication
+Malaysia,08,1993,,Information & Communication
+Malaysia,08,1994,,Information & Communication
+Malaysia,08,1995,,Information & Communication
+Malaysia,08,1996,,Information & Communication
+Malaysia,08,1997,,Information & Communication
+Malaysia,08,1998,,Information & Communication
+Malaysia,08,1999,,Information & Communication
+Malaysia,08,2000,,Information & Communication
+Malaysia,08,2001,,Information & Communication
+Malaysia,08,2002,,Information & Communication
+Malaysia,08,2003,103.33,Information & Communication
+Malaysia,08,2004,104.23,Information & Communication
+Malaysia,08,2005,104.07,Information & Communication
+Malaysia,08,2006,102.59,Information & Communication
+Malaysia,08,2007,101.32,Information & Communication
+Malaysia,08,2008,100.68,Information & Communication
+Malaysia,08,2009,100.22,Information & Communication
+Malaysia,08,2010,100.01,Information & Communication
+Malaysia,08,2011,99.72,Information & Communication
+Malaysia,08,2012,99.08,Information & Communication
+Malaysia,08,2013,98.42,Information & Communication
+Malaysia,08,2014,97.72,Information & Communication
+Malaysia,08,2015,99.63,Information & Communication
+Malaysia,08,2016,98.05,Information & Communication
+Malaysia,08,2017,97.72,Information & Communication
+Malaysia,08,2018,96.02,Information & Communication
+Malaysia,08,2019,96.4,Information & Communication
+Malaysia,08,2020,97.5,Information & Communication
+Malaysia,08,2021,97.5,Information & Communication
+Malaysia,08,2022,97.49,Information & Communication
+Malaysia,08,2023,94.63,Information & Communication
+Malaysia,08,2024,93.17,Information & Communication
+Malaysia,08,2025,89.22,Information & Communication
+Malaysia,09,1980,69.48,Recreation & Culture
+Malaysia,09,1981,73.27,Recreation & Culture
+Malaysia,09,1982,75.42,Recreation & Culture
+Malaysia,09,1983,75.36,Recreation & Culture
+Malaysia,09,1984,73.04,Recreation & Culture
+Malaysia,09,1985,72.13,Recreation & Culture
+Malaysia,09,1986,72.48,Recreation & Culture
+Malaysia,09,1987,74.08,Recreation & Culture
+Malaysia,09,1988,75.26,Recreation & Culture
+Malaysia,09,1989,75.68,Recreation & Culture
+Malaysia,09,1990,76.27,Recreation & Culture
+Malaysia,09,1991,78.32,Recreation & Culture
+Malaysia,09,1992,78.32,Recreation & Culture
+Malaysia,09,1993,81.02,Recreation & Culture
+Malaysia,09,1994,81.53,Recreation & Culture
+Malaysia,09,1995,83.57,Recreation & Culture
+Malaysia,09,1996,86.32,Recreation & Culture
+Malaysia,09,1997,86.7,Recreation & Culture
+Malaysia,09,1998,89.46,Recreation & Culture
+Malaysia,09,1999,91.76,Recreation & Culture
+Malaysia,09,2000,92.28,Recreation & Culture
+Malaysia,09,2001,92.18,Recreation & Culture
+Malaysia,09,2002,92.38,Recreation & Culture
+Malaysia,09,2003,94.05,Recreation & Culture
+Malaysia,09,2004,93.19,Recreation & Culture
+Malaysia,09,2005,93.28,Recreation & Culture
+Malaysia,09,2006,93.94,Recreation & Culture
+Malaysia,09,2007,95.24,Recreation & Culture
+Malaysia,09,2008,96.88,Recreation & Culture
+Malaysia,09,2009,98.42,Recreation & Culture
+Malaysia,09,2010,99.98,Recreation & Culture
+Malaysia,09,2011,101.97,Recreation & Culture
+Malaysia,09,2012,103.18,Recreation & Culture
+Malaysia,09,2013,103.27,Recreation & Culture
+Malaysia,09,2014,104.93,Recreation & Culture
+Malaysia,09,2015,106.72,Recreation & Culture
+Malaysia,09,2016,109.43,Recreation & Culture
+Malaysia,09,2017,111.51,Recreation & Culture
+Malaysia,09,2018,111.01,Recreation & Culture
+Malaysia,09,2019,111.76,Recreation & Culture
+Malaysia,09,2020,112.33,Recreation & Culture
+Malaysia,09,2021,112.84,Recreation & Culture
+Malaysia,09,2022,115.36,Recreation & Culture
+Malaysia,09,2023,117.05,Recreation & Culture
+Malaysia,09,2024,119.18,Recreation & Culture
+Malaysia,09,2025,120.53,Recreation & Culture
+Malaysia,10,1980,,Education
+Malaysia,10,1981,,Education
+Malaysia,10,1982,,Education
+Malaysia,10,1983,,Education
+Malaysia,10,1984,,Education
+Malaysia,10,1985,,Education
+Malaysia,10,1986,,Education
+Malaysia,10,1987,,Education
+Malaysia,10,1988,,Education
+Malaysia,10,1989,,Education
+Malaysia,10,1990,,Education
+Malaysia,10,1991,,Education
+Malaysia,10,1992,,Education
+Malaysia,10,1993,,Education
+Malaysia,10,1994,,Education
+Malaysia,10,1995,,Education
+Malaysia,10,1996,,Education
+Malaysia,10,1997,,Education
+Malaysia,10,1998,,Education
+Malaysia,10,1999,,Education
+Malaysia,10,2000,,Education
+Malaysia,10,2001,,Education
+Malaysia,10,2002,,Education
+Malaysia,10,2003,87.97,Education
+Malaysia,10,2004,89.24,Education
+Malaysia,10,2005,90.8,Education
+Malaysia,10,2006,92.3,Education
+Malaysia,10,2007,93.88,Education
+Malaysia,10,2008,96.12,Education
+Malaysia,10,2009,98.38,Education
+Malaysia,10,2010,100.0,Education
+Malaysia,10,2011,102.23,Education
+Malaysia,10,2012,104.68,Education
+Malaysia,10,2013,107.22,Education
+Malaysia,10,2014,109.75,Education
+Malaysia,10,2015,112.4,Education
+Malaysia,10,2016,114.82,Education
+Malaysia,10,2017,116.71,Education
+Malaysia,10,2018,118.03,Education
+Malaysia,10,2019,119.69,Education
+Malaysia,10,2020,120.9,Education
+Malaysia,10,2021,121.05,Education
+Malaysia,10,2022,122.4,Education
+Malaysia,10,2023,124.67,Education
+Malaysia,10,2024,126.59,Education
+Malaysia,10,2025,129.46,Education
+Malaysia,11,1980,,Restaurants & Accommodation
+Malaysia,11,1981,,Restaurants & Accommodation
+Malaysia,11,1982,,Restaurants & Accommodation
+Malaysia,11,1983,,Restaurants & Accommodation
+Malaysia,11,1984,,Restaurants & Accommodation
+Malaysia,11,1985,,Restaurants & Accommodation
+Malaysia,11,1986,,Restaurants & Accommodation
+Malaysia,11,1987,,Restaurants & Accommodation
+Malaysia,11,1988,,Restaurants & Accommodation
+Malaysia,11,1989,,Restaurants & Accommodation
+Malaysia,11,1990,,Restaurants & Accommodation
+Malaysia,11,1991,,Restaurants & Accommodation
+Malaysia,11,1992,,Restaurants & Accommodation
+Malaysia,11,1993,,Restaurants & Accommodation
+Malaysia,11,1994,,Restaurants & Accommodation
+Malaysia,11,1995,,Restaurants & Accommodation
+Malaysia,11,1996,,Restaurants & Accommodation
+Malaysia,11,1997,,Restaurants & Accommodation
+Malaysia,11,1998,,Restaurants & Accommodation
+Malaysia,11,1999,,Restaurants & Accommodation
+Malaysia,11,2000,,Restaurants & Accommodation
+Malaysia,11,2001,,Restaurants & Accommodation
+Malaysia,11,2002,,Restaurants & Accommodation
+Malaysia,11,2003,79.03,Restaurants & Accommodation
+Malaysia,11,2004,80.38,Restaurants & Accommodation
+Malaysia,11,2005,83.2,Restaurants & Accommodation
+Malaysia,11,2006,86.27,Restaurants & Accommodation
+Malaysia,11,2007,89.47,Restaurants & Accommodation
+Malaysia,11,2008,95.35,Restaurants & Accommodation
+Malaysia,11,2009,98.14,Restaurants & Accommodation
+Malaysia,11,2010,100.0,Restaurants & Accommodation
+Malaysia,11,2011,105.87,Restaurants & Accommodation
+Malaysia,11,2012,109.01,Restaurants & Accommodation
+Malaysia,11,2013,111.67,Restaurants & Accommodation
+Malaysia,11,2014,116.85,Restaurants & Accommodation
+Malaysia,11,2015,121.74,Restaurants & Accommodation
+Malaysia,11,2016,125.11,Restaurants & Accommodation
+Malaysia,11,2017,128.24,Restaurants & Accommodation
+Malaysia,11,2018,130.18,Restaurants & Accommodation
+Malaysia,11,2019,131.78,Restaurants & Accommodation
+Malaysia,11,2020,132.37,Restaurants & Accommodation
+Malaysia,11,2021,132.9,Restaurants & Accommodation
+Malaysia,11,2022,139.53,Restaurants & Accommodation
+Malaysia,11,2023,147.27,Restaurants & Accommodation
+Malaysia,11,2024,151.86,Restaurants & Accommodation
+Malaysia,11,2025,156.72,Restaurants & Accommodation
+Malaysia,12,1980,,Insurance & Financial
+Malaysia,12,1981,,Insurance & Financial
+Malaysia,12,1982,,Insurance & Financial
+Malaysia,12,1983,,Insurance & Financial
+Malaysia,12,1984,,Insurance & Financial
+Malaysia,12,1985,,Insurance & Financial
+Malaysia,12,1986,,Insurance & Financial
+Malaysia,12,1987,,Insurance & Financial
+Malaysia,12,1988,,Insurance & Financial
+Malaysia,12,1989,,Insurance & Financial
+Malaysia,12,1990,,Insurance & Financial
+Malaysia,12,1991,,Insurance & Financial
+Malaysia,12,1992,,Insurance & Financial
+Malaysia,12,1993,,Insurance & Financial
+Malaysia,12,1994,,Insurance & Financial
+Malaysia,12,1995,,Insurance & Financial
+Malaysia,12,1996,,Insurance & Financial
+Malaysia,12,1997,,Insurance & Financial
+Malaysia,12,1998,,Insurance & Financial
+Malaysia,12,1999,,Insurance & Financial
+Malaysia,12,2000,,Insurance & Financial
+Malaysia,12,2001,,Insurance & Financial
+Malaysia,12,2002,,Insurance & Financial
+Malaysia,12,2003,,Insurance & Financial
+Malaysia,12,2004,,Insurance & Financial
+Malaysia,12,2005,,Insurance & Financial
+Malaysia,12,2006,,Insurance & Financial
+Malaysia,12,2007,,Insurance & Financial
+Malaysia,12,2008,,Insurance & Financial
+Malaysia,12,2009,,Insurance & Financial
+Malaysia,12,2010,99.98,Insurance & Financial
+Malaysia,12,2011,100.14,Insurance & Financial
+Malaysia,12,2012,101.4,Insurance & Financial
+Malaysia,12,2013,102.99,Insurance & Financial
+Malaysia,12,2014,104.48,Insurance & Financial
+Malaysia,12,2015,108.77,Insurance & Financial
+Malaysia,12,2016,111.25,Insurance & Financial
+Malaysia,12,2017,111.6,Insurance & Financial
+Malaysia,12,2018,110.28,Insurance & Financial
+Malaysia,12,2019,109.89,Insurance & Financial
+Malaysia,12,2020,109.88,Insurance & Financial
+Malaysia,12,2021,109.9,Insurance & Financial
+Malaysia,12,2022,110.08,Insurance & Financial
+Malaysia,12,2023,110.24,Insurance & Financial
+Malaysia,12,2024,110.5,Insurance & Financial
+Malaysia,12,2025,114.32,Insurance & Financial
+Malaysia,13,1980,,Personal Care & Misc
+Malaysia,13,1981,,Personal Care & Misc
+Malaysia,13,1982,,Personal Care & Misc
+Malaysia,13,1983,,Personal Care & Misc
+Malaysia,13,1984,,Personal Care & Misc
+Malaysia,13,1985,,Personal Care & Misc
+Malaysia,13,1986,,Personal Care & Misc
+Malaysia,13,1987,,Personal Care & Misc
+Malaysia,13,1988,,Personal Care & Misc
+Malaysia,13,1989,,Personal Care & Misc
+Malaysia,13,1990,,Personal Care & Misc
+Malaysia,13,1991,,Personal Care & Misc
+Malaysia,13,1992,,Personal Care & Misc
+Malaysia,13,1993,,Personal Care & Misc
+Malaysia,13,1994,,Personal Care & Misc
+Malaysia,13,1995,,Personal Care & Misc
+Malaysia,13,1996,,Personal Care & Misc
+Malaysia,13,1997,,Personal Care & Misc
+Malaysia,13,1998,,Personal Care & Misc
+Malaysia,13,1999,,Personal Care & Misc
+Malaysia,13,2000,,Personal Care & Misc
+Malaysia,13,2001,,Personal Care & Misc
+Malaysia,13,2002,,Personal Care & Misc
+Malaysia,13,2003,85.71,Personal Care & Misc
+Malaysia,13,2004,86.88,Personal Care & Misc
+Malaysia,13,2005,88.02,Personal Care & Misc
+Malaysia,13,2006,89.98,Personal Care & Misc
+Malaysia,13,2007,90.82,Personal Care & Misc
+Malaysia,13,2008,93.88,Personal Care & Misc
+Malaysia,13,2009,97.34,Personal Care & Misc
+Malaysia,13,2010,100.02,Personal Care & Misc
+Malaysia,13,2011,102.42,Personal Care & Misc
+Malaysia,13,2012,104.4,Personal Care & Misc
+Malaysia,13,2013,104.72,Personal Care & Misc
+Malaysia,13,2014,105.35,Personal Care & Misc
+Malaysia,13,2015,109.72,Personal Care & Misc
+Malaysia,13,2016,112.88,Personal Care & Misc
+Malaysia,13,2017,114.19,Personal Care & Misc
+Malaysia,13,2018,112.58,Personal Care & Misc
+Malaysia,13,2019,113.0,Personal Care & Misc
+Malaysia,13,2020,115.99,Personal Care & Misc
+Malaysia,13,2021,116.56,Personal Care & Misc
+Malaysia,13,2022,118.87,Personal Care & Misc
+Malaysia,13,2023,121.81,Personal Care & Misc
+Malaysia,13,2024,125.47,Personal Care & Misc
+Malaysia,13,2025,130.99,Personal Care & Misc
+Malaysia,overall,1980,41.19,Overall
+Malaysia,overall,1981,45.18,Overall
+Malaysia,overall,1982,47.76,Overall
+Malaysia,overall,1983,49.54,Overall
+Malaysia,overall,1984,51.29,Overall
+Malaysia,overall,1985,51.51,Overall
+Malaysia,overall,1986,51.79,Overall
+Malaysia,overall,1987,52.25,Overall
+Malaysia,overall,1988,53.55,Overall
+Malaysia,overall,1989,55.06,Overall
+Malaysia,overall,1990,56.76,Overall
+Malaysia,overall,1991,59.21,Overall
+Malaysia,overall,1992,62.03,Overall
+Malaysia,overall,1993,64.23,Overall
+Malaysia,overall,1994,66.59,Overall
+Malaysia,overall,1995,68.9,Overall
+Malaysia,overall,1996,71.32,Overall
+Malaysia,overall,1997,73.19,Overall
+Malaysia,overall,1998,77.07,Overall
+Malaysia,overall,1999,79.17,Overall
+Malaysia,overall,2000,80.43,Overall
+Malaysia,overall,2001,81.56,Overall
+Malaysia,overall,2002,83.04,Overall
+Malaysia,overall,2003,83.92,Overall
+Malaysia,overall,2004,85.13,Overall
+Malaysia,overall,2005,87.69,Overall
+Malaysia,overall,2006,90.87,Overall
+Malaysia,overall,2007,92.71,Overall
+Malaysia,overall,2008,97.74,Overall
+Malaysia,overall,2009,98.32,Overall
+Malaysia,overall,2010,100.02,Overall
+Malaysia,overall,2011,103.2,Overall
+Malaysia,overall,2012,104.91,Overall
+Malaysia,overall,2013,107.12,Overall
+Malaysia,overall,2014,110.48,Overall
+Malaysia,overall,2015,112.81,Overall
+Malaysia,overall,2016,115.15,Overall
+Malaysia,overall,2017,119.52,Overall
+Malaysia,overall,2018,120.68,Overall
+Malaysia,overall,2019,121.48,Overall
+Malaysia,overall,2020,120.1,Overall
+Malaysia,overall,2021,123.08,Overall
+Malaysia,overall,2022,127.23,Overall
+Malaysia,overall,2023,130.4,Overall
+Malaysia,overall,2024,132.79,Overall
+Malaysia,overall,2025,134.62,Overall
+Melaka,01,2010,100.0,Food & Beverages
+Melaka,01,2011,105.0,Food & Beverages
+Melaka,01,2012,108.27,Food & Beverages
+Melaka,01,2013,112.71,Food & Beverages
+Melaka,01,2014,116.45,Food & Beverages
+Melaka,01,2015,120.61,Food & Beverages
+Melaka,01,2016,126.18,Food & Beverages
+Melaka,01,2017,132.23,Food & Beverages
+Melaka,01,2018,133.98,Food & Beverages
+Melaka,01,2019,135.7,Food & Beverages
+Melaka,01,2020,136.7,Food & Beverages
+Melaka,01,2021,138.64,Food & Beverages
+Melaka,01,2022,145.05,Food & Beverages
+Melaka,01,2023,151.8,Food & Beverages
+Melaka,01,2024,153.42,Food & Beverages
+Melaka,01,2025,157.11,Food & Beverages
+Melaka,02,2010,100.0,Alcohol & Tobacco
+Melaka,02,2011,104.77,Alcohol & Tobacco
+Melaka,02,2012,105.44,Alcohol & Tobacco
+Melaka,02,2013,111.99,Alcohol & Tobacco
+Melaka,02,2014,125.26,Alcohol & Tobacco
+Melaka,02,2015,142.41,Alcohol & Tobacco
+Melaka,02,2016,167.07,Alcohol & Tobacco
+Melaka,02,2017,168.25,Alcohol & Tobacco
+Melaka,02,2018,168.04,Alcohol & Tobacco
+Melaka,02,2019,169.6,Alcohol & Tobacco
+Melaka,02,2020,168.96,Alcohol & Tobacco
+Melaka,02,2021,169.48,Alcohol & Tobacco
+Melaka,02,2022,170.28,Alcohol & Tobacco
+Melaka,02,2023,171.07,Alcohol & Tobacco
+Melaka,02,2024,171.52,Alcohol & Tobacco
+Melaka,02,2025,173.08,Alcohol & Tobacco
+Melaka,03,2010,100.0,Clothing & Footwear
+Melaka,03,2011,97.48,Clothing & Footwear
+Melaka,03,2012,95.34,Clothing & Footwear
+Melaka,03,2013,92.76,Clothing & Footwear
+Melaka,03,2014,91.01,Clothing & Footwear
+Melaka,03,2015,89.45,Clothing & Footwear
+Melaka,03,2016,86.94,Clothing & Footwear
+Melaka,03,2017,86.62,Clothing & Footwear
+Melaka,03,2018,82.78,Clothing & Footwear
+Melaka,03,2019,79.23,Clothing & Footwear
+Melaka,03,2020,77.78,Clothing & Footwear
+Melaka,03,2021,76.38,Clothing & Footwear
+Melaka,03,2022,74.92,Clothing & Footwear
+Melaka,03,2023,74.32,Clothing & Footwear
+Melaka,03,2024,74.69,Clothing & Footwear
+Melaka,03,2025,73.49,Clothing & Footwear
+Melaka,04,2010,99.99,Housing & Utilities
+Melaka,04,2011,101.34,Housing & Utilities
+Melaka,04,2012,103.02,Housing & Utilities
+Melaka,04,2013,104.17,Housing & Utilities
+Melaka,04,2014,109.15,Housing & Utilities
+Melaka,04,2015,114.03,Housing & Utilities
+Melaka,04,2016,117.26,Housing & Utilities
+Melaka,04,2017,119.1,Housing & Utilities
+Melaka,04,2018,122.95,Housing & Utilities
+Melaka,04,2019,124.61,Housing & Utilities
+Melaka,04,2020,120.46,Housing & Utilities
+Melaka,04,2021,123.38,Housing & Utilities
+Melaka,04,2022,125.86,Housing & Utilities
+Melaka,04,2023,127.74,Housing & Utilities
+Melaka,04,2024,131.42,Housing & Utilities
+Melaka,04,2025,133.88,Housing & Utilities
+Melaka,05,2010,100.02,Furnishings & Household
+Melaka,05,2011,101.58,Furnishings & Household
+Melaka,05,2012,104.76,Furnishings & Household
+Melaka,05,2013,107.53,Furnishings & Household
+Melaka,05,2014,109.78,Furnishings & Household
+Melaka,05,2015,112.12,Furnishings & Household
+Melaka,05,2016,114.79,Furnishings & Household
+Melaka,05,2017,118.2,Furnishings & Household
+Melaka,05,2018,117.78,Furnishings & Household
+Melaka,05,2019,118.22,Furnishings & Household
+Melaka,05,2020,117.8,Furnishings & Household
+Melaka,05,2021,119.0,Furnishings & Household
+Melaka,05,2022,123.0,Furnishings & Household
+Melaka,05,2023,125.9,Furnishings & Household
+Melaka,05,2024,127.12,Furnishings & Household
+Melaka,05,2025,127.5,Furnishings & Household
+Melaka,06,2010,99.98,Health
+Melaka,06,2011,102.33,Health
+Melaka,06,2012,103.77,Health
+Melaka,06,2013,106.59,Health
+Melaka,06,2014,109.62,Health
+Melaka,06,2015,112.98,Health
+Melaka,06,2016,115.03,Health
+Melaka,06,2017,117.62,Health
+Melaka,06,2018,118.81,Health
+Melaka,06,2019,119.59,Health
+Melaka,06,2020,120.42,Health
+Melaka,06,2021,119.53,Health
+Melaka,06,2022,120.55,Health
+Melaka,06,2023,123.1,Health
+Melaka,06,2024,124.98,Health
+Melaka,06,2025,126.28,Health
+Melaka,07,2010,99.98,Transport
+Melaka,07,2011,103.77,Transport
+Melaka,07,2012,104.58,Transport
+Melaka,07,2013,106.4,Transport
+Melaka,07,2014,110.56,Transport
+Melaka,07,2015,104.73,Transport
+Melaka,07,2016,100.18,Transport
+Melaka,07,2017,111.15,Transport
+Melaka,07,2018,111.78,Transport
+Melaka,07,2019,107.99,Transport
+Melaka,07,2020,97.48,Transport
+Melaka,07,2021,106.68,Transport
+Melaka,07,2022,109.47,Transport
+Melaka,07,2023,111.49,Transport
+Melaka,07,2024,112.42,Transport
+Melaka,07,2025,113.5,Transport
+Melaka,08,2010,100.0,Information & Communication
+Melaka,08,2011,98.12,Information & Communication
+Melaka,08,2012,96.89,Information & Communication
+Melaka,08,2013,96.11,Information & Communication
+Melaka,08,2014,95.38,Information & Communication
+Melaka,08,2015,98.71,Information & Communication
+Melaka,08,2016,99.88,Information & Communication
+Melaka,08,2017,99.09,Information & Communication
+Melaka,08,2018,96.32,Information & Communication
+Melaka,08,2019,95.99,Information & Communication
+Melaka,08,2020,97.8,Information & Communication
+Melaka,08,2021,97.78,Information & Communication
+Melaka,08,2022,97.7,Information & Communication
+Melaka,08,2023,96.04,Information & Communication
+Melaka,08,2024,95.27,Information & Communication
+Melaka,08,2025,91.21,Information & Communication
+Melaka,09,2010,100.0,Recreation & Culture
+Melaka,09,2011,103.89,Recreation & Culture
+Melaka,09,2012,106.43,Recreation & Culture
+Melaka,09,2013,105.57,Recreation & Culture
+Melaka,09,2014,106.34,Recreation & Culture
+Melaka,09,2015,107.5,Recreation & Culture
+Melaka,09,2016,109.62,Recreation & Culture
+Melaka,09,2017,112.27,Recreation & Culture
+Melaka,09,2018,112.07,Recreation & Culture
+Melaka,09,2019,112.86,Recreation & Culture
+Melaka,09,2020,113.16,Recreation & Culture
+Melaka,09,2021,113.21,Recreation & Culture
+Melaka,09,2022,114.92,Recreation & Culture
+Melaka,09,2023,115.57,Recreation & Culture
+Melaka,09,2024,116.84,Recreation & Culture
+Melaka,09,2025,116.98,Recreation & Culture
+Melaka,10,2010,100.0,Education
+Melaka,10,2011,105.6,Education
+Melaka,10,2012,109.96,Education
+Melaka,10,2013,112.4,Education
+Melaka,10,2014,116.8,Education
+Melaka,10,2015,121.35,Education
+Melaka,10,2016,123.6,Education
+Melaka,10,2017,125.52,Education
+Melaka,10,2018,125.94,Education
+Melaka,10,2019,129.8,Education
+Melaka,10,2020,130.88,Education
+Melaka,10,2021,131.15,Education
+Melaka,10,2022,131.2,Education
+Melaka,10,2023,132.62,Education
+Melaka,10,2024,134.47,Education
+Melaka,10,2025,137.96,Education
+Melaka,11,2010,100.0,Restaurants & Accommodation
+Melaka,11,2011,104.98,Restaurants & Accommodation
+Melaka,11,2012,108.56,Restaurants & Accommodation
+Melaka,11,2013,110.79,Restaurants & Accommodation
+Melaka,11,2014,115.48,Restaurants & Accommodation
+Melaka,11,2015,118.46,Restaurants & Accommodation
+Melaka,11,2016,118.98,Restaurants & Accommodation
+Melaka,11,2017,124.06,Restaurants & Accommodation
+Melaka,11,2018,126.08,Restaurants & Accommodation
+Melaka,11,2019,126.6,Restaurants & Accommodation
+Melaka,11,2020,126.32,Restaurants & Accommodation
+Melaka,11,2021,126.34,Restaurants & Accommodation
+Melaka,11,2022,132.84,Restaurants & Accommodation
+Melaka,11,2023,137.4,Restaurants & Accommodation
+Melaka,11,2024,138.4,Restaurants & Accommodation
+Melaka,11,2025,142.4,Restaurants & Accommodation
+Melaka,12,2010,100.0,Insurance & Financial
+Melaka,12,2011,100.0,Insurance & Financial
+Melaka,12,2012,100.59,Insurance & Financial
+Melaka,12,2013,101.29,Insurance & Financial
+Melaka,12,2014,101.45,Insurance & Financial
+Melaka,12,2015,106.6,Insurance & Financial
+Melaka,12,2016,110.65,Insurance & Financial
+Melaka,12,2017,110.6,Insurance & Financial
+Melaka,12,2018,110.33,Insurance & Financial
+Melaka,12,2019,110.0,Insurance & Financial
+Melaka,12,2020,110.0,Insurance & Financial
+Melaka,12,2021,110.29,Insurance & Financial
+Melaka,12,2022,111.25,Insurance & Financial
+Melaka,12,2023,112.56,Insurance & Financial
+Melaka,12,2024,112.6,Insurance & Financial
+Melaka,12,2025,116.2,Insurance & Financial
+Melaka,13,2010,100.0,Personal Care & Misc
+Melaka,13,2011,102.12,Personal Care & Misc
+Melaka,13,2012,104.13,Personal Care & Misc
+Melaka,13,2013,104.21,Personal Care & Misc
+Melaka,13,2014,104.74,Personal Care & Misc
+Melaka,13,2015,109.23,Personal Care & Misc
+Melaka,13,2016,112.37,Personal Care & Misc
+Melaka,13,2017,114.19,Personal Care & Misc
+Melaka,13,2018,112.19,Personal Care & Misc
+Melaka,13,2019,112.76,Personal Care & Misc
+Melaka,13,2020,114.72,Personal Care & Misc
+Melaka,13,2021,115.05,Personal Care & Misc
+Melaka,13,2022,117.16,Personal Care & Misc
+Melaka,13,2023,119.48,Personal Care & Misc
+Melaka,13,2024,123.48,Personal Care & Misc
+Melaka,13,2025,130.08,Personal Care & Misc
+Melaka,overall,2010,99.99,Overall
+Melaka,overall,2011,102.92,Overall
+Melaka,overall,2012,104.76,Overall
+Melaka,overall,2013,106.79,Overall
+Melaka,overall,2014,110.21,Overall
+Melaka,overall,2015,112.4,Overall
+Melaka,overall,2016,114.65,Overall
+Melaka,overall,2017,119.41,Overall
+Melaka,overall,2018,120.25,Overall
+Melaka,overall,2019,120.35,Overall
+Melaka,overall,2020,118.08,Overall
+Melaka,overall,2021,120.86,Overall
+Melaka,overall,2022,124.19,Overall
+Melaka,overall,2023,127.16,Overall
+Melaka,overall,2024,128.86,Overall
+Melaka,overall,2025,130.78,Overall
+Negeri Sembilan,01,2010,99.99,Food & Beverages
+Negeri Sembilan,01,2011,105.75,Food & Beverages
+Negeri Sembilan,01,2012,107.61,Food & Beverages
+Negeri Sembilan,01,2013,111.01,Food & Beverages
+Negeri Sembilan,01,2014,113.82,Food & Beverages
+Negeri Sembilan,01,2015,118.95,Food & Beverages
+Negeri Sembilan,01,2016,124.14,Food & Beverages
+Negeri Sembilan,01,2017,128.58,Food & Beverages
+Negeri Sembilan,01,2018,130.55,Food & Beverages
+Negeri Sembilan,01,2019,132.51,Food & Beverages
+Negeri Sembilan,01,2020,134.1,Food & Beverages
+Negeri Sembilan,01,2021,136.22,Food & Beverages
+Negeri Sembilan,01,2022,142.75,Food & Beverages
+Negeri Sembilan,01,2023,149.22,Food & Beverages
+Negeri Sembilan,01,2024,150.96,Food & Beverages
+Negeri Sembilan,01,2025,155.75,Food & Beverages
+Negeri Sembilan,02,2010,100.01,Alcohol & Tobacco
+Negeri Sembilan,02,2011,104.8,Alcohol & Tobacco
+Negeri Sembilan,02,2012,104.87,Alcohol & Tobacco
+Negeri Sembilan,02,2013,111.23,Alcohol & Tobacco
+Negeri Sembilan,02,2014,124.48,Alcohol & Tobacco
+Negeri Sembilan,02,2015,141.82,Alcohol & Tobacco
+Negeri Sembilan,02,2016,165.8,Alcohol & Tobacco
+Negeri Sembilan,02,2017,165.88,Alcohol & Tobacco
+Negeri Sembilan,02,2018,166.55,Alcohol & Tobacco
+Negeri Sembilan,02,2019,170.3,Alcohol & Tobacco
+Negeri Sembilan,02,2020,170.29,Alcohol & Tobacco
+Negeri Sembilan,02,2021,170.62,Alcohol & Tobacco
+Negeri Sembilan,02,2022,171.04,Alcohol & Tobacco
+Negeri Sembilan,02,2023,171.83,Alcohol & Tobacco
+Negeri Sembilan,02,2024,172.86,Alcohol & Tobacco
+Negeri Sembilan,02,2025,174.99,Alcohol & Tobacco
+Negeri Sembilan,03,2010,100.01,Clothing & Footwear
+Negeri Sembilan,03,2011,99.85,Clothing & Footwear
+Negeri Sembilan,03,2012,98.57,Clothing & Footwear
+Negeri Sembilan,03,2013,98.02,Clothing & Footwear
+Negeri Sembilan,03,2014,98.26,Clothing & Footwear
+Negeri Sembilan,03,2015,99.79,Clothing & Footwear
+Negeri Sembilan,03,2016,100.91,Clothing & Footwear
+Negeri Sembilan,03,2017,102.08,Clothing & Footwear
+Negeri Sembilan,03,2018,101.58,Clothing & Footwear
+Negeri Sembilan,03,2019,100.06,Clothing & Footwear
+Negeri Sembilan,03,2020,99.54,Clothing & Footwear
+Negeri Sembilan,03,2021,99.39,Clothing & Footwear
+Negeri Sembilan,03,2022,99.76,Clothing & Footwear
+Negeri Sembilan,03,2023,100.06,Clothing & Footwear
+Negeri Sembilan,03,2024,100.18,Clothing & Footwear
+Negeri Sembilan,03,2025,101.58,Clothing & Footwear
+Negeri Sembilan,04,2010,100.0,Housing & Utilities
+Negeri Sembilan,04,2011,101.71,Housing & Utilities
+Negeri Sembilan,04,2012,103.32,Housing & Utilities
+Negeri Sembilan,04,2013,105.11,Housing & Utilities
+Negeri Sembilan,04,2014,107.28,Housing & Utilities
+Negeri Sembilan,04,2015,110.98,Housing & Utilities
+Negeri Sembilan,04,2016,113.33,Housing & Utilities
+Negeri Sembilan,04,2017,116.28,Housing & Utilities
+Negeri Sembilan,04,2018,118.22,Housing & Utilities
+Negeri Sembilan,04,2019,120.28,Housing & Utilities
+Negeri Sembilan,04,2020,116.58,Housing & Utilities
+Negeri Sembilan,04,2021,119.64,Housing & Utilities
+Negeri Sembilan,04,2022,121.91,Housing & Utilities
+Negeri Sembilan,04,2023,123.37,Housing & Utilities
+Negeri Sembilan,04,2024,126.28,Housing & Utilities
+Negeri Sembilan,04,2025,127.78,Housing & Utilities
+Negeri Sembilan,05,2010,99.99,Furnishings & Household
+Negeri Sembilan,05,2011,101.88,Furnishings & Household
+Negeri Sembilan,05,2012,104.92,Furnishings & Household
+Negeri Sembilan,05,2013,106.77,Furnishings & Household
+Negeri Sembilan,05,2014,107.73,Furnishings & Household
+Negeri Sembilan,05,2015,110.67,Furnishings & Household
+Negeri Sembilan,05,2016,112.07,Furnishings & Household
+Negeri Sembilan,05,2017,114.33,Furnishings & Household
+Negeri Sembilan,05,2018,114.84,Furnishings & Household
+Negeri Sembilan,05,2019,115.0,Furnishings & Household
+Negeri Sembilan,05,2020,114.97,Furnishings & Household
+Negeri Sembilan,05,2021,116.08,Furnishings & Household
+Negeri Sembilan,05,2022,118.73,Furnishings & Household
+Negeri Sembilan,05,2023,120.53,Furnishings & Household
+Negeri Sembilan,05,2024,121.33,Furnishings & Household
+Negeri Sembilan,05,2025,122.4,Furnishings & Household
+Negeri Sembilan,06,2010,99.99,Health
+Negeri Sembilan,06,2011,103.04,Health
+Negeri Sembilan,06,2012,103.59,Health
+Negeri Sembilan,06,2013,105.76,Health
+Negeri Sembilan,06,2014,108.64,Health
+Negeri Sembilan,06,2015,113.38,Health
+Negeri Sembilan,06,2016,117.01,Health
+Negeri Sembilan,06,2017,120.74,Health
+Negeri Sembilan,06,2018,123.41,Health
+Negeri Sembilan,06,2019,125.05,Health
+Negeri Sembilan,06,2020,125.89,Health
+Negeri Sembilan,06,2021,126.12,Health
+Negeri Sembilan,06,2022,127.36,Health
+Negeri Sembilan,06,2023,128.83,Health
+Negeri Sembilan,06,2024,129.49,Health
+Negeri Sembilan,06,2025,131.17,Health
+Negeri Sembilan,07,2010,100.01,Transport
+Negeri Sembilan,07,2011,105.43,Transport
+Negeri Sembilan,07,2012,106.17,Transport
+Negeri Sembilan,07,2013,108.7,Transport
+Negeri Sembilan,07,2014,115.48,Transport
+Negeri Sembilan,07,2015,109.29,Transport
+Negeri Sembilan,07,2016,102.83,Transport
+Negeri Sembilan,07,2017,117.82,Transport
+Negeri Sembilan,07,2018,120.08,Transport
+Negeri Sembilan,07,2019,116.05,Transport
+Negeri Sembilan,07,2020,102.39,Transport
+Negeri Sembilan,07,2021,114.38,Transport
+Negeri Sembilan,07,2022,117.93,Transport
+Negeri Sembilan,07,2023,118.55,Transport
+Negeri Sembilan,07,2024,119.09,Transport
+Negeri Sembilan,07,2025,119.9,Transport
+Negeri Sembilan,08,2010,100.0,Information & Communication
+Negeri Sembilan,08,2011,100.13,Information & Communication
+Negeri Sembilan,08,2012,99.62,Information & Communication
+Negeri Sembilan,08,2013,99.17,Information & Communication
+Negeri Sembilan,08,2014,98.59,Information & Communication
+Negeri Sembilan,08,2015,100.58,Information & Communication
+Negeri Sembilan,08,2016,99.6,Information & Communication
+Negeri Sembilan,08,2017,99.57,Information & Communication
+Negeri Sembilan,08,2018,98.72,Information & Communication
+Negeri Sembilan,08,2019,100.05,Information & Communication
+Negeri Sembilan,08,2020,102.6,Information & Communication
+Negeri Sembilan,08,2021,102.6,Information & Communication
+Negeri Sembilan,08,2022,102.6,Information & Communication
+Negeri Sembilan,08,2023,99.19,Information & Communication
+Negeri Sembilan,08,2024,97.62,Information & Communication
+Negeri Sembilan,08,2025,93.52,Information & Communication
+Negeri Sembilan,09,2010,100.0,Recreation & Culture
+Negeri Sembilan,09,2011,102.73,Recreation & Culture
+Negeri Sembilan,09,2012,104.24,Recreation & Culture
+Negeri Sembilan,09,2013,104.48,Recreation & Culture
+Negeri Sembilan,09,2014,106.87,Recreation & Culture
+Negeri Sembilan,09,2015,108.12,Recreation & Culture
+Negeri Sembilan,09,2016,109.98,Recreation & Culture
+Negeri Sembilan,09,2017,112.17,Recreation & Culture
+Negeri Sembilan,09,2018,112.47,Recreation & Culture
+Negeri Sembilan,09,2019,114.78,Recreation & Culture
+Negeri Sembilan,09,2020,115.62,Recreation & Culture
+Negeri Sembilan,09,2021,115.58,Recreation & Culture
+Negeri Sembilan,09,2022,117.02,Recreation & Culture
+Negeri Sembilan,09,2023,117.48,Recreation & Culture
+Negeri Sembilan,09,2024,120.84,Recreation & Culture
+Negeri Sembilan,09,2025,123.28,Recreation & Culture
+Negeri Sembilan,10,2010,99.97,Education
+Negeri Sembilan,10,2011,101.51,Education
+Negeri Sembilan,10,2012,102.8,Education
+Negeri Sembilan,10,2013,106.88,Education
+Negeri Sembilan,10,2014,108.17,Education
+Negeri Sembilan,10,2015,112.03,Education
+Negeri Sembilan,10,2016,112.99,Education
+Negeri Sembilan,10,2017,113.98,Education
+Negeri Sembilan,10,2018,113.81,Education
+Negeri Sembilan,10,2019,114.4,Education
+Negeri Sembilan,10,2020,115.07,Education
+Negeri Sembilan,10,2021,114.86,Education
+Negeri Sembilan,10,2022,115.1,Education
+Negeri Sembilan,10,2023,116.14,Education
+Negeri Sembilan,10,2024,117.58,Education
+Negeri Sembilan,10,2025,120.29,Education
+Negeri Sembilan,11,2010,100.01,Restaurants & Accommodation
+Negeri Sembilan,11,2011,106.43,Restaurants & Accommodation
+Negeri Sembilan,11,2012,108.48,Restaurants & Accommodation
+Negeri Sembilan,11,2013,110.16,Restaurants & Accommodation
+Negeri Sembilan,11,2014,113.58,Restaurants & Accommodation
+Negeri Sembilan,11,2015,118.18,Restaurants & Accommodation
+Negeri Sembilan,11,2016,119.36,Restaurants & Accommodation
+Negeri Sembilan,11,2017,123.44,Restaurants & Accommodation
+Negeri Sembilan,11,2018,124.06,Restaurants & Accommodation
+Negeri Sembilan,11,2019,125.42,Restaurants & Accommodation
+Negeri Sembilan,11,2020,124.93,Restaurants & Accommodation
+Negeri Sembilan,11,2021,124.97,Restaurants & Accommodation
+Negeri Sembilan,11,2022,129.74,Restaurants & Accommodation
+Negeri Sembilan,11,2023,133.09,Restaurants & Accommodation
+Negeri Sembilan,11,2024,136.85,Restaurants & Accommodation
+Negeri Sembilan,11,2025,143.34,Restaurants & Accommodation
+Negeri Sembilan,12,2010,100.0,Insurance & Financial
+Negeri Sembilan,12,2011,100.0,Insurance & Financial
+Negeri Sembilan,12,2012,100.0,Insurance & Financial
+Negeri Sembilan,12,2013,100.0,Insurance & Financial
+Negeri Sembilan,12,2014,100.0,Insurance & Financial
+Negeri Sembilan,12,2015,100.0,Insurance & Financial
+Negeri Sembilan,12,2016,100.0,Insurance & Financial
+Negeri Sembilan,12,2017,100.64,Insurance & Financial
+Negeri Sembilan,12,2018,101.19,Insurance & Financial
+Negeri Sembilan,12,2019,101.6,Insurance & Financial
+Negeri Sembilan,12,2020,101.6,Insurance & Financial
+Negeri Sembilan,12,2021,101.6,Insurance & Financial
+Negeri Sembilan,12,2022,101.6,Insurance & Financial
+Negeri Sembilan,12,2023,101.6,Insurance & Financial
+Negeri Sembilan,12,2024,101.6,Insurance & Financial
+Negeri Sembilan,12,2025,102.2,Insurance & Financial
+Negeri Sembilan,13,2010,99.99,Personal Care & Misc
+Negeri Sembilan,13,2011,101.19,Personal Care & Misc
+Negeri Sembilan,13,2012,102.4,Personal Care & Misc
+Negeri Sembilan,13,2013,102.06,Personal Care & Misc
+Negeri Sembilan,13,2014,102.11,Personal Care & Misc
+Negeri Sembilan,13,2015,104.99,Personal Care & Misc
+Negeri Sembilan,13,2016,107.39,Personal Care & Misc
+Negeri Sembilan,13,2017,108.88,Personal Care & Misc
+Negeri Sembilan,13,2018,108.62,Personal Care & Misc
+Negeri Sembilan,13,2019,109.36,Personal Care & Misc
+Negeri Sembilan,13,2020,111.06,Personal Care & Misc
+Negeri Sembilan,13,2021,111.22,Personal Care & Misc
+Negeri Sembilan,13,2022,112.11,Personal Care & Misc
+Negeri Sembilan,13,2023,113.42,Personal Care & Misc
+Negeri Sembilan,13,2024,115.61,Personal Care & Misc
+Negeri Sembilan,13,2025,120.27,Personal Care & Misc
+Negeri Sembilan,overall,2010,100.0,Overall
+Negeri Sembilan,overall,2011,103.74,Overall
+Negeri Sembilan,overall,2012,105.07,Overall
+Negeri Sembilan,overall,2013,107.3,Overall
+Negeri Sembilan,overall,2014,110.43,Overall
+Negeri Sembilan,overall,2015,113.16,Overall
+Negeri Sembilan,overall,2016,115.41,Overall
+Negeri Sembilan,overall,2017,120.22,Overall
+Negeri Sembilan,overall,2018,121.63,Overall
+Negeri Sembilan,overall,2019,122.48,Overall
+Negeri Sembilan,overall,2020,120.5,Overall
+Negeri Sembilan,overall,2021,123.59,Overall
+Negeri Sembilan,overall,2022,126.98,Overall
+Negeri Sembilan,overall,2023,129.47,Overall
+Negeri Sembilan,overall,2024,131.07,Overall
+Negeri Sembilan,overall,2025,133.27,Overall
+Pahang,01,2010,100.01,Food & Beverages
+Pahang,01,2011,104.82,Food & Beverages
+Pahang,01,2012,108.16,Food & Beverages
+Pahang,01,2013,112.98,Food & Beverages
+Pahang,01,2014,117.28,Food & Beverages
+Pahang,01,2015,121.32,Food & Beverages
+Pahang,01,2016,125.72,Food & Beverages
+Pahang,01,2017,128.92,Food & Beverages
+Pahang,01,2018,130.33,Food & Beverages
+Pahang,01,2019,131.54,Food & Beverages
+Pahang,01,2020,133.3,Food & Beverages
+Pahang,01,2021,136.26,Food & Beverages
+Pahang,01,2022,142.99,Food & Beverages
+Pahang,01,2023,149.98,Food & Beverages
+Pahang,01,2024,153.0,Food & Beverages
+Pahang,01,2025,156.11,Food & Beverages
+Pahang,02,2010,99.99,Alcohol & Tobacco
+Pahang,02,2011,105.18,Alcohol & Tobacco
+Pahang,02,2012,105.68,Alcohol & Tobacco
+Pahang,02,2013,112.53,Alcohol & Tobacco
+Pahang,02,2014,126.92,Alcohol & Tobacco
+Pahang,02,2015,145.06,Alcohol & Tobacco
+Pahang,02,2016,171.72,Alcohol & Tobacco
+Pahang,02,2017,171.72,Alcohol & Tobacco
+Pahang,02,2018,172.12,Alcohol & Tobacco
+Pahang,02,2019,175.66,Alcohol & Tobacco
+Pahang,02,2020,176.1,Alcohol & Tobacco
+Pahang,02,2021,176.6,Alcohol & Tobacco
+Pahang,02,2022,177.05,Alcohol & Tobacco
+Pahang,02,2023,177.65,Alcohol & Tobacco
+Pahang,02,2024,178.09,Alcohol & Tobacco
+Pahang,02,2025,179.39,Alcohol & Tobacco
+Pahang,03,2010,100.02,Clothing & Footwear
+Pahang,03,2011,99.96,Clothing & Footwear
+Pahang,03,2012,100.62,Clothing & Footwear
+Pahang,03,2013,101.51,Clothing & Footwear
+Pahang,03,2014,100.97,Clothing & Footwear
+Pahang,03,2015,99.89,Clothing & Footwear
+Pahang,03,2016,98.9,Clothing & Footwear
+Pahang,03,2017,98.07,Clothing & Footwear
+Pahang,03,2018,96.35,Clothing & Footwear
+Pahang,03,2019,95.18,Clothing & Footwear
+Pahang,03,2020,94.87,Clothing & Footwear
+Pahang,03,2021,94.92,Clothing & Footwear
+Pahang,03,2022,95.12,Clothing & Footwear
+Pahang,03,2023,95.17,Clothing & Footwear
+Pahang,03,2024,94.12,Clothing & Footwear
+Pahang,03,2025,91.8,Clothing & Footwear
+Pahang,04,2010,100.0,Housing & Utilities
+Pahang,04,2011,101.4,Housing & Utilities
+Pahang,04,2012,102.82,Housing & Utilities
+Pahang,04,2013,104.75,Housing & Utilities
+Pahang,04,2014,107.57,Housing & Utilities
+Pahang,04,2015,109.59,Housing & Utilities
+Pahang,04,2016,112.42,Housing & Utilities
+Pahang,04,2017,114.36,Housing & Utilities
+Pahang,04,2018,115.53,Housing & Utilities
+Pahang,04,2019,117.17,Housing & Utilities
+Pahang,04,2020,113.62,Housing & Utilities
+Pahang,04,2021,116.58,Housing & Utilities
+Pahang,04,2022,118.7,Housing & Utilities
+Pahang,04,2023,119.94,Housing & Utilities
+Pahang,04,2024,128.18,Housing & Utilities
+Pahang,04,2025,129.74,Housing & Utilities
+Pahang,05,2010,99.99,Furnishings & Household
+Pahang,05,2011,100.56,Furnishings & Household
+Pahang,05,2012,103.6,Furnishings & Household
+Pahang,05,2013,106.76,Furnishings & Household
+Pahang,05,2014,108.28,Furnishings & Household
+Pahang,05,2015,111.18,Furnishings & Household
+Pahang,05,2016,113.74,Furnishings & Household
+Pahang,05,2017,115.84,Furnishings & Household
+Pahang,05,2018,116.05,Furnishings & Household
+Pahang,05,2019,116.4,Furnishings & Household
+Pahang,05,2020,117.22,Furnishings & Household
+Pahang,05,2021,118.75,Furnishings & Household
+Pahang,05,2022,123.47,Furnishings & Household
+Pahang,05,2023,128.55,Furnishings & Household
+Pahang,05,2024,130.18,Furnishings & Household
+Pahang,05,2025,130.42,Furnishings & Household
+Pahang,06,2010,99.98,Health
+Pahang,06,2011,102.28,Health
+Pahang,06,2012,104.75,Health
+Pahang,06,2013,107.32,Health
+Pahang,06,2014,109.59,Health
+Pahang,06,2015,113.4,Health
+Pahang,06,2016,116.19,Health
+Pahang,06,2017,117.88,Health
+Pahang,06,2018,118.36,Health
+Pahang,06,2019,119.6,Health
+Pahang,06,2020,121.27,Health
+Pahang,06,2021,121.27,Health
+Pahang,06,2022,121.43,Health
+Pahang,06,2023,124.76,Health
+Pahang,06,2024,126.23,Health
+Pahang,06,2025,127.72,Health
+Pahang,07,2010,100.0,Transport
+Pahang,07,2011,103.64,Transport
+Pahang,07,2012,104.28,Transport
+Pahang,07,2013,106.17,Transport
+Pahang,07,2014,110.8,Transport
+Pahang,07,2015,105.58,Transport
+Pahang,07,2016,100.05,Transport
+Pahang,07,2017,113.42,Transport
+Pahang,07,2018,114.83,Transport
+Pahang,07,2019,110.45,Transport
+Pahang,07,2020,97.06,Transport
+Pahang,07,2021,109.91,Transport
+Pahang,07,2022,114.55,Transport
+Pahang,07,2023,116.72,Transport
+Pahang,07,2024,118.11,Transport
+Pahang,07,2025,118.13,Transport
+Pahang,08,2010,100.0,Information & Communication
+Pahang,08,2011,99.54,Information & Communication
+Pahang,08,2012,98.87,Information & Communication
+Pahang,08,2013,97.8,Information & Communication
+Pahang,08,2014,97.08,Information & Communication
+Pahang,08,2015,98.96,Information & Communication
+Pahang,08,2016,96.9,Information & Communication
+Pahang,08,2017,96.9,Information & Communication
+Pahang,08,2018,96.43,Information & Communication
+Pahang,08,2019,98.58,Information & Communication
+Pahang,08,2020,104.3,Information & Communication
+Pahang,08,2021,104.3,Information & Communication
+Pahang,08,2022,104.25,Information & Communication
+Pahang,08,2023,102.07,Information & Communication
+Pahang,08,2024,100.85,Information & Communication
+Pahang,08,2025,97.46,Information & Communication
+Pahang,09,2010,100.01,Recreation & Culture
+Pahang,09,2011,101.3,Recreation & Culture
+Pahang,09,2012,101.61,Recreation & Culture
+Pahang,09,2013,101.22,Recreation & Culture
+Pahang,09,2014,103.07,Recreation & Culture
+Pahang,09,2015,103.62,Recreation & Culture
+Pahang,09,2016,104.72,Recreation & Culture
+Pahang,09,2017,106.33,Recreation & Culture
+Pahang,09,2018,105.82,Recreation & Culture
+Pahang,09,2019,106.72,Recreation & Culture
+Pahang,09,2020,107.49,Recreation & Culture
+Pahang,09,2021,107.68,Recreation & Culture
+Pahang,09,2022,108.9,Recreation & Culture
+Pahang,09,2023,109.82,Recreation & Culture
+Pahang,09,2024,110.78,Recreation & Culture
+Pahang,09,2025,112.18,Recreation & Culture
+Pahang,10,2010,99.98,Education
+Pahang,10,2011,101.07,Education
+Pahang,10,2012,103.18,Education
+Pahang,10,2013,105.72,Education
+Pahang,10,2014,108.72,Education
+Pahang,10,2015,111.74,Education
+Pahang,10,2016,114.37,Education
+Pahang,10,2017,115.79,Education
+Pahang,10,2018,116.72,Education
+Pahang,10,2019,117.99,Education
+Pahang,10,2020,120.4,Education
+Pahang,10,2021,120.88,Education
+Pahang,10,2022,121.12,Education
+Pahang,10,2023,122.55,Education
+Pahang,10,2024,123.69,Education
+Pahang,10,2025,124.92,Education
+Pahang,11,2010,99.99,Restaurants & Accommodation
+Pahang,11,2011,104.5,Restaurants & Accommodation
+Pahang,11,2012,106.32,Restaurants & Accommodation
+Pahang,11,2013,108.78,Restaurants & Accommodation
+Pahang,11,2014,112.28,Restaurants & Accommodation
+Pahang,11,2015,115.68,Restaurants & Accommodation
+Pahang,11,2016,116.92,Restaurants & Accommodation
+Pahang,11,2017,119.41,Restaurants & Accommodation
+Pahang,11,2018,120.62,Restaurants & Accommodation
+Pahang,11,2019,120.71,Restaurants & Accommodation
+Pahang,11,2020,120.72,Restaurants & Accommodation
+Pahang,11,2021,120.58,Restaurants & Accommodation
+Pahang,11,2022,125.05,Restaurants & Accommodation
+Pahang,11,2023,134.04,Restaurants & Accommodation
+Pahang,11,2024,138.57,Restaurants & Accommodation
+Pahang,11,2025,142.12,Restaurants & Accommodation
+Pahang,12,2010,100.0,Insurance & Financial
+Pahang,12,2011,100.2,Insurance & Financial
+Pahang,12,2012,102.18,Insurance & Financial
+Pahang,12,2013,101.96,Insurance & Financial
+Pahang,12,2014,103.52,Insurance & Financial
+Pahang,12,2015,106.0,Insurance & Financial
+Pahang,12,2016,107.39,Insurance & Financial
+Pahang,12,2017,107.6,Insurance & Financial
+Pahang,12,2018,107.6,Insurance & Financial
+Pahang,12,2019,107.6,Insurance & Financial
+Pahang,12,2020,107.6,Insurance & Financial
+Pahang,12,2021,107.69,Insurance & Financial
+Pahang,12,2022,107.78,Insurance & Financial
+Pahang,12,2023,107.9,Insurance & Financial
+Pahang,12,2024,107.9,Insurance & Financial
+Pahang,12,2025,112.0,Insurance & Financial
+Pahang,13,2010,100.0,Personal Care & Misc
+Pahang,13,2011,104.61,Personal Care & Misc
+Pahang,13,2012,107.98,Personal Care & Misc
+Pahang,13,2013,106.11,Personal Care & Misc
+Pahang,13,2014,105.32,Personal Care & Misc
+Pahang,13,2015,108.83,Personal Care & Misc
+Pahang,13,2016,111.42,Personal Care & Misc
+Pahang,13,2017,112.47,Personal Care & Misc
+Pahang,13,2018,111.83,Personal Care & Misc
+Pahang,13,2019,111.55,Personal Care & Misc
+Pahang,13,2020,113.82,Personal Care & Misc
+Pahang,13,2021,114.88,Personal Care & Misc
+Pahang,13,2022,116.72,Personal Care & Misc
+Pahang,13,2023,119.42,Personal Care & Misc
+Pahang,13,2024,122.67,Personal Care & Misc
+Pahang,13,2025,129.08,Personal Care & Misc
+Pahang,overall,2010,99.99,Overall
+Pahang,overall,2011,103.05,Overall
+Pahang,overall,2012,104.97,Overall
+Pahang,overall,2013,107.42,Overall
+Pahang,overall,2014,110.58,Overall
+Pahang,overall,2015,112.38,Overall
+Pahang,overall,2016,114.42,Overall
+Pahang,overall,2017,117.98,Overall
+Pahang,overall,2018,118.69,Overall
+Pahang,overall,2019,119.0,Overall
+Pahang,overall,2020,117.6,Overall
+Pahang,overall,2021,121.08,Overall
+Pahang,overall,2022,124.68,Overall
+Pahang,overall,2023,128.02,Overall
+Pahang,overall,2024,131.12,Overall
+Pahang,overall,2025,132.69,Overall
+Perak,01,2010,100.01,Food & Beverages
+Perak,01,2011,104.52,Food & Beverages
+Perak,01,2012,106.32,Food & Beverages
+Perak,01,2013,109.41,Food & Beverages
+Perak,01,2014,111.92,Food & Beverages
+Perak,01,2015,115.54,Food & Beverages
+Perak,01,2016,119.11,Food & Beverages
+Perak,01,2017,122.97,Food & Beverages
+Perak,01,2018,124.31,Food & Beverages
+Perak,01,2019,126.21,Food & Beverages
+Perak,01,2020,128.16,Food & Beverages
+Perak,01,2021,130.5,Food & Beverages
+Perak,01,2022,137.53,Food & Beverages
+Perak,01,2023,144.07,Food & Beverages
+Perak,01,2024,144.96,Food & Beverages
+Perak,01,2025,146.52,Food & Beverages
+Perak,02,2010,99.99,Alcohol & Tobacco
+Perak,02,2011,104.51,Alcohol & Tobacco
+Perak,02,2012,105.21,Alcohol & Tobacco
+Perak,02,2013,111.14,Alcohol & Tobacco
+Perak,02,2014,123.6,Alcohol & Tobacco
+Perak,02,2015,139.81,Alcohol & Tobacco
+Perak,02,2016,162.75,Alcohol & Tobacco
+Perak,02,2017,162.29,Alcohol & Tobacco
+Perak,02,2018,161.9,Alcohol & Tobacco
+Perak,02,2019,165.66,Alcohol & Tobacco
+Perak,02,2020,166.69,Alcohol & Tobacco
+Perak,02,2021,167.51,Alcohol & Tobacco
+Perak,02,2022,168.23,Alcohol & Tobacco
+Perak,02,2023,169.62,Alcohol & Tobacco
+Perak,02,2024,170.71,Alcohol & Tobacco
+Perak,02,2025,172.5,Alcohol & Tobacco
+Perak,03,2010,99.99,Clothing & Footwear
+Perak,03,2011,99.19,Clothing & Footwear
+Perak,03,2012,98.68,Clothing & Footwear
+Perak,03,2013,97.93,Clothing & Footwear
+Perak,03,2014,97.49,Clothing & Footwear
+Perak,03,2015,96.86,Clothing & Footwear
+Perak,03,2016,95.57,Clothing & Footwear
+Perak,03,2017,95.42,Clothing & Footwear
+Perak,03,2018,93.62,Clothing & Footwear
+Perak,03,2019,92.38,Clothing & Footwear
+Perak,03,2020,92.07,Clothing & Footwear
+Perak,03,2021,91.58,Clothing & Footwear
+Perak,03,2022,91.79,Clothing & Footwear
+Perak,03,2023,92.01,Clothing & Footwear
+Perak,03,2024,90.76,Clothing & Footwear
+Perak,03,2025,90.21,Clothing & Footwear
+Perak,04,2010,100.02,Housing & Utilities
+Perak,04,2011,101.71,Housing & Utilities
+Perak,04,2012,103.25,Housing & Utilities
+Perak,04,2013,105.08,Housing & Utilities
+Perak,04,2014,108.22,Housing & Utilities
+Perak,04,2015,110.12,Housing & Utilities
+Perak,04,2016,111.59,Housing & Utilities
+Perak,04,2017,112.59,Housing & Utilities
+Perak,04,2018,113.47,Housing & Utilities
+Perak,04,2019,114.82,Housing & Utilities
+Perak,04,2020,110.88,Housing & Utilities
+Perak,04,2021,113.58,Housing & Utilities
+Perak,04,2022,115.89,Housing & Utilities
+Perak,04,2023,117.72,Housing & Utilities
+Perak,04,2024,120.22,Housing & Utilities
+Perak,04,2025,120.93,Housing & Utilities
+Perak,05,2010,99.98,Furnishings & Household
+Perak,05,2011,102.02,Furnishings & Household
+Perak,05,2012,103.88,Furnishings & Household
+Perak,05,2013,105.66,Furnishings & Household
+Perak,05,2014,105.88,Furnishings & Household
+Perak,05,2015,108.94,Furnishings & Household
+Perak,05,2016,111.38,Furnishings & Household
+Perak,05,2017,113.32,Furnishings & Household
+Perak,05,2018,113.72,Furnishings & Household
+Perak,05,2019,114.67,Furnishings & Household
+Perak,05,2020,114.92,Furnishings & Household
+Perak,05,2021,117.02,Furnishings & Household
+Perak,05,2022,120.93,Furnishings & Household
+Perak,05,2023,123.67,Furnishings & Household
+Perak,05,2024,123.94,Furnishings & Household
+Perak,05,2025,123.73,Furnishings & Household
+Perak,06,2010,99.99,Health
+Perak,06,2011,101.68,Health
+Perak,06,2012,103.81,Health
+Perak,06,2013,105.08,Health
+Perak,06,2014,106.91,Health
+Perak,06,2015,110.75,Health
+Perak,06,2016,113.48,Health
+Perak,06,2017,115.44,Health
+Perak,06,2018,116.76,Health
+Perak,06,2019,118.02,Health
+Perak,06,2020,119.58,Health
+Perak,06,2021,120.98,Health
+Perak,06,2022,123.68,Health
+Perak,06,2023,126.55,Health
+Perak,06,2024,127.69,Health
+Perak,06,2025,128.33,Health
+Perak,07,2010,100.02,Transport
+Perak,07,2011,103.43,Transport
+Perak,07,2012,104.09,Transport
+Perak,07,2013,106.17,Transport
+Perak,07,2014,111.0,Transport
+Perak,07,2015,105.6,Transport
+Perak,07,2016,100.32,Transport
+Perak,07,2017,113.32,Transport
+Perak,07,2018,115.24,Transport
+Perak,07,2019,111.28,Transport
+Perak,07,2020,99.29,Transport
+Perak,07,2021,110.86,Transport
+Perak,07,2022,114.82,Transport
+Perak,07,2023,116.94,Transport
+Perak,07,2024,118.04,Transport
+Perak,07,2025,118.6,Transport
+Perak,08,2010,99.99,Information & Communication
+Perak,08,2011,99.43,Information & Communication
+Perak,08,2012,98.43,Information & Communication
+Perak,08,2013,97.88,Information & Communication
+Perak,08,2014,97.44,Information & Communication
+Perak,08,2015,100.61,Information & Communication
+Perak,08,2016,99.5,Information & Communication
+Perak,08,2017,99.5,Information & Communication
+Perak,08,2018,98.99,Information & Communication
+Perak,08,2019,99.98,Information & Communication
+Perak,08,2020,101.7,Information & Communication
+Perak,08,2021,101.7,Information & Communication
+Perak,08,2022,101.7,Information & Communication
+Perak,08,2023,99.14,Information & Communication
+Perak,08,2024,98.18,Information & Communication
+Perak,08,2025,95.82,Information & Communication
+Perak,09,2010,100.0,Recreation & Culture
+Perak,09,2011,101.45,Recreation & Culture
+Perak,09,2012,101.52,Recreation & Culture
+Perak,09,2013,101.56,Recreation & Culture
+Perak,09,2014,103.21,Recreation & Culture
+Perak,09,2015,104.16,Recreation & Culture
+Perak,09,2016,106.24,Recreation & Culture
+Perak,09,2017,108.25,Recreation & Culture
+Perak,09,2018,107.73,Recreation & Culture
+Perak,09,2019,108.54,Recreation & Culture
+Perak,09,2020,109.15,Recreation & Culture
+Perak,09,2021,109.34,Recreation & Culture
+Perak,09,2022,111.75,Recreation & Culture
+Perak,09,2023,115.98,Recreation & Culture
+Perak,09,2024,117.45,Recreation & Culture
+Perak,09,2025,117.72,Recreation & Culture
+Perak,10,2010,100.0,Education
+Perak,10,2011,103.02,Education
+Perak,10,2012,104.3,Education
+Perak,10,2013,105.8,Education
+Perak,10,2014,107.88,Education
+Perak,10,2015,110.81,Education
+Perak,10,2016,111.81,Education
+Perak,10,2017,112.72,Education
+Perak,10,2018,114.13,Education
+Perak,10,2019,113.71,Education
+Perak,10,2020,114.17,Education
+Perak,10,2021,114.57,Education
+Perak,10,2022,114.99,Education
+Perak,10,2023,116.71,Education
+Perak,10,2024,118.37,Education
+Perak,10,2025,120.13,Education
+Perak,11,2010,100.01,Restaurants & Accommodation
+Perak,11,2011,104.6,Restaurants & Accommodation
+Perak,11,2012,107.37,Restaurants & Accommodation
+Perak,11,2013,109.72,Restaurants & Accommodation
+Perak,11,2014,114.28,Restaurants & Accommodation
+Perak,11,2015,119.18,Restaurants & Accommodation
+Perak,11,2016,122.27,Restaurants & Accommodation
+Perak,11,2017,124.68,Restaurants & Accommodation
+Perak,11,2018,125.76,Restaurants & Accommodation
+Perak,11,2019,126.18,Restaurants & Accommodation
+Perak,11,2020,126.49,Restaurants & Accommodation
+Perak,11,2021,127.96,Restaurants & Accommodation
+Perak,11,2022,134.11,Restaurants & Accommodation
+Perak,11,2023,142.02,Restaurants & Accommodation
+Perak,11,2024,146.79,Restaurants & Accommodation
+Perak,11,2025,149.62,Restaurants & Accommodation
+Perak,12,2010,99.95,Insurance & Financial
+Perak,12,2011,101.2,Insurance & Financial
+Perak,12,2012,100.74,Insurance & Financial
+Perak,12,2013,101.43,Insurance & Financial
+Perak,12,2014,103.83,Insurance & Financial
+Perak,12,2015,108.65,Insurance & Financial
+Perak,12,2016,110.38,Insurance & Financial
+Perak,12,2017,110.9,Insurance & Financial
+Perak,12,2018,112.2,Insurance & Financial
+Perak,12,2019,116.5,Insurance & Financial
+Perak,12,2020,116.5,Insurance & Financial
+Perak,12,2021,116.5,Insurance & Financial
+Perak,12,2022,116.5,Insurance & Financial
+Perak,12,2023,116.5,Insurance & Financial
+Perak,12,2024,116.5,Insurance & Financial
+Perak,12,2025,119.7,Insurance & Financial
+Perak,13,2010,100.01,Personal Care & Misc
+Perak,13,2011,103.14,Personal Care & Misc
+Perak,13,2012,105.07,Personal Care & Misc
+Perak,13,2013,104.78,Personal Care & Misc
+Perak,13,2014,105.73,Personal Care & Misc
+Perak,13,2015,109.98,Personal Care & Misc
+Perak,13,2016,112.52,Personal Care & Misc
+Perak,13,2017,113.78,Personal Care & Misc
+Perak,13,2018,113.19,Personal Care & Misc
+Perak,13,2019,115.62,Personal Care & Misc
+Perak,13,2020,118.28,Personal Care & Misc
+Perak,13,2021,118.67,Personal Care & Misc
+Perak,13,2022,120.26,Personal Care & Misc
+Perak,13,2023,122.9,Personal Care & Misc
+Perak,13,2024,126.6,Personal Care & Misc
+Perak,13,2025,133.1,Personal Care & Misc
+Perak,overall,2010,100.0,Overall
+Perak,overall,2011,103.01,Overall
+Perak,overall,2012,104.26,Overall
+Perak,overall,2013,106.23,Overall
+Perak,overall,2014,109.05,Overall
+Perak,overall,2015,110.82,Overall
+Perak,overall,2016,112.34,Overall
+Perak,overall,2017,116.01,Overall
+Perak,overall,2018,116.79,Overall
+Perak,overall,2019,117.49,Overall
+Perak,overall,2020,115.99,Overall
+Perak,overall,2021,119.1,Overall
+Perak,overall,2022,122.95,Overall
+Perak,overall,2023,126.37,Overall
+Perak,overall,2024,127.73,Overall
+Perak,overall,2025,128.81,Overall
+Perlis,01,2010,100.01,Food & Beverages
+Perlis,01,2011,104.07,Food & Beverages
+Perlis,01,2012,104.59,Food & Beverages
+Perlis,01,2013,106.02,Food & Beverages
+Perlis,01,2014,108.14,Food & Beverages
+Perlis,01,2015,110.88,Food & Beverages
+Perlis,01,2016,115.32,Food & Beverages
+Perlis,01,2017,120.77,Food & Beverages
+Perlis,01,2018,120.32,Food & Beverages
+Perlis,01,2019,122.21,Food & Beverages
+Perlis,01,2020,122.87,Food & Beverages
+Perlis,01,2021,124.59,Food & Beverages
+Perlis,01,2022,130.7,Food & Beverages
+Perlis,01,2023,135.34,Food & Beverages
+Perlis,01,2024,137.65,Food & Beverages
+Perlis,01,2025,139.54,Food & Beverages
+Perlis,02,2010,100.02,Alcohol & Tobacco
+Perlis,02,2011,105.5,Alcohol & Tobacco
+Perlis,02,2012,105.87,Alcohol & Tobacco
+Perlis,02,2013,113.46,Alcohol & Tobacco
+Perlis,02,2014,129.54,Alcohol & Tobacco
+Perlis,02,2015,149.58,Alcohol & Tobacco
+Perlis,02,2016,179.42,Alcohol & Tobacco
+Perlis,02,2017,179.5,Alcohol & Tobacco
+Perlis,02,2018,180.22,Alcohol & Tobacco
+Perlis,02,2019,183.9,Alcohol & Tobacco
+Perlis,02,2020,183.9,Alcohol & Tobacco
+Perlis,02,2021,183.9,Alcohol & Tobacco
+Perlis,02,2022,183.9,Alcohol & Tobacco
+Perlis,02,2023,184.17,Alcohol & Tobacco
+Perlis,02,2024,184.7,Alcohol & Tobacco
+Perlis,02,2025,185.6,Alcohol & Tobacco
+Perlis,03,2010,99.99,Clothing & Footwear
+Perlis,03,2011,100.98,Clothing & Footwear
+Perlis,03,2012,101.42,Clothing & Footwear
+Perlis,03,2013,101.3,Clothing & Footwear
+Perlis,03,2014,99.97,Clothing & Footwear
+Perlis,03,2015,99.06,Clothing & Footwear
+Perlis,03,2016,100.19,Clothing & Footwear
+Perlis,03,2017,98.05,Clothing & Footwear
+Perlis,03,2018,93.08,Clothing & Footwear
+Perlis,03,2019,90.72,Clothing & Footwear
+Perlis,03,2020,89.98,Clothing & Footwear
+Perlis,03,2021,90.28,Clothing & Footwear
+Perlis,03,2022,90.15,Clothing & Footwear
+Perlis,03,2023,89.66,Clothing & Footwear
+Perlis,03,2024,88.51,Clothing & Footwear
+Perlis,03,2025,88.48,Clothing & Footwear
+Perlis,04,2010,100.0,Housing & Utilities
+Perlis,04,2011,99.87,Housing & Utilities
+Perlis,04,2012,103.46,Housing & Utilities
+Perlis,04,2013,106.38,Housing & Utilities
+Perlis,04,2014,108.02,Housing & Utilities
+Perlis,04,2015,109.39,Housing & Utilities
+Perlis,04,2016,110.92,Housing & Utilities
+Perlis,04,2017,111.91,Housing & Utilities
+Perlis,04,2018,112.88,Housing & Utilities
+Perlis,04,2019,113.95,Housing & Utilities
+Perlis,04,2020,109.6,Housing & Utilities
+Perlis,04,2021,112.17,Housing & Utilities
+Perlis,04,2022,114.84,Housing & Utilities
+Perlis,04,2023,115.9,Housing & Utilities
+Perlis,04,2024,119.68,Housing & Utilities
+Perlis,04,2025,120.72,Housing & Utilities
+Perlis,05,2010,100.01,Furnishings & Household
+Perlis,05,2011,100.41,Furnishings & Household
+Perlis,05,2012,101.37,Furnishings & Household
+Perlis,05,2013,101.24,Furnishings & Household
+Perlis,05,2014,102.22,Furnishings & Household
+Perlis,05,2015,103.55,Furnishings & Household
+Perlis,05,2016,103.88,Furnishings & Household
+Perlis,05,2017,105.92,Furnishings & Household
+Perlis,05,2018,106.02,Furnishings & Household
+Perlis,05,2019,107.02,Furnishings & Household
+Perlis,05,2020,107.1,Furnishings & Household
+Perlis,05,2021,109.58,Furnishings & Household
+Perlis,05,2022,113.1,Furnishings & Household
+Perlis,05,2023,115.26,Furnishings & Household
+Perlis,05,2024,116.39,Furnishings & Household
+Perlis,05,2025,116.72,Furnishings & Household
+Perlis,06,2010,100.01,Health
+Perlis,06,2011,101.31,Health
+Perlis,06,2012,102.54,Health
+Perlis,06,2013,103.48,Health
+Perlis,06,2014,103.98,Health
+Perlis,06,2015,106.21,Health
+Perlis,06,2016,108.78,Health
+Perlis,06,2017,112.0,Health
+Perlis,06,2018,113.24,Health
+Perlis,06,2019,114.25,Health
+Perlis,06,2020,115.0,Health
+Perlis,06,2021,115.71,Health
+Perlis,06,2022,117.54,Health
+Perlis,06,2023,119.68,Health
+Perlis,06,2024,120.78,Health
+Perlis,06,2025,121.92,Health
+Perlis,07,2010,100.02,Transport
+Perlis,07,2011,105.18,Transport
+Perlis,07,2012,105.83,Transport
+Perlis,07,2013,108.11,Transport
+Perlis,07,2014,113.99,Transport
+Perlis,07,2015,107.6,Transport
+Perlis,07,2016,99.82,Transport
+Perlis,07,2017,115.16,Transport
+Perlis,07,2018,116.57,Transport
+Perlis,07,2019,110.98,Transport
+Perlis,07,2020,95.21,Transport
+Perlis,07,2021,110.17,Transport
+Perlis,07,2022,112.33,Transport
+Perlis,07,2023,112.32,Transport
+Perlis,07,2024,114.18,Transport
+Perlis,07,2025,114.84,Transport
+Perlis,08,2010,99.98,Information & Communication
+Perlis,08,2011,99.55,Information & Communication
+Perlis,08,2012,99.16,Information & Communication
+Perlis,08,2013,98.9,Information & Communication
+Perlis,08,2014,98.42,Information & Communication
+Perlis,08,2015,101.01,Information & Communication
+Perlis,08,2016,98.88,Information & Communication
+Perlis,08,2017,98.82,Information & Communication
+Perlis,08,2018,98.3,Information & Communication
+Perlis,08,2019,99.62,Information & Communication
+Perlis,08,2020,102.1,Information & Communication
+Perlis,08,2021,102.1,Information & Communication
+Perlis,08,2022,102.09,Information & Communication
+Perlis,08,2023,99.69,Information & Communication
+Perlis,08,2024,98.42,Information & Communication
+Perlis,08,2025,95.17,Information & Communication
+Perlis,09,2010,99.98,Recreation & Culture
+Perlis,09,2011,101.82,Recreation & Culture
+Perlis,09,2012,101.66,Recreation & Culture
+Perlis,09,2013,102.3,Recreation & Culture
+Perlis,09,2014,104.14,Recreation & Culture
+Perlis,09,2015,104.97,Recreation & Culture
+Perlis,09,2016,107.22,Recreation & Culture
+Perlis,09,2017,109.0,Recreation & Culture
+Perlis,09,2018,108.58,Recreation & Culture
+Perlis,09,2019,112.41,Recreation & Culture
+Perlis,09,2020,115.0,Recreation & Culture
+Perlis,09,2021,115.59,Recreation & Culture
+Perlis,09,2022,118.65,Recreation & Culture
+Perlis,09,2023,124.12,Recreation & Culture
+Perlis,09,2024,127.17,Recreation & Culture
+Perlis,09,2025,129.02,Recreation & Culture
+Perlis,10,2010,100.0,Education
+Perlis,10,2011,100.28,Education
+Perlis,10,2012,102.19,Education
+Perlis,10,2013,104.8,Education
+Perlis,10,2014,115.0,Education
+Perlis,10,2015,116.3,Education
+Perlis,10,2016,116.73,Education
+Perlis,10,2017,118.92,Education
+Perlis,10,2018,119.0,Education
+Perlis,10,2019,125.67,Education
+Perlis,10,2020,126.0,Education
+Perlis,10,2021,126.0,Education
+Perlis,10,2022,126.0,Education
+Perlis,10,2023,126.0,Education
+Perlis,10,2024,126.0,Education
+Perlis,10,2025,125.6,Education
+Perlis,11,2010,100.0,Restaurants & Accommodation
+Perlis,11,2011,105.62,Restaurants & Accommodation
+Perlis,11,2012,107.72,Restaurants & Accommodation
+Perlis,11,2013,109.52,Restaurants & Accommodation
+Perlis,11,2014,112.04,Restaurants & Accommodation
+Perlis,11,2015,116.17,Restaurants & Accommodation
+Perlis,11,2016,120.22,Restaurants & Accommodation
+Perlis,11,2017,123.57,Restaurants & Accommodation
+Perlis,11,2018,124.19,Restaurants & Accommodation
+Perlis,11,2019,125.38,Restaurants & Accommodation
+Perlis,11,2020,124.28,Restaurants & Accommodation
+Perlis,11,2021,123.07,Restaurants & Accommodation
+Perlis,11,2022,131.03,Restaurants & Accommodation
+Perlis,11,2023,141.72,Restaurants & Accommodation
+Perlis,11,2024,147.08,Restaurants & Accommodation
+Perlis,11,2025,148.1,Restaurants & Accommodation
+Perlis,12,2010,100.0,Insurance & Financial
+Perlis,12,2011,108.37,Insurance & Financial
+Perlis,12,2012,108.46,Insurance & Financial
+Perlis,12,2013,114.25,Insurance & Financial
+Perlis,12,2014,108.5,Insurance & Financial
+Perlis,12,2015,113.94,Insurance & Financial
+Perlis,12,2016,115.34,Insurance & Financial
+Perlis,12,2017,115.2,Insurance & Financial
+Perlis,12,2018,115.2,Insurance & Financial
+Perlis,12,2019,115.2,Insurance & Financial
+Perlis,12,2020,120.62,Insurance & Financial
+Perlis,12,2021,121.7,Insurance & Financial
+Perlis,12,2022,121.7,Insurance & Financial
+Perlis,12,2023,121.7,Insurance & Financial
+Perlis,12,2024,121.7,Insurance & Financial
+Perlis,12,2025,123.2,Insurance & Financial
+Perlis,13,2010,100.01,Personal Care & Misc
+Perlis,13,2011,105.2,Personal Care & Misc
+Perlis,13,2012,107.82,Personal Care & Misc
+Perlis,13,2013,106.85,Personal Care & Misc
+Perlis,13,2014,103.61,Personal Care & Misc
+Perlis,13,2015,105.28,Personal Care & Misc
+Perlis,13,2016,106.56,Personal Care & Misc
+Perlis,13,2017,107.71,Personal Care & Misc
+Perlis,13,2018,106.67,Personal Care & Misc
+Perlis,13,2019,106.34,Personal Care & Misc
+Perlis,13,2020,108.01,Personal Care & Misc
+Perlis,13,2021,108.47,Personal Care & Misc
+Perlis,13,2022,110.42,Personal Care & Misc
+Perlis,13,2023,113.02,Personal Care & Misc
+Perlis,13,2024,115.32,Personal Care & Misc
+Perlis,13,2025,121.9,Personal Care & Misc
+Perlis,overall,2010,100.0,Overall
+Perlis,overall,2011,102.82,Overall
+Perlis,overall,2012,104.16,Overall
+Perlis,overall,2013,105.88,Overall
+Perlis,overall,2014,108.28,Overall
+Perlis,overall,2015,109.28,Overall
+Perlis,overall,2016,110.87,Overall
+Perlis,overall,2017,115.25,Overall
+Perlis,overall,2018,115.18,Overall
+Perlis,overall,2019,115.62,Overall
+Perlis,overall,2020,113.15,Overall
+Perlis,overall,2021,116.46,Overall
+Perlis,overall,2022,120.17,Overall
+Perlis,overall,2023,122.75,Overall
+Perlis,overall,2024,124.88,Overall
+Perlis,overall,2025,126.07,Overall
+Pulau Pinang,01,2010,100.0,Food & Beverages
+Pulau Pinang,01,2011,105.3,Food & Beverages
+Pulau Pinang,01,2012,108.56,Food & Beverages
+Pulau Pinang,01,2013,112.45,Food & Beverages
+Pulau Pinang,01,2014,116.87,Food & Beverages
+Pulau Pinang,01,2015,121.66,Food & Beverages
+Pulau Pinang,01,2016,127.6,Food & Beverages
+Pulau Pinang,01,2017,133.23,Food & Beverages
+Pulau Pinang,01,2018,135.46,Food & Beverages
+Pulau Pinang,01,2019,137.96,Food & Beverages
+Pulau Pinang,01,2020,139.76,Food & Beverages
+Pulau Pinang,01,2021,141.35,Food & Beverages
+Pulau Pinang,01,2022,149.86,Food & Beverages
+Pulau Pinang,01,2023,157.39,Food & Beverages
+Pulau Pinang,01,2024,161.56,Food & Beverages
+Pulau Pinang,01,2025,164.24,Food & Beverages
+Pulau Pinang,02,2010,100.02,Alcohol & Tobacco
+Pulau Pinang,02,2011,104.02,Alcohol & Tobacco
+Pulau Pinang,02,2012,104.44,Alcohol & Tobacco
+Pulau Pinang,02,2013,110.33,Alcohol & Tobacco
+Pulau Pinang,02,2014,121.81,Alcohol & Tobacco
+Pulau Pinang,02,2015,137.33,Alcohol & Tobacco
+Pulau Pinang,02,2016,159.52,Alcohol & Tobacco
+Pulau Pinang,02,2017,160.67,Alcohol & Tobacco
+Pulau Pinang,02,2018,161.09,Alcohol & Tobacco
+Pulau Pinang,02,2019,164.91,Alcohol & Tobacco
+Pulau Pinang,02,2020,164.56,Alcohol & Tobacco
+Pulau Pinang,02,2021,165.7,Alcohol & Tobacco
+Pulau Pinang,02,2022,167.04,Alcohol & Tobacco
+Pulau Pinang,02,2023,167.7,Alcohol & Tobacco
+Pulau Pinang,02,2024,169.58,Alcohol & Tobacco
+Pulau Pinang,02,2025,172.62,Alcohol & Tobacco
+Pulau Pinang,03,2010,99.99,Clothing & Footwear
+Pulau Pinang,03,2011,99.77,Clothing & Footwear
+Pulau Pinang,03,2012,99.55,Clothing & Footwear
+Pulau Pinang,03,2013,97.69,Clothing & Footwear
+Pulau Pinang,03,2014,97.62,Clothing & Footwear
+Pulau Pinang,03,2015,97.49,Clothing & Footwear
+Pulau Pinang,03,2016,97.5,Clothing & Footwear
+Pulau Pinang,03,2017,97.84,Clothing & Footwear
+Pulau Pinang,03,2018,96.08,Clothing & Footwear
+Pulau Pinang,03,2019,93.71,Clothing & Footwear
+Pulau Pinang,03,2020,91.78,Clothing & Footwear
+Pulau Pinang,03,2021,90.65,Clothing & Footwear
+Pulau Pinang,03,2022,90.83,Clothing & Footwear
+Pulau Pinang,03,2023,89.48,Clothing & Footwear
+Pulau Pinang,03,2024,88.9,Clothing & Footwear
+Pulau Pinang,03,2025,87.87,Clothing & Footwear
+Pulau Pinang,04,2010,99.98,Housing & Utilities
+Pulau Pinang,04,2011,101.68,Housing & Utilities
+Pulau Pinang,04,2012,102.81,Housing & Utilities
+Pulau Pinang,04,2013,105.29,Housing & Utilities
+Pulau Pinang,04,2014,109.16,Housing & Utilities
+Pulau Pinang,04,2015,112.24,Housing & Utilities
+Pulau Pinang,04,2016,115.38,Housing & Utilities
+Pulau Pinang,04,2017,118.12,Housing & Utilities
+Pulau Pinang,04,2018,119.94,Housing & Utilities
+Pulau Pinang,04,2019,122.58,Housing & Utilities
+Pulau Pinang,04,2020,121.38,Housing & Utilities
+Pulau Pinang,04,2021,124.08,Housing & Utilities
+Pulau Pinang,04,2022,125.99,Housing & Utilities
+Pulau Pinang,04,2023,128.14,Housing & Utilities
+Pulau Pinang,04,2024,135.86,Housing & Utilities
+Pulau Pinang,04,2025,137.33,Housing & Utilities
+Pulau Pinang,05,2010,99.98,Furnishings & Household
+Pulau Pinang,05,2011,101.06,Furnishings & Household
+Pulau Pinang,05,2012,103.55,Furnishings & Household
+Pulau Pinang,05,2013,103.48,Furnishings & Household
+Pulau Pinang,05,2014,104.52,Furnishings & Household
+Pulau Pinang,05,2015,107.59,Furnishings & Household
+Pulau Pinang,05,2016,111.18,Furnishings & Household
+Pulau Pinang,05,2017,114.52,Furnishings & Household
+Pulau Pinang,05,2018,113.89,Furnishings & Household
+Pulau Pinang,05,2019,115.38,Furnishings & Household
+Pulau Pinang,05,2020,115.68,Furnishings & Household
+Pulau Pinang,05,2021,117.22,Furnishings & Household
+Pulau Pinang,05,2022,120.29,Furnishings & Household
+Pulau Pinang,05,2023,122.06,Furnishings & Household
+Pulau Pinang,05,2024,125.02,Furnishings & Household
+Pulau Pinang,05,2025,125.18,Furnishings & Household
+Pulau Pinang,06,2010,100.01,Health
+Pulau Pinang,06,2011,104.81,Health
+Pulau Pinang,06,2012,106.88,Health
+Pulau Pinang,06,2013,108.85,Health
+Pulau Pinang,06,2014,111.25,Health
+Pulau Pinang,06,2015,116.94,Health
+Pulau Pinang,06,2016,122.12,Health
+Pulau Pinang,06,2017,127.14,Health
+Pulau Pinang,06,2018,127.74,Health
+Pulau Pinang,06,2019,128.33,Health
+Pulau Pinang,06,2020,129.61,Health
+Pulau Pinang,06,2021,130.03,Health
+Pulau Pinang,06,2022,130.98,Health
+Pulau Pinang,06,2023,134.27,Health
+Pulau Pinang,06,2024,135.32,Health
+Pulau Pinang,06,2025,135.48,Health
+Pulau Pinang,07,2010,100.0,Transport
+Pulau Pinang,07,2011,104.68,Transport
+Pulau Pinang,07,2012,105.33,Transport
+Pulau Pinang,07,2013,107.56,Transport
+Pulau Pinang,07,2014,113.42,Transport
+Pulau Pinang,07,2015,108.18,Transport
+Pulau Pinang,07,2016,102.27,Transport
+Pulau Pinang,07,2017,116.24,Transport
+Pulau Pinang,07,2018,117.58,Transport
+Pulau Pinang,07,2019,113.16,Transport
+Pulau Pinang,07,2020,100.38,Transport
+Pulau Pinang,07,2021,112.45,Transport
+Pulau Pinang,07,2022,117.79,Transport
+Pulau Pinang,07,2023,118.68,Transport
+Pulau Pinang,07,2024,120.11,Transport
+Pulau Pinang,07,2025,119.99,Transport
+Pulau Pinang,08,2010,100.0,Information & Communication
+Pulau Pinang,08,2011,99.72,Information & Communication
+Pulau Pinang,08,2012,98.78,Information & Communication
+Pulau Pinang,08,2013,98.07,Information & Communication
+Pulau Pinang,08,2014,97.27,Information & Communication
+Pulau Pinang,08,2015,98.36,Information & Communication
+Pulau Pinang,08,2016,96.27,Information & Communication
+Pulau Pinang,08,2017,95.98,Information & Communication
+Pulau Pinang,08,2018,94.88,Information & Communication
+Pulau Pinang,08,2019,95.3,Information & Communication
+Pulau Pinang,08,2020,95.9,Information & Communication
+Pulau Pinang,08,2021,96.08,Information & Communication
+Pulau Pinang,08,2022,96.02,Information & Communication
+Pulau Pinang,08,2023,93.19,Information & Communication
+Pulau Pinang,08,2024,91.3,Information & Communication
+Pulau Pinang,08,2025,86.8,Information & Communication
+Pulau Pinang,09,2010,100.01,Recreation & Culture
+Pulau Pinang,09,2011,101.86,Recreation & Culture
+Pulau Pinang,09,2012,102.82,Recreation & Culture
+Pulau Pinang,09,2013,102.66,Recreation & Culture
+Pulau Pinang,09,2014,104.12,Recreation & Culture
+Pulau Pinang,09,2015,106.14,Recreation & Culture
+Pulau Pinang,09,2016,107.72,Recreation & Culture
+Pulau Pinang,09,2017,109.72,Recreation & Culture
+Pulau Pinang,09,2018,109.62,Recreation & Culture
+Pulau Pinang,09,2019,110.64,Recreation & Culture
+Pulau Pinang,09,2020,111.25,Recreation & Culture
+Pulau Pinang,09,2021,111.08,Recreation & Culture
+Pulau Pinang,09,2022,113.7,Recreation & Culture
+Pulau Pinang,09,2023,112.79,Recreation & Culture
+Pulau Pinang,09,2024,118.06,Recreation & Culture
+Pulau Pinang,09,2025,119.75,Recreation & Culture
+Pulau Pinang,10,2010,99.99,Education
+Pulau Pinang,10,2011,102.13,Education
+Pulau Pinang,10,2012,105.44,Education
+Pulau Pinang,10,2013,105.86,Education
+Pulau Pinang,10,2014,107.73,Education
+Pulau Pinang,10,2015,109.63,Education
+Pulau Pinang,10,2016,112.67,Education
+Pulau Pinang,10,2017,118.29,Education
+Pulau Pinang,10,2018,118.29,Education
+Pulau Pinang,10,2019,118.74,Education
+Pulau Pinang,10,2020,119.2,Education
+Pulau Pinang,10,2021,119.54,Education
+Pulau Pinang,10,2022,122.23,Education
+Pulau Pinang,10,2023,123.18,Education
+Pulau Pinang,10,2024,123.93,Education
+Pulau Pinang,10,2025,126.86,Education
+Pulau Pinang,11,2010,100.0,Restaurants & Accommodation
+Pulau Pinang,11,2011,105.63,Restaurants & Accommodation
+Pulau Pinang,11,2012,109.42,Restaurants & Accommodation
+Pulau Pinang,11,2013,112.32,Restaurants & Accommodation
+Pulau Pinang,11,2014,116.88,Restaurants & Accommodation
+Pulau Pinang,11,2015,121.77,Restaurants & Accommodation
+Pulau Pinang,11,2016,126.26,Restaurants & Accommodation
+Pulau Pinang,11,2017,129.37,Restaurants & Accommodation
+Pulau Pinang,11,2018,130.76,Restaurants & Accommodation
+Pulau Pinang,11,2019,132.92,Restaurants & Accommodation
+Pulau Pinang,11,2020,134.12,Restaurants & Accommodation
+Pulau Pinang,11,2021,134.71,Restaurants & Accommodation
+Pulau Pinang,11,2022,142.59,Restaurants & Accommodation
+Pulau Pinang,11,2023,148.55,Restaurants & Accommodation
+Pulau Pinang,11,2024,155.01,Restaurants & Accommodation
+Pulau Pinang,11,2025,160.69,Restaurants & Accommodation
+Pulau Pinang,12,2010,100.0,Insurance & Financial
+Pulau Pinang,12,2011,100.0,Insurance & Financial
+Pulau Pinang,12,2012,101.81,Insurance & Financial
+Pulau Pinang,12,2013,102.38,Insurance & Financial
+Pulau Pinang,12,2014,104.26,Insurance & Financial
+Pulau Pinang,12,2015,109.15,Insurance & Financial
+Pulau Pinang,12,2016,110.97,Insurance & Financial
+Pulau Pinang,12,2017,111.3,Insurance & Financial
+Pulau Pinang,12,2018,112.67,Insurance & Financial
+Pulau Pinang,12,2019,115.7,Insurance & Financial
+Pulau Pinang,12,2020,115.7,Insurance & Financial
+Pulau Pinang,12,2021,115.7,Insurance & Financial
+Pulau Pinang,12,2022,115.7,Insurance & Financial
+Pulau Pinang,12,2023,115.7,Insurance & Financial
+Pulau Pinang,12,2024,115.7,Insurance & Financial
+Pulau Pinang,12,2025,122.35,Insurance & Financial
+Pulau Pinang,13,2010,100.01,Personal Care & Misc
+Pulau Pinang,13,2011,102.95,Personal Care & Misc
+Pulau Pinang,13,2012,105.48,Personal Care & Misc
+Pulau Pinang,13,2013,105.86,Personal Care & Misc
+Pulau Pinang,13,2014,106.94,Personal Care & Misc
+Pulau Pinang,13,2015,111.67,Personal Care & Misc
+Pulau Pinang,13,2016,115.46,Personal Care & Misc
+Pulau Pinang,13,2017,118.48,Personal Care & Misc
+Pulau Pinang,13,2018,117.71,Personal Care & Misc
+Pulau Pinang,13,2019,120.12,Personal Care & Misc
+Pulau Pinang,13,2020,122.92,Personal Care & Misc
+Pulau Pinang,13,2021,123.04,Personal Care & Misc
+Pulau Pinang,13,2022,124.62,Personal Care & Misc
+Pulau Pinang,13,2023,127.42,Personal Care & Misc
+Pulau Pinang,13,2024,131.54,Personal Care & Misc
+Pulau Pinang,13,2025,136.25,Personal Care & Misc
+Pulau Pinang,overall,2010,100.0,Overall
+Pulau Pinang,overall,2011,103.28,Overall
+Pulau Pinang,overall,2012,105.11,Overall
+Pulau Pinang,overall,2013,107.28,Overall
+Pulau Pinang,overall,2014,110.73,Overall
+Pulau Pinang,overall,2015,113.42,Overall
+Pulau Pinang,overall,2016,116.22,Overall
+Pulau Pinang,overall,2017,120.9,Overall
+Pulau Pinang,overall,2018,122.02,Overall
+Pulau Pinang,overall,2019,123.33,Overall
+Pulau Pinang,overall,2020,122.26,Overall
+Pulau Pinang,overall,2021,124.89,Overall
+Pulau Pinang,overall,2022,128.9,Overall
+Pulau Pinang,overall,2023,131.82,Overall
+Pulau Pinang,overall,2024,135.73,Overall
+Pulau Pinang,overall,2025,137.3,Overall
+Sabah,01,2010,100.01,Food & Beverages
+Sabah,01,2011,104.78,Food & Beverages
+Sabah,01,2012,107.49,Food & Beverages
+Sabah,01,2013,110.72,Food & Beverages
+Sabah,01,2014,112.42,Food & Beverages
+Sabah,01,2015,114.6,Food & Beverages
+Sabah,01,2016,116.53,Food & Beverages
+Sabah,01,2017,121.16,Food & Beverages
+Sabah,01,2018,122.43,Food & Beverages
+Sabah,01,2019,122.97,Food & Beverages
+Sabah,01,2020,123.24,Food & Beverages
+Sabah,01,2021,124.01,Food & Beverages
+Sabah,01,2022,130.29,Food & Beverages
+Sabah,01,2023,135.57,Food & Beverages
+Sabah,01,2024,137.68,Food & Beverages
+Sabah,01,2025,140.38,Food & Beverages
+Sabah,02,2010,100.0,Alcohol & Tobacco
+Sabah,02,2011,105.04,Alcohol & Tobacco
+Sabah,02,2012,105.7,Alcohol & Tobacco
+Sabah,02,2013,112.76,Alcohol & Tobacco
+Sabah,02,2014,127.09,Alcohol & Tobacco
+Sabah,02,2015,145.13,Alcohol & Tobacco
+Sabah,02,2016,171.06,Alcohol & Tobacco
+Sabah,02,2017,171.1,Alcohol & Tobacco
+Sabah,02,2018,170.13,Alcohol & Tobacco
+Sabah,02,2019,172.06,Alcohol & Tobacco
+Sabah,02,2020,172.22,Alcohol & Tobacco
+Sabah,02,2021,172.6,Alcohol & Tobacco
+Sabah,02,2022,172.96,Alcohol & Tobacco
+Sabah,02,2023,173.37,Alcohol & Tobacco
+Sabah,02,2024,174.58,Alcohol & Tobacco
+Sabah,02,2025,174.28,Alcohol & Tobacco
+Sabah,03,2010,99.99,Clothing & Footwear
+Sabah,03,2011,99.59,Clothing & Footwear
+Sabah,03,2012,98.62,Clothing & Footwear
+Sabah,03,2013,97.94,Clothing & Footwear
+Sabah,03,2014,96.94,Clothing & Footwear
+Sabah,03,2015,97.28,Clothing & Footwear
+Sabah,03,2016,97.1,Clothing & Footwear
+Sabah,03,2017,96.29,Clothing & Footwear
+Sabah,03,2018,94.11,Clothing & Footwear
+Sabah,03,2019,92.19,Clothing & Footwear
+Sabah,03,2020,91.44,Clothing & Footwear
+Sabah,03,2021,91.01,Clothing & Footwear
+Sabah,03,2022,91.12,Clothing & Footwear
+Sabah,03,2023,91.0,Clothing & Footwear
+Sabah,03,2024,90.7,Clothing & Footwear
+Sabah,03,2025,89.58,Clothing & Footwear
+Sabah,04,2010,100.02,Housing & Utilities
+Sabah,04,2011,101.26,Housing & Utilities
+Sabah,04,2012,102.61,Housing & Utilities
+Sabah,04,2013,103.72,Housing & Utilities
+Sabah,04,2014,105.88,Housing & Utilities
+Sabah,04,2015,105.04,Housing & Utilities
+Sabah,04,2016,106.34,Housing & Utilities
+Sabah,04,2017,107.54,Housing & Utilities
+Sabah,04,2018,109.0,Housing & Utilities
+Sabah,04,2019,110.42,Housing & Utilities
+Sabah,04,2020,108.08,Housing & Utilities
+Sabah,04,2021,106.9,Housing & Utilities
+Sabah,04,2022,108.87,Housing & Utilities
+Sabah,04,2023,111.68,Housing & Utilities
+Sabah,04,2024,113.41,Housing & Utilities
+Sabah,04,2025,114.76,Housing & Utilities
+Sabah,05,2010,99.99,Furnishings & Household
+Sabah,05,2011,101.98,Furnishings & Household
+Sabah,05,2012,105.87,Furnishings & Household
+Sabah,05,2013,108.48,Furnishings & Household
+Sabah,05,2014,108.69,Furnishings & Household
+Sabah,05,2015,110.58,Furnishings & Household
+Sabah,05,2016,111.36,Furnishings & Household
+Sabah,05,2017,112.69,Furnishings & Household
+Sabah,05,2018,112.54,Furnishings & Household
+Sabah,05,2019,112.62,Furnishings & Household
+Sabah,05,2020,112.23,Furnishings & Household
+Sabah,05,2021,113.32,Furnishings & Household
+Sabah,05,2022,115.86,Furnishings & Household
+Sabah,05,2023,117.82,Furnishings & Household
+Sabah,05,2024,118.4,Furnishings & Household
+Sabah,05,2025,118.15,Furnishings & Household
+Sabah,06,2010,99.98,Health
+Sabah,06,2011,103.72,Health
+Sabah,06,2012,106.72,Health
+Sabah,06,2013,111.88,Health
+Sabah,06,2014,114.61,Health
+Sabah,06,2015,120.13,Health
+Sabah,06,2016,122.91,Health
+Sabah,06,2017,124.77,Health
+Sabah,06,2018,126.04,Health
+Sabah,06,2019,126.88,Health
+Sabah,06,2020,128.32,Health
+Sabah,06,2021,128.7,Health
+Sabah,06,2022,130.55,Health
+Sabah,06,2023,132.41,Health
+Sabah,06,2024,133.87,Health
+Sabah,06,2025,135.22,Health
+Sabah,07,2010,100.0,Transport
+Sabah,07,2011,103.18,Transport
+Sabah,07,2012,103.88,Transport
+Sabah,07,2013,106.44,Transport
+Sabah,07,2014,109.89,Transport
+Sabah,07,2015,105.59,Transport
+Sabah,07,2016,100.01,Transport
+Sabah,07,2017,111.29,Transport
+Sabah,07,2018,113.35,Transport
+Sabah,07,2019,109.82,Transport
+Sabah,07,2020,98.02,Transport
+Sabah,07,2021,110.3,Transport
+Sabah,07,2022,114.19,Transport
+Sabah,07,2023,114.22,Transport
+Sabah,07,2024,114.48,Transport
+Sabah,07,2025,114.62,Transport
+Sabah,08,2010,100.0,Information & Communication
+Sabah,08,2011,100.05,Information & Communication
+Sabah,08,2012,99.76,Information & Communication
+Sabah,08,2013,99.37,Information & Communication
+Sabah,08,2014,98.93,Information & Communication
+Sabah,08,2015,101.85,Information & Communication
+Sabah,08,2016,99.74,Information & Communication
+Sabah,08,2017,99.51,Information & Communication
+Sabah,08,2018,98.51,Information & Communication
+Sabah,08,2019,98.73,Information & Communication
+Sabah,08,2020,99.1,Information & Communication
+Sabah,08,2021,99.1,Information & Communication
+Sabah,08,2022,98.98,Information & Communication
+Sabah,08,2023,97.87,Information & Communication
+Sabah,08,2024,97.39,Information & Communication
+Sabah,08,2025,95.25,Information & Communication
+Sabah,09,2010,99.99,Recreation & Culture
+Sabah,09,2011,103.88,Recreation & Culture
+Sabah,09,2012,106.49,Recreation & Culture
+Sabah,09,2013,106.62,Recreation & Culture
+Sabah,09,2014,109.66,Recreation & Culture
+Sabah,09,2015,111.41,Recreation & Culture
+Sabah,09,2016,114.4,Recreation & Culture
+Sabah,09,2017,116.73,Recreation & Culture
+Sabah,09,2018,115.94,Recreation & Culture
+Sabah,09,2019,116.45,Recreation & Culture
+Sabah,09,2020,116.38,Recreation & Culture
+Sabah,09,2021,119.22,Recreation & Culture
+Sabah,09,2022,119.38,Recreation & Culture
+Sabah,09,2023,120.56,Recreation & Culture
+Sabah,09,2024,120.58,Recreation & Culture
+Sabah,09,2025,121.79,Recreation & Culture
+Sabah,10,2010,100.0,Education
+Sabah,10,2011,101.57,Education
+Sabah,10,2012,103.16,Education
+Sabah,10,2013,104.58,Education
+Sabah,10,2014,106.31,Education
+Sabah,10,2015,107.66,Education
+Sabah,10,2016,108.68,Education
+Sabah,10,2017,110.07,Education
+Sabah,10,2018,111.22,Education
+Sabah,10,2019,112.32,Education
+Sabah,10,2020,112.64,Education
+Sabah,10,2021,112.1,Education
+Sabah,10,2022,113.69,Education
+Sabah,10,2023,116.31,Education
+Sabah,10,2024,118.7,Education
+Sabah,10,2025,121.35,Education
+Sabah,11,2010,99.99,Restaurants & Accommodation
+Sabah,11,2011,105.32,Restaurants & Accommodation
+Sabah,11,2012,108.82,Restaurants & Accommodation
+Sabah,11,2013,113.65,Restaurants & Accommodation
+Sabah,11,2014,118.68,Restaurants & Accommodation
+Sabah,11,2015,125.54,Restaurants & Accommodation
+Sabah,11,2016,129.07,Restaurants & Accommodation
+Sabah,11,2017,130.85,Restaurants & Accommodation
+Sabah,11,2018,132.82,Restaurants & Accommodation
+Sabah,11,2019,134.44,Restaurants & Accommodation
+Sabah,11,2020,135.28,Restaurants & Accommodation
+Sabah,11,2021,135.79,Restaurants & Accommodation
+Sabah,11,2022,145.73,Restaurants & Accommodation
+Sabah,11,2023,153.51,Restaurants & Accommodation
+Sabah,11,2024,158.26,Restaurants & Accommodation
+Sabah,11,2025,165.56,Restaurants & Accommodation
+Sabah,12,2010,100.0,Insurance & Financial
+Sabah,12,2011,99.85,Insurance & Financial
+Sabah,12,2012,100.79,Insurance & Financial
+Sabah,12,2013,111.09,Insurance & Financial
+Sabah,12,2014,111.87,Insurance & Financial
+Sabah,12,2015,114.35,Insurance & Financial
+Sabah,12,2016,114.6,Insurance & Financial
+Sabah,12,2017,114.06,Insurance & Financial
+Sabah,12,2018,111.9,Insurance & Financial
+Sabah,12,2019,110.49,Insurance & Financial
+Sabah,12,2020,110.5,Insurance & Financial
+Sabah,12,2021,110.5,Insurance & Financial
+Sabah,12,2022,110.5,Insurance & Financial
+Sabah,12,2023,110.41,Insurance & Financial
+Sabah,12,2024,111.09,Insurance & Financial
+Sabah,12,2025,116.03,Insurance & Financial
+Sabah,13,2010,100.01,Personal Care & Misc
+Sabah,13,2011,102.22,Personal Care & Misc
+Sabah,13,2012,104.38,Personal Care & Misc
+Sabah,13,2013,107.08,Personal Care & Misc
+Sabah,13,2014,107.67,Personal Care & Misc
+Sabah,13,2015,112.14,Personal Care & Misc
+Sabah,13,2016,113.97,Personal Care & Misc
+Sabah,13,2017,114.76,Personal Care & Misc
+Sabah,13,2018,111.71,Personal Care & Misc
+Sabah,13,2019,111.69,Personal Care & Misc
+Sabah,13,2020,113.37,Personal Care & Misc
+Sabah,13,2021,114.24,Personal Care & Misc
+Sabah,13,2022,115.96,Personal Care & Misc
+Sabah,13,2023,118.67,Personal Care & Misc
+Sabah,13,2024,122.17,Personal Care & Misc
+Sabah,13,2025,126.02,Personal Care & Misc
+Sabah,overall,2010,100.0,Overall
+Sabah,overall,2011,102.92,Overall
+Sabah,overall,2012,104.67,Overall
+Sabah,overall,2013,106.85,Overall
+Sabah,overall,2014,108.94,Overall
+Sabah,overall,2015,109.83,Overall
+Sabah,overall,2016,110.62,Overall
+Sabah,overall,2017,114.11,Overall
+Sabah,overall,2018,114.84,Overall
+Sabah,overall,2019,114.96,Overall
+Sabah,overall,2020,112.82,Overall
+Sabah,overall,2021,114.62,Overall
+Sabah,overall,2022,118.0,Overall
+Sabah,overall,2023,120.77,Overall
+Sabah,overall,2024,122.27,Overall
+Sabah,overall,2025,123.69,Overall
+Sarawak,01,2010,100.0,Food & Beverages
+Sarawak,01,2011,103.31,Food & Beverages
+Sarawak,01,2012,106.76,Food & Beverages
+Sarawak,01,2013,109.96,Food & Beverages
+Sarawak,01,2014,113.82,Food & Beverages
+Sarawak,01,2015,117.71,Food & Beverages
+Sarawak,01,2016,121.29,Food & Beverages
+Sarawak,01,2017,124.37,Food & Beverages
+Sarawak,01,2018,126.38,Food & Beverages
+Sarawak,01,2019,127.71,Food & Beverages
+Sarawak,01,2020,128.52,Food & Beverages
+Sarawak,01,2021,129.93,Food & Beverages
+Sarawak,01,2022,137.08,Food & Beverages
+Sarawak,01,2023,145.46,Food & Beverages
+Sarawak,01,2024,148.2,Food & Beverages
+Sarawak,01,2025,149.75,Food & Beverages
+Sarawak,02,2010,100.01,Alcohol & Tobacco
+Sarawak,02,2011,103.68,Alcohol & Tobacco
+Sarawak,02,2012,104.09,Alcohol & Tobacco
+Sarawak,02,2013,108.58,Alcohol & Tobacco
+Sarawak,02,2014,117.89,Alcohol & Tobacco
+Sarawak,02,2015,130.78,Alcohol & Tobacco
+Sarawak,02,2016,148.72,Alcohol & Tobacco
+Sarawak,02,2017,148.48,Alcohol & Tobacco
+Sarawak,02,2018,145.74,Alcohol & Tobacco
+Sarawak,02,2019,146.63,Alcohol & Tobacco
+Sarawak,02,2020,146.85,Alcohol & Tobacco
+Sarawak,02,2021,147.31,Alcohol & Tobacco
+Sarawak,02,2022,147.55,Alcohol & Tobacco
+Sarawak,02,2023,148.86,Alcohol & Tobacco
+Sarawak,02,2024,150.28,Alcohol & Tobacco
+Sarawak,02,2025,150.96,Alcohol & Tobacco
+Sarawak,03,2010,100.02,Clothing & Footwear
+Sarawak,03,2011,99.07,Clothing & Footwear
+Sarawak,03,2012,98.02,Clothing & Footwear
+Sarawak,03,2013,97.97,Clothing & Footwear
+Sarawak,03,2014,97.18,Clothing & Footwear
+Sarawak,03,2015,97.6,Clothing & Footwear
+Sarawak,03,2016,96.58,Clothing & Footwear
+Sarawak,03,2017,95.39,Clothing & Footwear
+Sarawak,03,2018,93.33,Clothing & Footwear
+Sarawak,03,2019,90.96,Clothing & Footwear
+Sarawak,03,2020,90.22,Clothing & Footwear
+Sarawak,03,2021,89.77,Clothing & Footwear
+Sarawak,03,2022,89.76,Clothing & Footwear
+Sarawak,03,2023,90.02,Clothing & Footwear
+Sarawak,03,2024,90.04,Clothing & Footwear
+Sarawak,03,2025,89.82,Clothing & Footwear
+Sarawak,04,2010,99.99,Housing & Utilities
+Sarawak,04,2011,102.32,Housing & Utilities
+Sarawak,04,2012,103.37,Housing & Utilities
+Sarawak,04,2013,105.25,Housing & Utilities
+Sarawak,04,2014,107.6,Housing & Utilities
+Sarawak,04,2015,105.82,Housing & Utilities
+Sarawak,04,2016,108.42,Housing & Utilities
+Sarawak,04,2017,109.3,Housing & Utilities
+Sarawak,04,2018,110.18,Housing & Utilities
+Sarawak,04,2019,111.22,Housing & Utilities
+Sarawak,04,2020,109.23,Housing & Utilities
+Sarawak,04,2021,108.7,Housing & Utilities
+Sarawak,04,2022,109.68,Housing & Utilities
+Sarawak,04,2023,111.68,Housing & Utilities
+Sarawak,04,2024,118.01,Housing & Utilities
+Sarawak,04,2025,120.16,Housing & Utilities
+Sarawak,05,2010,100.01,Furnishings & Household
+Sarawak,05,2011,100.85,Furnishings & Household
+Sarawak,05,2012,101.95,Furnishings & Household
+Sarawak,05,2013,101.97,Furnishings & Household
+Sarawak,05,2014,102.51,Furnishings & Household
+Sarawak,05,2015,104.46,Furnishings & Household
+Sarawak,05,2016,105.98,Furnishings & Household
+Sarawak,05,2017,108.32,Furnishings & Household
+Sarawak,05,2018,107.26,Furnishings & Household
+Sarawak,05,2019,108.06,Furnishings & Household
+Sarawak,05,2020,107.93,Furnishings & Household
+Sarawak,05,2021,108.92,Furnishings & Household
+Sarawak,05,2022,111.44,Furnishings & Household
+Sarawak,05,2023,114.04,Furnishings & Household
+Sarawak,05,2024,114.96,Furnishings & Household
+Sarawak,05,2025,115.42,Furnishings & Household
+Sarawak,06,2010,100.01,Health
+Sarawak,06,2011,103.28,Health
+Sarawak,06,2012,105.64,Health
+Sarawak,06,2013,106.51,Health
+Sarawak,06,2014,112.31,Health
+Sarawak,06,2015,117.31,Health
+Sarawak,06,2016,120.06,Health
+Sarawak,06,2017,122.93,Health
+Sarawak,06,2018,125.52,Health
+Sarawak,06,2019,127.08,Health
+Sarawak,06,2020,128.91,Health
+Sarawak,06,2021,129.19,Health
+Sarawak,06,2022,128.18,Health
+Sarawak,06,2023,130.32,Health
+Sarawak,06,2024,132.22,Health
+Sarawak,06,2025,133.28,Health
+Sarawak,07,2010,100.0,Transport
+Sarawak,07,2011,104.42,Transport
+Sarawak,07,2012,105.27,Transport
+Sarawak,07,2013,107.82,Transport
+Sarawak,07,2014,113.67,Transport
+Sarawak,07,2015,110.86,Transport
+Sarawak,07,2016,104.48,Transport
+Sarawak,07,2017,120.37,Transport
+Sarawak,07,2018,122.56,Transport
+Sarawak,07,2019,117.55,Transport
+Sarawak,07,2020,101.58,Transport
+Sarawak,07,2021,117.58,Transport
+Sarawak,07,2022,122.22,Transport
+Sarawak,07,2023,123.12,Transport
+Sarawak,07,2024,124.15,Transport
+Sarawak,07,2025,124.71,Transport
+Sarawak,08,2010,100.02,Information & Communication
+Sarawak,08,2011,99.89,Information & Communication
+Sarawak,08,2012,99.2,Information & Communication
+Sarawak,08,2013,98.32,Information & Communication
+Sarawak,08,2014,97.58,Information & Communication
+Sarawak,08,2015,99.56,Information & Communication
+Sarawak,08,2016,96.98,Information & Communication
+Sarawak,08,2017,96.36,Information & Communication
+Sarawak,08,2018,94.87,Information & Communication
+Sarawak,08,2019,95.29,Information & Communication
+Sarawak,08,2020,95.9,Information & Communication
+Sarawak,08,2021,95.91,Information & Communication
+Sarawak,08,2022,95.9,Information & Communication
+Sarawak,08,2023,94.37,Information & Communication
+Sarawak,08,2024,93.31,Information & Communication
+Sarawak,08,2025,89.94,Information & Communication
+Sarawak,09,2010,100.01,Recreation & Culture
+Sarawak,09,2011,100.75,Recreation & Culture
+Sarawak,09,2012,100.32,Recreation & Culture
+Sarawak,09,2013,99.9,Recreation & Culture
+Sarawak,09,2014,101.29,Recreation & Culture
+Sarawak,09,2015,102.62,Recreation & Culture
+Sarawak,09,2016,104.11,Recreation & Culture
+Sarawak,09,2017,104.73,Recreation & Culture
+Sarawak,09,2018,104.59,Recreation & Culture
+Sarawak,09,2019,104.89,Recreation & Culture
+Sarawak,09,2020,104.42,Recreation & Culture
+Sarawak,09,2021,102.82,Recreation & Culture
+Sarawak,09,2022,107.78,Recreation & Culture
+Sarawak,09,2023,108.45,Recreation & Culture
+Sarawak,09,2024,110.72,Recreation & Culture
+Sarawak,09,2025,111.88,Recreation & Culture
+Sarawak,10,2010,100.01,Education
+Sarawak,10,2011,101.6,Education
+Sarawak,10,2012,102.24,Education
+Sarawak,10,2013,103.97,Education
+Sarawak,10,2014,104.78,Education
+Sarawak,10,2015,106.2,Education
+Sarawak,10,2016,108.17,Education
+Sarawak,10,2017,109.44,Education
+Sarawak,10,2018,110.74,Education
+Sarawak,10,2019,111.26,Education
+Sarawak,10,2020,114.42,Education
+Sarawak,10,2021,113.58,Education
+Sarawak,10,2022,115.33,Education
+Sarawak,10,2023,118.12,Education
+Sarawak,10,2024,119.38,Education
+Sarawak,10,2025,120.63,Education
+Sarawak,11,2010,100.02,Restaurants & Accommodation
+Sarawak,11,2011,105.02,Restaurants & Accommodation
+Sarawak,11,2012,107.78,Restaurants & Accommodation
+Sarawak,11,2013,110.68,Restaurants & Accommodation
+Sarawak,11,2014,113.72,Restaurants & Accommodation
+Sarawak,11,2015,116.88,Restaurants & Accommodation
+Sarawak,11,2016,119.72,Restaurants & Accommodation
+Sarawak,11,2017,122.11,Restaurants & Accommodation
+Sarawak,11,2018,124.09,Restaurants & Accommodation
+Sarawak,11,2019,126.68,Restaurants & Accommodation
+Sarawak,11,2020,127.28,Restaurants & Accommodation
+Sarawak,11,2021,128.13,Restaurants & Accommodation
+Sarawak,11,2022,134.78,Restaurants & Accommodation
+Sarawak,11,2023,141.95,Restaurants & Accommodation
+Sarawak,11,2024,146.62,Restaurants & Accommodation
+Sarawak,11,2025,150.8,Restaurants & Accommodation
+Sarawak,12,2010,100.0,Insurance & Financial
+Sarawak,12,2011,100.0,Insurance & Financial
+Sarawak,12,2012,101.22,Insurance & Financial
+Sarawak,12,2013,100.49,Insurance & Financial
+Sarawak,12,2014,101.28,Insurance & Financial
+Sarawak,12,2015,105.45,Insurance & Financial
+Sarawak,12,2016,108.11,Insurance & Financial
+Sarawak,12,2017,108.8,Insurance & Financial
+Sarawak,12,2018,105.42,Insurance & Financial
+Sarawak,12,2019,103.0,Insurance & Financial
+Sarawak,12,2020,103.0,Insurance & Financial
+Sarawak,12,2021,103.0,Insurance & Financial
+Sarawak,12,2022,103.0,Insurance & Financial
+Sarawak,12,2023,103.0,Insurance & Financial
+Sarawak,12,2024,103.0,Insurance & Financial
+Sarawak,12,2025,103.8,Insurance & Financial
+Sarawak,13,2010,100.02,Personal Care & Misc
+Sarawak,13,2011,101.36,Personal Care & Misc
+Sarawak,13,2012,103.09,Personal Care & Misc
+Sarawak,13,2013,103.15,Personal Care & Misc
+Sarawak,13,2014,104.27,Personal Care & Misc
+Sarawak,13,2015,108.82,Personal Care & Misc
+Sarawak,13,2016,112.07,Personal Care & Misc
+Sarawak,13,2017,113.93,Personal Care & Misc
+Sarawak,13,2018,111.79,Personal Care & Misc
+Sarawak,13,2019,111.43,Personal Care & Misc
+Sarawak,13,2020,114.17,Personal Care & Misc
+Sarawak,13,2021,114.79,Personal Care & Misc
+Sarawak,13,2022,116.18,Personal Care & Misc
+Sarawak,13,2023,119.15,Personal Care & Misc
+Sarawak,13,2024,121.88,Personal Care & Misc
+Sarawak,13,2025,126.06,Personal Care & Misc
+Sarawak,overall,2010,99.98,Overall
+Sarawak,overall,2011,102.62,Overall
+Sarawak,overall,2012,104.35,Overall
+Sarawak,overall,2013,106.36,Overall
+Sarawak,overall,2014,109.44,Overall
+Sarawak,overall,2015,110.94,Overall
+Sarawak,overall,2016,112.63,Overall
+Sarawak,overall,2017,115.97,Overall
+Sarawak,overall,2018,116.69,Overall
+Sarawak,overall,2019,116.75,Overall
+Sarawak,overall,2020,114.69,Overall
+Sarawak,overall,2021,117.11,Overall
+Sarawak,overall,2022,120.79,Overall
+Sarawak,overall,2023,124.53,Overall
+Sarawak,overall,2024,127.48,Overall
+Sarawak,overall,2025,128.71,Overall
+Selangor,01,2010,100.0,Food & Beverages
+Selangor,01,2011,105.19,Food & Beverages
+Selangor,01,2012,108.03,Food & Beverages
+Selangor,01,2013,112.35,Food & Beverages
+Selangor,01,2014,116.87,Food & Beverages
+Selangor,01,2015,121.65,Food & Beverages
+Selangor,01,2016,126.6,Food & Beverages
+Selangor,01,2017,131.98,Food & Beverages
+Selangor,01,2018,134.16,Food & Beverages
+Selangor,01,2019,136.64,Food & Beverages
+Selangor,01,2020,139.42,Food & Beverages
+Selangor,01,2021,142.83,Food & Beverages
+Selangor,01,2022,153.31,Food & Beverages
+Selangor,01,2023,162.55,Food & Beverages
+Selangor,01,2024,167.94,Food & Beverages
+Selangor,01,2025,172.56,Food & Beverages
+Selangor,02,2010,100.01,Alcohol & Tobacco
+Selangor,02,2011,104.41,Alcohol & Tobacco
+Selangor,02,2012,104.52,Alcohol & Tobacco
+Selangor,02,2013,110.82,Alcohol & Tobacco
+Selangor,02,2014,123.69,Alcohol & Tobacco
+Selangor,02,2015,140.22,Alcohol & Tobacco
+Selangor,02,2016,164.32,Alcohol & Tobacco
+Selangor,02,2017,164.2,Alcohol & Tobacco
+Selangor,02,2018,164.43,Alcohol & Tobacco
+Selangor,02,2019,167.0,Alcohol & Tobacco
+Selangor,02,2020,167.48,Alcohol & Tobacco
+Selangor,02,2021,168.32,Alcohol & Tobacco
+Selangor,02,2022,169.32,Alcohol & Tobacco
+Selangor,02,2023,170.59,Alcohol & Tobacco
+Selangor,02,2024,171.38,Alcohol & Tobacco
+Selangor,02,2025,172.44,Alcohol & Tobacco
+Selangor,03,2010,99.99,Clothing & Footwear
+Selangor,03,2011,101.16,Clothing & Footwear
+Selangor,03,2012,101.2,Clothing & Footwear
+Selangor,03,2013,100.51,Clothing & Footwear
+Selangor,03,2014,101.27,Clothing & Footwear
+Selangor,03,2015,102.53,Clothing & Footwear
+Selangor,03,2016,102.48,Clothing & Footwear
+Selangor,03,2017,102.27,Clothing & Footwear
+Selangor,03,2018,100.98,Clothing & Footwear
+Selangor,03,2019,99.74,Clothing & Footwear
+Selangor,03,2020,99.05,Clothing & Footwear
+Selangor,03,2021,98.68,Clothing & Footwear
+Selangor,03,2022,99.38,Clothing & Footwear
+Selangor,03,2023,100.29,Clothing & Footwear
+Selangor,03,2024,100.62,Clothing & Footwear
+Selangor,03,2025,101.3,Clothing & Footwear
+Selangor,04,2010,100.01,Housing & Utilities
+Selangor,04,2011,101.72,Housing & Utilities
+Selangor,04,2012,103.62,Housing & Utilities
+Selangor,04,2013,105.78,Housing & Utilities
+Selangor,04,2014,109.82,Housing & Utilities
+Selangor,04,2015,113.54,Housing & Utilities
+Selangor,04,2016,116.48,Housing & Utilities
+Selangor,04,2017,120.09,Housing & Utilities
+Selangor,04,2018,123.53,Housing & Utilities
+Selangor,04,2019,126.33,Housing & Utilities
+Selangor,04,2020,124.59,Housing & Utilities
+Selangor,04,2021,126.62,Housing & Utilities
+Selangor,04,2022,129.2,Housing & Utilities
+Selangor,04,2023,130.92,Housing & Utilities
+Selangor,04,2024,134.17,Housing & Utilities
+Selangor,04,2025,137.02,Housing & Utilities
+Selangor,05,2010,99.98,Furnishings & Household
+Selangor,05,2011,103.51,Furnishings & Household
+Selangor,05,2012,105.21,Furnishings & Household
+Selangor,05,2013,107.12,Furnishings & Household
+Selangor,05,2014,108.9,Furnishings & Household
+Selangor,05,2015,112.08,Furnishings & Household
+Selangor,05,2016,114.99,Furnishings & Household
+Selangor,05,2017,117.78,Furnishings & Household
+Selangor,05,2018,119.0,Furnishings & Household
+Selangor,05,2019,121.59,Furnishings & Household
+Selangor,05,2020,121.88,Furnishings & Household
+Selangor,05,2021,124.97,Furnishings & Household
+Selangor,05,2022,130.97,Furnishings & Household
+Selangor,05,2023,133.53,Furnishings & Household
+Selangor,05,2024,134.52,Furnishings & Household
+Selangor,05,2025,134.82,Furnishings & Household
+Selangor,06,2010,99.99,Health
+Selangor,06,2011,103.12,Health
+Selangor,06,2012,105.02,Health
+Selangor,06,2013,106.86,Health
+Selangor,06,2014,110.5,Health
+Selangor,06,2015,115.09,Health
+Selangor,06,2016,117.98,Health
+Selangor,06,2017,120.92,Health
+Selangor,06,2018,121.98,Health
+Selangor,06,2019,122.76,Health
+Selangor,06,2020,124.06,Health
+Selangor,06,2021,124.94,Health
+Selangor,06,2022,126.67,Health
+Selangor,06,2023,129.88,Health
+Selangor,06,2024,133.4,Health
+Selangor,06,2025,135.33,Health
+Selangor,07,2010,99.99,Transport
+Selangor,07,2011,105.06,Transport
+Selangor,07,2012,105.78,Transport
+Selangor,07,2013,107.18,Transport
+Selangor,07,2014,111.95,Transport
+Selangor,07,2015,107.09,Transport
+Selangor,07,2016,103.1,Transport
+Selangor,07,2017,116.42,Transport
+Selangor,07,2018,118.74,Transport
+Selangor,07,2019,115.59,Transport
+Selangor,07,2020,105.88,Transport
+Selangor,07,2021,116.64,Transport
+Selangor,07,2022,123.6,Transport
+Selangor,07,2023,125.94,Transport
+Selangor,07,2024,127.45,Transport
+Selangor,07,2025,128.17,Transport
+Selangor,08,2010,100.01,Information & Communication
+Selangor,08,2011,100.12,Information & Communication
+Selangor,08,2012,99.4,Information & Communication
+Selangor,08,2013,98.98,Information & Communication
+Selangor,08,2014,98.22,Information & Communication
+Selangor,08,2015,99.66,Information & Communication
+Selangor,08,2016,98.23,Information & Communication
+Selangor,08,2017,97.93,Information & Communication
+Selangor,08,2018,95.69,Information & Communication
+Selangor,08,2019,95.65,Information & Communication
+Selangor,08,2020,96.4,Information & Communication
+Selangor,08,2021,96.4,Information & Communication
+Selangor,08,2022,96.41,Information & Communication
+Selangor,08,2023,93.57,Information & Communication
+Selangor,08,2024,92.16,Information & Communication
+Selangor,08,2025,87.32,Information & Communication
+Selangor,09,2010,100.0,Recreation & Culture
+Selangor,09,2011,101.84,Recreation & Culture
+Selangor,09,2012,103.33,Recreation & Culture
+Selangor,09,2013,104.02,Recreation & Culture
+Selangor,09,2014,105.64,Recreation & Culture
+Selangor,09,2015,108.09,Recreation & Culture
+Selangor,09,2016,111.05,Recreation & Culture
+Selangor,09,2017,113.96,Recreation & Culture
+Selangor,09,2018,113.29,Recreation & Culture
+Selangor,09,2019,113.87,Recreation & Culture
+Selangor,09,2020,114.92,Recreation & Culture
+Selangor,09,2021,115.81,Recreation & Culture
+Selangor,09,2022,119.82,Recreation & Culture
+Selangor,09,2023,121.73,Recreation & Culture
+Selangor,09,2024,123.89,Recreation & Culture
+Selangor,09,2025,124.49,Recreation & Culture
+Selangor,10,2010,100.02,Education
+Selangor,10,2011,102.38,Education
+Selangor,10,2012,104.6,Education
+Selangor,10,2013,108.07,Education
+Selangor,10,2014,111.42,Education
+Selangor,10,2015,113.34,Education
+Selangor,10,2016,116.05,Education
+Selangor,10,2017,117.56,Education
+Selangor,10,2018,118.58,Education
+Selangor,10,2019,120.76,Education
+Selangor,10,2020,122.19,Education
+Selangor,10,2021,122.55,Education
+Selangor,10,2022,124.57,Education
+Selangor,10,2023,125.84,Education
+Selangor,10,2024,128.09,Education
+Selangor,10,2025,130.31,Education
+Selangor,11,2010,99.99,Restaurants & Accommodation
+Selangor,11,2011,107.1,Restaurants & Accommodation
+Selangor,11,2012,111.32,Restaurants & Accommodation
+Selangor,11,2013,114.74,Restaurants & Accommodation
+Selangor,11,2014,122.38,Restaurants & Accommodation
+Selangor,11,2015,127.62,Restaurants & Accommodation
+Selangor,11,2016,131.12,Restaurants & Accommodation
+Selangor,11,2017,135.42,Restaurants & Accommodation
+Selangor,11,2018,137.66,Restaurants & Accommodation
+Selangor,11,2019,139.22,Restaurants & Accommodation
+Selangor,11,2020,141.38,Restaurants & Accommodation
+Selangor,11,2021,142.28,Restaurants & Accommodation
+Selangor,11,2022,148.38,Restaurants & Accommodation
+Selangor,11,2023,157.59,Restaurants & Accommodation
+Selangor,11,2024,162.81,Restaurants & Accommodation
+Selangor,11,2025,168.61,Restaurants & Accommodation
+Selangor,12,2010,100.0,Insurance & Financial
+Selangor,12,2011,99.75,Insurance & Financial
+Selangor,12,2012,98.72,Insurance & Financial
+Selangor,12,2013,99.42,Insurance & Financial
+Selangor,12,2014,99.8,Insurance & Financial
+Selangor,12,2015,104.32,Insurance & Financial
+Selangor,12,2016,107.14,Insurance & Financial
+Selangor,12,2017,107.4,Insurance & Financial
+Selangor,12,2018,104.72,Insurance & Financial
+Selangor,12,2019,102.76,Insurance & Financial
+Selangor,12,2020,102.3,Insurance & Financial
+Selangor,12,2021,102.3,Insurance & Financial
+Selangor,12,2022,102.3,Insurance & Financial
+Selangor,12,2023,102.38,Insurance & Financial
+Selangor,12,2024,102.2,Insurance & Financial
+Selangor,12,2025,105.58,Insurance & Financial
+Selangor,13,2010,100.01,Personal Care & Misc
+Selangor,13,2011,101.82,Personal Care & Misc
+Selangor,13,2012,102.72,Personal Care & Misc
+Selangor,13,2013,102.45,Personal Care & Misc
+Selangor,13,2014,102.19,Personal Care & Misc
+Selangor,13,2015,106.24,Personal Care & Misc
+Selangor,13,2016,109.12,Personal Care & Misc
+Selangor,13,2017,110.08,Personal Care & Misc
+Selangor,13,2018,108.45,Personal Care & Misc
+Selangor,13,2019,108.29,Personal Care & Misc
+Selangor,13,2020,112.4,Personal Care & Misc
+Selangor,13,2021,113.23,Personal Care & Misc
+Selangor,13,2022,116.01,Personal Care & Misc
+Selangor,13,2023,119.45,Personal Care & Misc
+Selangor,13,2024,124.22,Personal Care & Misc
+Selangor,13,2025,129.99,Personal Care & Misc
+Selangor,overall,2010,99.98,Overall
+Selangor,overall,2011,103.38,Overall
+Selangor,overall,2012,105.13,Overall
+Selangor,overall,2013,107.47,Overall
+Selangor,overall,2014,111.16,Overall
+Selangor,overall,2015,114.02,Overall
+Selangor,overall,2016,116.61,Overall
+Selangor,overall,2017,121.47,Overall
+Selangor,overall,2018,123.16,Overall
+Selangor,overall,2019,124.25,Overall
+Selangor,overall,2020,123.52,Overall
+Selangor,overall,2021,126.79,Overall
+Selangor,overall,2022,132.08,Overall
+Selangor,overall,2023,135.85,Overall
+Selangor,overall,2024,138.82,Overall
+Selangor,overall,2025,141.15,Overall
+Terengganu,01,2010,99.99,Food & Beverages
+Terengganu,01,2011,105.69,Food & Beverages
+Terengganu,01,2012,107.23,Food & Beverages
+Terengganu,01,2013,110.44,Food & Beverages
+Terengganu,01,2014,113.32,Food & Beverages
+Terengganu,01,2015,116.14,Food & Beverages
+Terengganu,01,2016,119.82,Food & Beverages
+Terengganu,01,2017,123.07,Food & Beverages
+Terengganu,01,2018,124.41,Food & Beverages
+Terengganu,01,2019,125.85,Food & Beverages
+Terengganu,01,2020,127.65,Food & Beverages
+Terengganu,01,2021,130.51,Food & Beverages
+Terengganu,01,2022,136.92,Food & Beverages
+Terengganu,01,2023,141.81,Food & Beverages
+Terengganu,01,2024,144.36,Food & Beverages
+Terengganu,01,2025,147.83,Food & Beverages
+Terengganu,02,2010,100.0,Alcohol & Tobacco
+Terengganu,02,2011,105.49,Alcohol & Tobacco
+Terengganu,02,2012,105.81,Alcohol & Tobacco
+Terengganu,02,2013,113.3,Alcohol & Tobacco
+Terengganu,02,2014,129.16,Alcohol & Tobacco
+Terengganu,02,2015,148.79,Alcohol & Tobacco
+Terengganu,02,2016,177.88,Alcohol & Tobacco
+Terengganu,02,2017,177.9,Alcohol & Tobacco
+Terengganu,02,2018,178.43,Alcohol & Tobacco
+Terengganu,02,2019,182.38,Alcohol & Tobacco
+Terengganu,02,2020,182.79,Alcohol & Tobacco
+Terengganu,02,2021,183.24,Alcohol & Tobacco
+Terengganu,02,2022,183.75,Alcohol & Tobacco
+Terengganu,02,2023,184.2,Alcohol & Tobacco
+Terengganu,02,2024,184.56,Alcohol & Tobacco
+Terengganu,02,2025,185.53,Alcohol & Tobacco
+Terengganu,03,2010,100.01,Clothing & Footwear
+Terengganu,03,2011,99.72,Clothing & Footwear
+Terengganu,03,2012,99.68,Clothing & Footwear
+Terengganu,03,2013,99.11,Clothing & Footwear
+Terengganu,03,2014,98.97,Clothing & Footwear
+Terengganu,03,2015,98.66,Clothing & Footwear
+Terengganu,03,2016,98.01,Clothing & Footwear
+Terengganu,03,2017,97.1,Clothing & Footwear
+Terengganu,03,2018,95.47,Clothing & Footwear
+Terengganu,03,2019,93.83,Clothing & Footwear
+Terengganu,03,2020,93.25,Clothing & Footwear
+Terengganu,03,2021,92.88,Clothing & Footwear
+Terengganu,03,2022,93.52,Clothing & Footwear
+Terengganu,03,2023,94.12,Clothing & Footwear
+Terengganu,03,2024,94.25,Clothing & Footwear
+Terengganu,03,2025,94.78,Clothing & Footwear
+Terengganu,04,2010,99.99,Housing & Utilities
+Terengganu,04,2011,102.23,Housing & Utilities
+Terengganu,04,2012,103.78,Housing & Utilities
+Terengganu,04,2013,105.33,Housing & Utilities
+Terengganu,04,2014,107.85,Housing & Utilities
+Terengganu,04,2015,110.2,Housing & Utilities
+Terengganu,04,2016,111.59,Housing & Utilities
+Terengganu,04,2017,112.71,Housing & Utilities
+Terengganu,04,2018,113.83,Housing & Utilities
+Terengganu,04,2019,114.94,Housing & Utilities
+Terengganu,04,2020,111.18,Housing & Utilities
+Terengganu,04,2021,113.46,Housing & Utilities
+Terengganu,04,2022,114.94,Housing & Utilities
+Terengganu,04,2023,115.2,Housing & Utilities
+Terengganu,04,2024,117.68,Housing & Utilities
+Terengganu,04,2025,118.94,Housing & Utilities
+Terengganu,05,2010,99.99,Furnishings & Household
+Terengganu,05,2011,100.46,Furnishings & Household
+Terengganu,05,2012,102.01,Furnishings & Household
+Terengganu,05,2013,103.17,Furnishings & Household
+Terengganu,05,2014,103.8,Furnishings & Household
+Terengganu,05,2015,107.55,Furnishings & Household
+Terengganu,05,2016,110.26,Furnishings & Household
+Terengganu,05,2017,111.52,Furnishings & Household
+Terengganu,05,2018,110.66,Furnishings & Household
+Terengganu,05,2019,110.52,Furnishings & Household
+Terengganu,05,2020,110.66,Furnishings & Household
+Terengganu,05,2021,112.53,Furnishings & Household
+Terengganu,05,2022,115.5,Furnishings & Household
+Terengganu,05,2023,117.63,Furnishings & Household
+Terengganu,05,2024,118.4,Furnishings & Household
+Terengganu,05,2025,118.75,Furnishings & Household
+Terengganu,06,2010,100.0,Health
+Terengganu,06,2011,102.53,Health
+Terengganu,06,2012,104.3,Health
+Terengganu,06,2013,106.28,Health
+Terengganu,06,2014,108.81,Health
+Terengganu,06,2015,113.47,Health
+Terengganu,06,2016,115.68,Health
+Terengganu,06,2017,118.89,Health
+Terengganu,06,2018,120.19,Health
+Terengganu,06,2019,121.4,Health
+Terengganu,06,2020,123.41,Health
+Terengganu,06,2021,124.19,Health
+Terengganu,06,2022,125.5,Health
+Terengganu,06,2023,126.68,Health
+Terengganu,06,2024,127.54,Health
+Terengganu,06,2025,128.34,Health
+Terengganu,07,2010,99.99,Transport
+Terengganu,07,2011,104.08,Transport
+Terengganu,07,2012,104.94,Transport
+Terengganu,07,2013,106.97,Transport
+Terengganu,07,2014,111.97,Transport
+Terengganu,07,2015,106.94,Transport
+Terengganu,07,2016,101.25,Transport
+Terengganu,07,2017,114.28,Transport
+Terengganu,07,2018,115.56,Transport
+Terengganu,07,2019,110.62,Transport
+Terengganu,07,2020,98.32,Transport
+Terengganu,07,2021,112.81,Transport
+Terengganu,07,2022,117.13,Transport
+Terengganu,07,2023,117.88,Transport
+Terengganu,07,2024,118.81,Transport
+Terengganu,07,2025,119.07,Transport
+Terengganu,08,2010,100.02,Information & Communication
+Terengganu,08,2011,99.34,Information & Communication
+Terengganu,08,2012,98.9,Information & Communication
+Terengganu,08,2013,98.4,Information & Communication
+Terengganu,08,2014,97.47,Information & Communication
+Terengganu,08,2015,99.16,Information & Communication
+Terengganu,08,2016,97.28,Information & Communication
+Terengganu,08,2017,97.08,Information & Communication
+Terengganu,08,2018,96.22,Information & Communication
+Terengganu,08,2019,96.7,Information & Communication
+Terengganu,08,2020,97.6,Information & Communication
+Terengganu,08,2021,97.51,Information & Communication
+Terengganu,08,2022,97.35,Information & Communication
+Terengganu,08,2023,95.1,Information & Communication
+Terengganu,08,2024,93.74,Information & Communication
+Terengganu,08,2025,90.06,Information & Communication
+Terengganu,09,2010,100.0,Recreation & Culture
+Terengganu,09,2011,101.01,Recreation & Culture
+Terengganu,09,2012,101.22,Recreation & Culture
+Terengganu,09,2013,101.19,Recreation & Culture
+Terengganu,09,2014,102.08,Recreation & Culture
+Terengganu,09,2015,102.24,Recreation & Culture
+Terengganu,09,2016,103.76,Recreation & Culture
+Terengganu,09,2017,106.23,Recreation & Culture
+Terengganu,09,2018,105.32,Recreation & Culture
+Terengganu,09,2019,106.27,Recreation & Culture
+Terengganu,09,2020,107.52,Recreation & Culture
+Terengganu,09,2021,108.06,Recreation & Culture
+Terengganu,09,2022,109.57,Recreation & Culture
+Terengganu,09,2023,110.53,Recreation & Culture
+Terengganu,09,2024,110.77,Recreation & Culture
+Terengganu,09,2025,111.92,Recreation & Culture
+Terengganu,10,2010,99.98,Education
+Terengganu,10,2011,101.07,Education
+Terengganu,10,2012,107.26,Education
+Terengganu,10,2013,112.78,Education
+Terengganu,10,2014,113.81,Education
+Terengganu,10,2015,117.17,Education
+Terengganu,10,2016,118.82,Education
+Terengganu,10,2017,118.8,Education
+Terengganu,10,2018,119.83,Education
+Terengganu,10,2019,125.13,Education
+Terengganu,10,2020,126.61,Education
+Terengganu,10,2021,128.09,Education
+Terengganu,10,2022,128.89,Education
+Terengganu,10,2023,129.25,Education
+Terengganu,10,2024,132.67,Education
+Terengganu,10,2025,128.42,Education
+Terengganu,11,2010,100.01,Restaurants & Accommodation
+Terengganu,11,2011,104.08,Restaurants & Accommodation
+Terengganu,11,2012,105.89,Restaurants & Accommodation
+Terengganu,11,2013,106.05,Restaurants & Accommodation
+Terengganu,11,2014,108.44,Restaurants & Accommodation
+Terengganu,11,2015,110.67,Restaurants & Accommodation
+Terengganu,11,2016,113.45,Restaurants & Accommodation
+Terengganu,11,2017,115.26,Restaurants & Accommodation
+Terengganu,11,2018,116.62,Restaurants & Accommodation
+Terengganu,11,2019,117.82,Restaurants & Accommodation
+Terengganu,11,2020,119.26,Restaurants & Accommodation
+Terengganu,11,2021,121.38,Restaurants & Accommodation
+Terengganu,11,2022,126.13,Restaurants & Accommodation
+Terengganu,11,2023,130.76,Restaurants & Accommodation
+Terengganu,11,2024,134.52,Restaurants & Accommodation
+Terengganu,11,2025,139.55,Restaurants & Accommodation
+Terengganu,12,2010,100.0,Insurance & Financial
+Terengganu,12,2011,99.8,Insurance & Financial
+Terengganu,12,2012,101.15,Insurance & Financial
+Terengganu,12,2013,107.33,Insurance & Financial
+Terengganu,12,2014,112.48,Insurance & Financial
+Terengganu,12,2015,120.55,Insurance & Financial
+Terengganu,12,2016,125.1,Insurance & Financial
+Terengganu,12,2017,125.8,Insurance & Financial
+Terengganu,12,2018,123.7,Insurance & Financial
+Terengganu,12,2019,122.2,Insurance & Financial
+Terengganu,12,2020,122.2,Insurance & Financial
+Terengganu,12,2021,122.2,Insurance & Financial
+Terengganu,12,2022,122.2,Insurance & Financial
+Terengganu,12,2023,122.2,Insurance & Financial
+Terengganu,12,2024,122.2,Insurance & Financial
+Terengganu,12,2025,123.4,Insurance & Financial
+Terengganu,13,2010,100.0,Personal Care & Misc
+Terengganu,13,2011,103.06,Personal Care & Misc
+Terengganu,13,2012,105.12,Personal Care & Misc
+Terengganu,13,2013,105.59,Personal Care & Misc
+Terengganu,13,2014,106.42,Personal Care & Misc
+Terengganu,13,2015,112.23,Personal Care & Misc
+Terengganu,13,2016,115.42,Personal Care & Misc
+Terengganu,13,2017,116.65,Personal Care & Misc
+Terengganu,13,2018,114.46,Personal Care & Misc
+Terengganu,13,2019,116.08,Personal Care & Misc
+Terengganu,13,2020,122.23,Personal Care & Misc
+Terengganu,13,2021,123.77,Personal Care & Misc
+Terengganu,13,2022,126.56,Personal Care & Misc
+Terengganu,13,2023,130.47,Personal Care & Misc
+Terengganu,13,2024,134.93,Personal Care & Misc
+Terengganu,13,2025,139.82,Personal Care & Misc
+Terengganu,overall,2010,99.99,Overall
+Terengganu,overall,2011,103.65,Overall
+Terengganu,overall,2012,104.93,Overall
+Terengganu,overall,2013,106.98,Overall
+Terengganu,overall,2014,109.81,Overall
+Terengganu,overall,2015,111.42,Overall
+Terengganu,overall,2016,113.03,Overall
+Terengganu,overall,2017,116.45,Overall
+Terengganu,overall,2018,116.96,Overall
+Terengganu,overall,2019,117.05,Overall
+Terengganu,overall,2020,115.55,Overall
+Terengganu,overall,2021,119.52,Overall
+Terengganu,overall,2022,123.17,Overall
+Terengganu,overall,2023,125.38,Overall
+Terengganu,overall,2024,127.27,Overall
+Terengganu,overall,2025,128.92,Overall
+W.P. Kuala Lumpur,01,2010,100.0,Food & Beverages
+W.P. Kuala Lumpur,01,2011,103.82,Food & Beverages
+W.P. Kuala Lumpur,01,2012,106.01,Food & Beverages
+W.P. Kuala Lumpur,01,2013,108.64,Food & Beverages
+W.P. Kuala Lumpur,01,2014,111.87,Food & Beverages
+W.P. Kuala Lumpur,01,2015,116.68,Food & Beverages
+W.P. Kuala Lumpur,01,2016,121.57,Food & Beverages
+W.P. Kuala Lumpur,01,2017,127.1,Food & Beverages
+W.P. Kuala Lumpur,01,2018,132.22,Food & Beverages
+W.P. Kuala Lumpur,01,2019,136.78,Food & Beverages
+W.P. Kuala Lumpur,01,2020,137.82,Food & Beverages
+W.P. Kuala Lumpur,01,2021,139.6,Food & Beverages
+W.P. Kuala Lumpur,01,2022,146.65,Food & Beverages
+W.P. Kuala Lumpur,01,2023,152.7,Food & Beverages
+W.P. Kuala Lumpur,01,2024,154.75,Food & Beverages
+W.P. Kuala Lumpur,01,2025,158.12,Food & Beverages
+W.P. Kuala Lumpur,02,2010,99.98,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2011,104.5,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2012,105.14,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2013,110.97,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2014,123.06,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2015,138.83,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2016,161.16,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2017,162.13,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2018,162.04,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2019,161.31,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2020,163.21,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2021,166.1,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2022,168.32,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2023,170.48,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2024,174.3,Alcohol & Tobacco
+W.P. Kuala Lumpur,02,2025,177.52,Alcohol & Tobacco
+W.P. Kuala Lumpur,03,2010,100.0,Clothing & Footwear
+W.P. Kuala Lumpur,03,2011,100.18,Clothing & Footwear
+W.P. Kuala Lumpur,03,2012,97.78,Clothing & Footwear
+W.P. Kuala Lumpur,03,2013,97.68,Clothing & Footwear
+W.P. Kuala Lumpur,03,2014,97.56,Clothing & Footwear
+W.P. Kuala Lumpur,03,2015,100.1,Clothing & Footwear
+W.P. Kuala Lumpur,03,2016,98.93,Clothing & Footwear
+W.P. Kuala Lumpur,03,2017,96.84,Clothing & Footwear
+W.P. Kuala Lumpur,03,2018,90.9,Clothing & Footwear
+W.P. Kuala Lumpur,03,2019,86.83,Clothing & Footwear
+W.P. Kuala Lumpur,03,2020,86.08,Clothing & Footwear
+W.P. Kuala Lumpur,03,2021,85.77,Clothing & Footwear
+W.P. Kuala Lumpur,03,2022,83.76,Clothing & Footwear
+W.P. Kuala Lumpur,03,2023,82.08,Clothing & Footwear
+W.P. Kuala Lumpur,03,2024,78.84,Clothing & Footwear
+W.P. Kuala Lumpur,03,2025,77.39,Clothing & Footwear
+W.P. Kuala Lumpur,04,2010,100.0,Housing & Utilities
+W.P. Kuala Lumpur,04,2011,101.46,Housing & Utilities
+W.P. Kuala Lumpur,04,2012,103.45,Housing & Utilities
+W.P. Kuala Lumpur,04,2013,105.31,Housing & Utilities
+W.P. Kuala Lumpur,04,2014,110.72,Housing & Utilities
+W.P. Kuala Lumpur,04,2015,114.46,Housing & Utilities
+W.P. Kuala Lumpur,04,2016,117.49,Housing & Utilities
+W.P. Kuala Lumpur,04,2017,120.58,Housing & Utilities
+W.P. Kuala Lumpur,04,2018,123.12,Housing & Utilities
+W.P. Kuala Lumpur,04,2019,125.74,Housing & Utilities
+W.P. Kuala Lumpur,04,2020,125.72,Housing & Utilities
+W.P. Kuala Lumpur,04,2021,127.94,Housing & Utilities
+W.P. Kuala Lumpur,04,2022,130.22,Housing & Utilities
+W.P. Kuala Lumpur,04,2023,133.3,Housing & Utilities
+W.P. Kuala Lumpur,04,2024,136.47,Housing & Utilities
+W.P. Kuala Lumpur,04,2025,138.78,Housing & Utilities
+W.P. Kuala Lumpur,05,2010,100.0,Furnishings & Household
+W.P. Kuala Lumpur,05,2011,100.15,Furnishings & Household
+W.P. Kuala Lumpur,05,2012,100.44,Furnishings & Household
+W.P. Kuala Lumpur,05,2013,101.76,Furnishings & Household
+W.P. Kuala Lumpur,05,2014,102.09,Furnishings & Household
+W.P. Kuala Lumpur,05,2015,105.99,Furnishings & Household
+W.P. Kuala Lumpur,05,2016,110.03,Furnishings & Household
+W.P. Kuala Lumpur,05,2017,112.85,Furnishings & Household
+W.P. Kuala Lumpur,05,2018,114.05,Furnishings & Household
+W.P. Kuala Lumpur,05,2019,117.49,Furnishings & Household
+W.P. Kuala Lumpur,05,2020,118.71,Furnishings & Household
+W.P. Kuala Lumpur,05,2021,120.81,Furnishings & Household
+W.P. Kuala Lumpur,05,2022,124.14,Furnishings & Household
+W.P. Kuala Lumpur,05,2023,127.11,Furnishings & Household
+W.P. Kuala Lumpur,05,2024,126.95,Furnishings & Household
+W.P. Kuala Lumpur,05,2025,126.99,Furnishings & Household
+W.P. Kuala Lumpur,06,2010,100.01,Health
+W.P. Kuala Lumpur,06,2011,102.36,Health
+W.P. Kuala Lumpur,06,2012,103.74,Health
+W.P. Kuala Lumpur,06,2013,105.18,Health
+W.P. Kuala Lumpur,06,2014,106.9,Health
+W.P. Kuala Lumpur,06,2015,113.48,Health
+W.P. Kuala Lumpur,06,2016,114.7,Health
+W.P. Kuala Lumpur,06,2017,116.84,Health
+W.P. Kuala Lumpur,06,2018,117.12,Health
+W.P. Kuala Lumpur,06,2019,115.77,Health
+W.P. Kuala Lumpur,06,2020,117.69,Health
+W.P. Kuala Lumpur,06,2021,118.18,Health
+W.P. Kuala Lumpur,06,2022,115.33,Health
+W.P. Kuala Lumpur,06,2023,113.79,Health
+W.P. Kuala Lumpur,06,2024,118.2,Health
+W.P. Kuala Lumpur,06,2025,117.68,Health
+W.P. Kuala Lumpur,07,2010,100.01,Transport
+W.P. Kuala Lumpur,07,2011,105.51,Transport
+W.P. Kuala Lumpur,07,2012,106.12,Transport
+W.P. Kuala Lumpur,07,2013,108.32,Transport
+W.P. Kuala Lumpur,07,2014,114.14,Transport
+W.P. Kuala Lumpur,07,2015,108.59,Transport
+W.P. Kuala Lumpur,07,2016,106.54,Transport
+W.P. Kuala Lumpur,07,2017,121.29,Transport
+W.P. Kuala Lumpur,07,2018,122.68,Transport
+W.P. Kuala Lumpur,07,2019,119.72,Transport
+W.P. Kuala Lumpur,07,2020,110.84,Transport
+W.P. Kuala Lumpur,07,2021,119.22,Transport
+W.P. Kuala Lumpur,07,2022,124.91,Transport
+W.P. Kuala Lumpur,07,2023,124.33,Transport
+W.P. Kuala Lumpur,07,2024,123.53,Transport
+W.P. Kuala Lumpur,07,2025,123.62,Transport
+W.P. Kuala Lumpur,08,2010,99.99,Information & Communication
+W.P. Kuala Lumpur,08,2011,99.14,Information & Communication
+W.P. Kuala Lumpur,08,2012,98.48,Information & Communication
+W.P. Kuala Lumpur,08,2013,96.8,Information & Communication
+W.P. Kuala Lumpur,08,2014,95.58,Information & Communication
+W.P. Kuala Lumpur,08,2015,96.37,Information & Communication
+W.P. Kuala Lumpur,08,2016,95.0,Information & Communication
+W.P. Kuala Lumpur,08,2017,94.24,Information & Communication
+W.P. Kuala Lumpur,08,2018,91.02,Information & Communication
+W.P. Kuala Lumpur,08,2019,91.38,Information & Communication
+W.P. Kuala Lumpur,08,2020,91.9,Information & Communication
+W.P. Kuala Lumpur,08,2021,91.9,Information & Communication
+W.P. Kuala Lumpur,08,2022,91.92,Information & Communication
+W.P. Kuala Lumpur,08,2023,86.8,Information & Communication
+W.P. Kuala Lumpur,08,2024,84.61,Information & Communication
+W.P. Kuala Lumpur,08,2025,80.18,Information & Communication
+W.P. Kuala Lumpur,09,2010,100.0,Recreation & Culture
+W.P. Kuala Lumpur,09,2011,100.92,Recreation & Culture
+W.P. Kuala Lumpur,09,2012,101.78,Recreation & Culture
+W.P. Kuala Lumpur,09,2013,101.22,Recreation & Culture
+W.P. Kuala Lumpur,09,2014,102.41,Recreation & Culture
+W.P. Kuala Lumpur,09,2015,104.9,Recreation & Culture
+W.P. Kuala Lumpur,09,2016,110.38,Recreation & Culture
+W.P. Kuala Lumpur,09,2017,111.76,Recreation & Culture
+W.P. Kuala Lumpur,09,2018,111.17,Recreation & Culture
+W.P. Kuala Lumpur,09,2019,111.48,Recreation & Culture
+W.P. Kuala Lumpur,09,2020,110.78,Recreation & Culture
+W.P. Kuala Lumpur,09,2021,112.05,Recreation & Culture
+W.P. Kuala Lumpur,09,2022,112.68,Recreation & Culture
+W.P. Kuala Lumpur,09,2023,115.55,Recreation & Culture
+W.P. Kuala Lumpur,09,2024,118.97,Recreation & Culture
+W.P. Kuala Lumpur,09,2025,122.42,Recreation & Culture
+W.P. Kuala Lumpur,10,2010,99.99,Education
+W.P. Kuala Lumpur,10,2011,104.18,Education
+W.P. Kuala Lumpur,10,2012,108.16,Education
+W.P. Kuala Lumpur,10,2013,109.18,Education
+W.P. Kuala Lumpur,10,2014,111.82,Education
+W.P. Kuala Lumpur,10,2015,116.48,Education
+W.P. Kuala Lumpur,10,2016,117.73,Education
+W.P. Kuala Lumpur,10,2017,119.13,Education
+W.P. Kuala Lumpur,10,2018,124.54,Education
+W.P. Kuala Lumpur,10,2019,126.32,Education
+W.P. Kuala Lumpur,10,2020,127.66,Education
+W.P. Kuala Lumpur,10,2021,127.89,Education
+W.P. Kuala Lumpur,10,2022,128.12,Education
+W.P. Kuala Lumpur,10,2023,130.5,Education
+W.P. Kuala Lumpur,10,2024,131.52,Education
+W.P. Kuala Lumpur,10,2025,133.75,Education
+W.P. Kuala Lumpur,11,2010,100.01,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2011,106.22,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2012,108.38,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2013,110.2,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2014,115.35,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2015,123.25,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2016,127.16,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2017,128.94,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2018,130.48,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2019,132.42,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2020,129.38,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2021,129.43,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2022,137.87,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2023,147.41,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2024,152.63,Restaurants & Accommodation
+W.P. Kuala Lumpur,11,2025,156.52,Restaurants & Accommodation
+W.P. Kuala Lumpur,12,2010,100.0,Insurance & Financial
+W.P. Kuala Lumpur,12,2011,100.0,Insurance & Financial
+W.P. Kuala Lumpur,12,2012,101.22,Insurance & Financial
+W.P. Kuala Lumpur,12,2013,101.85,Insurance & Financial
+W.P. Kuala Lumpur,12,2014,101.87,Insurance & Financial
+W.P. Kuala Lumpur,12,2015,103.93,Insurance & Financial
+W.P. Kuala Lumpur,12,2016,106.2,Insurance & Financial
+W.P. Kuala Lumpur,12,2017,106.2,Insurance & Financial
+W.P. Kuala Lumpur,12,2018,105.94,Insurance & Financial
+W.P. Kuala Lumpur,12,2019,105.5,Insurance & Financial
+W.P. Kuala Lumpur,12,2020,105.6,Insurance & Financial
+W.P. Kuala Lumpur,12,2021,105.6,Insurance & Financial
+W.P. Kuala Lumpur,12,2022,105.58,Insurance & Financial
+W.P. Kuala Lumpur,12,2023,105.3,Insurance & Financial
+W.P. Kuala Lumpur,12,2024,108.0,Insurance & Financial
+W.P. Kuala Lumpur,12,2025,112.6,Insurance & Financial
+W.P. Kuala Lumpur,13,2010,100.0,Personal Care & Misc
+W.P. Kuala Lumpur,13,2011,102.79,Personal Care & Misc
+W.P. Kuala Lumpur,13,2012,104.75,Personal Care & Misc
+W.P. Kuala Lumpur,13,2013,105.29,Personal Care & Misc
+W.P. Kuala Lumpur,13,2014,105.85,Personal Care & Misc
+W.P. Kuala Lumpur,13,2015,109.38,Personal Care & Misc
+W.P. Kuala Lumpur,13,2016,112.92,Personal Care & Misc
+W.P. Kuala Lumpur,13,2017,113.63,Personal Care & Misc
+W.P. Kuala Lumpur,13,2018,110.95,Personal Care & Misc
+W.P. Kuala Lumpur,13,2019,110.45,Personal Care & Misc
+W.P. Kuala Lumpur,13,2020,113.1,Personal Care & Misc
+W.P. Kuala Lumpur,13,2021,113.82,Personal Care & Misc
+W.P. Kuala Lumpur,13,2022,117.88,Personal Care & Misc
+W.P. Kuala Lumpur,13,2023,120.75,Personal Care & Misc
+W.P. Kuala Lumpur,13,2024,122.27,Personal Care & Misc
+W.P. Kuala Lumpur,13,2025,126.2,Personal Care & Misc
+W.P. Kuala Lumpur,overall,2010,100.01,Overall
+W.P. Kuala Lumpur,overall,2011,102.66,Overall
+W.P. Kuala Lumpur,overall,2012,104.12,Overall
+W.P. Kuala Lumpur,overall,2013,105.75,Overall
+W.P. Kuala Lumpur,overall,2014,109.34,Overall
+W.P. Kuala Lumpur,overall,2015,112.37,Overall
+W.P. Kuala Lumpur,overall,2016,115.49,Overall
+W.P. Kuala Lumpur,overall,2017,119.83,Overall
+W.P. Kuala Lumpur,overall,2018,121.49,Overall
+W.P. Kuala Lumpur,overall,2019,123.04,Overall
+W.P. Kuala Lumpur,overall,2020,122.3,Overall
+W.P. Kuala Lumpur,overall,2021,124.73,Overall
+W.P. Kuala Lumpur,overall,2022,128.48,Overall
+W.P. Kuala Lumpur,overall,2023,131.17,Overall
+W.P. Kuala Lumpur,overall,2024,132.95,Overall
+W.P. Kuala Lumpur,overall,2025,134.69,Overall
+W.P. Labuan,01,2010,99.99,Food & Beverages
+W.P. Labuan,01,2011,102.84,Food & Beverages
+W.P. Labuan,01,2012,108.22,Food & Beverages
+W.P. Labuan,01,2013,111.72,Food & Beverages
+W.P. Labuan,01,2014,112.87,Food & Beverages
+W.P. Labuan,01,2015,115.32,Food & Beverages
+W.P. Labuan,01,2016,116.29,Food & Beverages
+W.P. Labuan,01,2017,119.28,Food & Beverages
+W.P. Labuan,01,2018,120.84,Food & Beverages
+W.P. Labuan,01,2019,122.28,Food & Beverages
+W.P. Labuan,01,2020,123.16,Food & Beverages
+W.P. Labuan,01,2021,124.83,Food & Beverages
+W.P. Labuan,01,2022,129.15,Food & Beverages
+W.P. Labuan,01,2023,133.83,Food & Beverages
+W.P. Labuan,01,2024,135.71,Food & Beverages
+W.P. Labuan,01,2025,138.87,Food & Beverages
+W.P. Labuan,02,2010,100.0,Alcohol & Tobacco
+W.P. Labuan,02,2011,100.0,Alcohol & Tobacco
+W.P. Labuan,02,2012,100.0,Alcohol & Tobacco
+W.P. Labuan,02,2013,100.0,Alcohol & Tobacco
+W.P. Labuan,02,2014,100.0,Alcohol & Tobacco
+W.P. Labuan,02,2015,109.11,Alcohol & Tobacco
+W.P. Labuan,02,2016,123.77,Alcohol & Tobacco
+W.P. Labuan,02,2017,129.75,Alcohol & Tobacco
+W.P. Labuan,02,2018,130.02,Alcohol & Tobacco
+W.P. Labuan,02,2019,132.7,Alcohol & Tobacco
+W.P. Labuan,02,2020,132.7,Alcohol & Tobacco
+W.P. Labuan,02,2021,132.7,Alcohol & Tobacco
+W.P. Labuan,02,2022,132.7,Alcohol & Tobacco
+W.P. Labuan,02,2023,132.9,Alcohol & Tobacco
+W.P. Labuan,02,2024,133.3,Alcohol & Tobacco
+W.P. Labuan,02,2025,134.89,Alcohol & Tobacco
+W.P. Labuan,03,2010,99.99,Clothing & Footwear
+W.P. Labuan,03,2011,98.27,Clothing & Footwear
+W.P. Labuan,03,2012,97.12,Clothing & Footwear
+W.P. Labuan,03,2013,97.38,Clothing & Footwear
+W.P. Labuan,03,2014,97.24,Clothing & Footwear
+W.P. Labuan,03,2015,98.64,Clothing & Footwear
+W.P. Labuan,03,2016,99.17,Clothing & Footwear
+W.P. Labuan,03,2017,94.6,Clothing & Footwear
+W.P. Labuan,03,2018,92.48,Clothing & Footwear
+W.P. Labuan,03,2019,91.56,Clothing & Footwear
+W.P. Labuan,03,2020,89.4,Clothing & Footwear
+W.P. Labuan,03,2021,89.22,Clothing & Footwear
+W.P. Labuan,03,2022,88.93,Clothing & Footwear
+W.P. Labuan,03,2023,88.86,Clothing & Footwear
+W.P. Labuan,03,2024,87.0,Clothing & Footwear
+W.P. Labuan,03,2025,85.18,Clothing & Footwear
+W.P. Labuan,04,2010,99.99,Housing & Utilities
+W.P. Labuan,04,2011,104.89,Housing & Utilities
+W.P. Labuan,04,2012,108.93,Housing & Utilities
+W.P. Labuan,04,2013,112.17,Housing & Utilities
+W.P. Labuan,04,2014,119.18,Housing & Utilities
+W.P. Labuan,04,2015,123.15,Housing & Utilities
+W.P. Labuan,04,2016,125.34,Housing & Utilities
+W.P. Labuan,04,2017,125.05,Housing & Utilities
+W.P. Labuan,04,2018,123.55,Housing & Utilities
+W.P. Labuan,04,2019,123.77,Housing & Utilities
+W.P. Labuan,04,2020,120.47,Housing & Utilities
+W.P. Labuan,04,2021,118.65,Housing & Utilities
+W.P. Labuan,04,2022,120.02,Housing & Utilities
+W.P. Labuan,04,2023,121.82,Housing & Utilities
+W.P. Labuan,04,2024,122.78,Housing & Utilities
+W.P. Labuan,04,2025,123.61,Housing & Utilities
+W.P. Labuan,05,2010,100.0,Furnishings & Household
+W.P. Labuan,05,2011,101.67,Furnishings & Household
+W.P. Labuan,05,2012,105.49,Furnishings & Household
+W.P. Labuan,05,2013,108.69,Furnishings & Household
+W.P. Labuan,05,2014,108.9,Furnishings & Household
+W.P. Labuan,05,2015,108.92,Furnishings & Household
+W.P. Labuan,05,2016,107.83,Furnishings & Household
+W.P. Labuan,05,2017,105.57,Furnishings & Household
+W.P. Labuan,05,2018,105.89,Furnishings & Household
+W.P. Labuan,05,2019,107.54,Furnishings & Household
+W.P. Labuan,05,2020,107.34,Furnishings & Household
+W.P. Labuan,05,2021,106.98,Furnishings & Household
+W.P. Labuan,05,2022,107.71,Furnishings & Household
+W.P. Labuan,05,2023,109.18,Furnishings & Household
+W.P. Labuan,05,2024,105.6,Furnishings & Household
+W.P. Labuan,05,2025,103.06,Furnishings & Household
+W.P. Labuan,06,2010,99.97,Health
+W.P. Labuan,06,2011,101.1,Health
+W.P. Labuan,06,2012,98.52,Health
+W.P. Labuan,06,2013,98.14,Health
+W.P. Labuan,06,2014,105.97,Health
+W.P. Labuan,06,2015,109.22,Health
+W.P. Labuan,06,2016,114.84,Health
+W.P. Labuan,06,2017,123.55,Health
+W.P. Labuan,06,2018,126.85,Health
+W.P. Labuan,06,2019,128.3,Health
+W.P. Labuan,06,2020,130.02,Health
+W.P. Labuan,06,2021,130.45,Health
+W.P. Labuan,06,2022,131.65,Health
+W.P. Labuan,06,2023,136.88,Health
+W.P. Labuan,06,2024,139.43,Health
+W.P. Labuan,06,2025,137.78,Health
+W.P. Labuan,07,2010,100.0,Transport
+W.P. Labuan,07,2011,104.59,Transport
+W.P. Labuan,07,2012,105.12,Transport
+W.P. Labuan,07,2013,107.26,Transport
+W.P. Labuan,07,2014,113.01,Transport
+W.P. Labuan,07,2015,105.62,Transport
+W.P. Labuan,07,2016,98.18,Transport
+W.P. Labuan,07,2017,113.57,Transport
+W.P. Labuan,07,2018,116.04,Transport
+W.P. Labuan,07,2019,111.91,Transport
+W.P. Labuan,07,2020,97.37,Transport
+W.P. Labuan,07,2021,111.8,Transport
+W.P. Labuan,07,2022,120.27,Transport
+W.P. Labuan,07,2023,117.5,Transport
+W.P. Labuan,07,2024,116.24,Transport
+W.P. Labuan,07,2025,115.02,Transport
+W.P. Labuan,08,2010,100.0,Information & Communication
+W.P. Labuan,08,2011,100.0,Information & Communication
+W.P. Labuan,08,2012,100.0,Information & Communication
+W.P. Labuan,08,2013,100.0,Information & Communication
+W.P. Labuan,08,2014,100.0,Information & Communication
+W.P. Labuan,08,2015,103.45,Information & Communication
+W.P. Labuan,08,2016,101.84,Information & Communication
+W.P. Labuan,08,2017,101.21,Information & Communication
+W.P. Labuan,08,2018,100.23,Information & Communication
+W.P. Labuan,08,2019,99.62,Information & Communication
+W.P. Labuan,08,2020,100.3,Information & Communication
+W.P. Labuan,08,2021,100.3,Information & Communication
+W.P. Labuan,08,2022,99.7,Information & Communication
+W.P. Labuan,08,2023,97.19,Information & Communication
+W.P. Labuan,08,2024,95.65,Information & Communication
+W.P. Labuan,08,2025,91.67,Information & Communication
+W.P. Labuan,09,2010,100.0,Recreation & Culture
+W.P. Labuan,09,2011,105.44,Recreation & Culture
+W.P. Labuan,09,2012,110.07,Recreation & Culture
+W.P. Labuan,09,2013,110.66,Recreation & Culture
+W.P. Labuan,09,2014,114.65,Recreation & Culture
+W.P. Labuan,09,2015,115.27,Recreation & Culture
+W.P. Labuan,09,2016,117.48,Recreation & Culture
+W.P. Labuan,09,2017,118.61,Recreation & Culture
+W.P. Labuan,09,2018,117.71,Recreation & Culture
+W.P. Labuan,09,2019,118.17,Recreation & Culture
+W.P. Labuan,09,2020,118.19,Recreation & Culture
+W.P. Labuan,09,2021,121.59,Recreation & Culture
+W.P. Labuan,09,2022,121.94,Recreation & Culture
+W.P. Labuan,09,2023,122.06,Recreation & Culture
+W.P. Labuan,09,2024,124.6,Recreation & Culture
+W.P. Labuan,09,2025,124.6,Recreation & Culture
+W.P. Labuan,10,2010,100.0,Education
+W.P. Labuan,10,2011,101.58,Education
+W.P. Labuan,10,2012,105.64,Education
+W.P. Labuan,10,2013,119.11,Education
+W.P. Labuan,10,2014,122.37,Education
+W.P. Labuan,10,2015,126.2,Education
+W.P. Labuan,10,2016,126.3,Education
+W.P. Labuan,10,2017,126.3,Education
+W.P. Labuan,10,2018,129.4,Education
+W.P. Labuan,10,2019,130.0,Education
+W.P. Labuan,10,2020,130.2,Education
+W.P. Labuan,10,2021,130.2,Education
+W.P. Labuan,10,2022,130.2,Education
+W.P. Labuan,10,2023,132.42,Education
+W.P. Labuan,10,2024,133.2,Education
+W.P. Labuan,10,2025,140.26,Education
+W.P. Labuan,11,2010,99.99,Restaurants & Accommodation
+W.P. Labuan,11,2011,106.39,Restaurants & Accommodation
+W.P. Labuan,11,2012,107.84,Restaurants & Accommodation
+W.P. Labuan,11,2013,114.72,Restaurants & Accommodation
+W.P. Labuan,11,2014,125.31,Restaurants & Accommodation
+W.P. Labuan,11,2015,127.35,Restaurants & Accommodation
+W.P. Labuan,11,2016,127.6,Restaurants & Accommodation
+W.P. Labuan,11,2017,127.02,Restaurants & Accommodation
+W.P. Labuan,11,2018,127.9,Restaurants & Accommodation
+W.P. Labuan,11,2019,129.02,Restaurants & Accommodation
+W.P. Labuan,11,2020,126.41,Restaurants & Accommodation
+W.P. Labuan,11,2021,125.77,Restaurants & Accommodation
+W.P. Labuan,11,2022,128.61,Restaurants & Accommodation
+W.P. Labuan,11,2023,136.16,Restaurants & Accommodation
+W.P. Labuan,11,2024,145.33,Restaurants & Accommodation
+W.P. Labuan,11,2025,149.88,Restaurants & Accommodation
+W.P. Labuan,12,2010,100.0,Insurance & Financial
+W.P. Labuan,12,2011,99.7,Insurance & Financial
+W.P. Labuan,12,2012,100.16,Insurance & Financial
+W.P. Labuan,12,2013,100.7,Insurance & Financial
+W.P. Labuan,12,2014,101.37,Insurance & Financial
+W.P. Labuan,12,2015,104.46,Insurance & Financial
+W.P. Labuan,12,2016,105.5,Insurance & Financial
+W.P. Labuan,12,2017,105.5,Insurance & Financial
+W.P. Labuan,12,2018,105.5,Insurance & Financial
+W.P. Labuan,12,2019,105.5,Insurance & Financial
+W.P. Labuan,12,2020,105.5,Insurance & Financial
+W.P. Labuan,12,2021,105.5,Insurance & Financial
+W.P. Labuan,12,2022,105.5,Insurance & Financial
+W.P. Labuan,12,2023,105.5,Insurance & Financial
+W.P. Labuan,12,2024,105.5,Insurance & Financial
+W.P. Labuan,12,2025,109.18,Insurance & Financial
+W.P. Labuan,13,2010,100.01,Personal Care & Misc
+W.P. Labuan,13,2011,99.95,Personal Care & Misc
+W.P. Labuan,13,2012,100.27,Personal Care & Misc
+W.P. Labuan,13,2013,102.63,Personal Care & Misc
+W.P. Labuan,13,2014,103.65,Personal Care & Misc
+W.P. Labuan,13,2015,105.98,Personal Care & Misc
+W.P. Labuan,13,2016,105.73,Personal Care & Misc
+W.P. Labuan,13,2017,104.49,Personal Care & Misc
+W.P. Labuan,13,2018,105.98,Personal Care & Misc
+W.P. Labuan,13,2019,109.33,Personal Care & Misc
+W.P. Labuan,13,2020,111.83,Personal Care & Misc
+W.P. Labuan,13,2021,113.15,Personal Care & Misc
+W.P. Labuan,13,2022,113.5,Personal Care & Misc
+W.P. Labuan,13,2023,115.71,Personal Care & Misc
+W.P. Labuan,13,2024,118.83,Personal Care & Misc
+W.P. Labuan,13,2025,125.53,Personal Care & Misc
+W.P. Labuan,overall,2010,99.98,Overall
+W.P. Labuan,overall,2011,103.35,Overall
+W.P. Labuan,overall,2012,106.6,Overall
+W.P. Labuan,overall,2013,109.46,Overall
+W.P. Labuan,overall,2014,113.19,Overall
+W.P. Labuan,overall,2015,114.79,Overall
+W.P. Labuan,overall,2016,115.24,Overall
+W.P. Labuan,overall,2017,117.57,Overall
+W.P. Labuan,overall,2018,117.86,Overall
+W.P. Labuan,overall,2019,118.25,Overall
+W.P. Labuan,overall,2020,116.04,Overall
+W.P. Labuan,overall,2021,117.83,Overall
+W.P. Labuan,overall,2022,120.57,Overall
+W.P. Labuan,overall,2023,122.52,Overall
+W.P. Labuan,overall,2024,123.29,Overall
+W.P. Labuan,overall,2025,124.25,Overall
+W.P. Putrajaya,01,2010,100.0,Food & Beverages
+W.P. Putrajaya,01,2011,103.72,Food & Beverages
+W.P. Putrajaya,01,2012,106.1,Food & Beverages
+W.P. Putrajaya,01,2013,111.45,Food & Beverages
+W.P. Putrajaya,01,2014,117.03,Food & Beverages
+W.P. Putrajaya,01,2015,122.18,Food & Beverages
+W.P. Putrajaya,01,2016,127.85,Food & Beverages
+W.P. Putrajaya,01,2017,132.81,Food & Beverages
+W.P. Putrajaya,01,2018,133.92,Food & Beverages
+W.P. Putrajaya,01,2019,139.02,Food & Beverages
+W.P. Putrajaya,01,2020,143.09,Food & Beverages
+W.P. Putrajaya,01,2021,148.29,Food & Beverages
+W.P. Putrajaya,01,2022,159.71,Food & Beverages
+W.P. Putrajaya,01,2023,169.21,Food & Beverages
+W.P. Putrajaya,01,2024,173.28,Food & Beverages
+W.P. Putrajaya,01,2025,177.93,Food & Beverages
+W.P. Putrajaya,02,2010,99.95,Alcohol & Tobacco
+W.P. Putrajaya,02,2011,105.5,Alcohol & Tobacco
+W.P. Putrajaya,02,2012,105.87,Alcohol & Tobacco
+W.P. Putrajaya,02,2013,113.53,Alcohol & Tobacco
+W.P. Putrajaya,02,2014,129.74,Alcohol & Tobacco
+W.P. Putrajaya,02,2015,149.66,Alcohol & Tobacco
+W.P. Putrajaya,02,2016,179.4,Alcohol & Tobacco
+W.P. Putrajaya,02,2017,179.4,Alcohol & Tobacco
+W.P. Putrajaya,02,2018,179.68,Alcohol & Tobacco
+W.P. Putrajaya,02,2019,182.75,Alcohol & Tobacco
+W.P. Putrajaya,02,2020,183.32,Alcohol & Tobacco
+W.P. Putrajaya,02,2021,184.15,Alcohol & Tobacco
+W.P. Putrajaya,02,2022,185.72,Alcohol & Tobacco
+W.P. Putrajaya,02,2023,186.69,Alcohol & Tobacco
+W.P. Putrajaya,02,2024,187.3,Alcohol & Tobacco
+W.P. Putrajaya,02,2025,188.4,Alcohol & Tobacco
+W.P. Putrajaya,03,2010,100.0,Clothing & Footwear
+W.P. Putrajaya,03,2011,97.83,Clothing & Footwear
+W.P. Putrajaya,03,2012,93.82,Clothing & Footwear
+W.P. Putrajaya,03,2013,90.76,Clothing & Footwear
+W.P. Putrajaya,03,2014,89.21,Clothing & Footwear
+W.P. Putrajaya,03,2015,88.47,Clothing & Footwear
+W.P. Putrajaya,03,2016,90.78,Clothing & Footwear
+W.P. Putrajaya,03,2017,90.31,Clothing & Footwear
+W.P. Putrajaya,03,2018,88.09,Clothing & Footwear
+W.P. Putrajaya,03,2019,87.37,Clothing & Footwear
+W.P. Putrajaya,03,2020,86.31,Clothing & Footwear
+W.P. Putrajaya,03,2021,86.47,Clothing & Footwear
+W.P. Putrajaya,03,2022,87.29,Clothing & Footwear
+W.P. Putrajaya,03,2023,88.08,Clothing & Footwear
+W.P. Putrajaya,03,2024,89.0,Clothing & Footwear
+W.P. Putrajaya,03,2025,88.4,Clothing & Footwear
+W.P. Putrajaya,04,2010,99.98,Housing & Utilities
+W.P. Putrajaya,04,2011,102.92,Housing & Utilities
+W.P. Putrajaya,04,2012,104.94,Housing & Utilities
+W.P. Putrajaya,04,2013,105.68,Housing & Utilities
+W.P. Putrajaya,04,2014,108.38,Housing & Utilities
+W.P. Putrajaya,04,2015,110.88,Housing & Utilities
+W.P. Putrajaya,04,2016,112.46,Housing & Utilities
+W.P. Putrajaya,04,2017,113.16,Housing & Utilities
+W.P. Putrajaya,04,2018,114.98,Housing & Utilities
+W.P. Putrajaya,04,2019,115.75,Housing & Utilities
+W.P. Putrajaya,04,2020,114.68,Housing & Utilities
+W.P. Putrajaya,04,2021,120.48,Housing & Utilities
+W.P. Putrajaya,04,2022,130.47,Housing & Utilities
+W.P. Putrajaya,04,2023,136.94,Housing & Utilities
+W.P. Putrajaya,04,2024,138.07,Housing & Utilities
+W.P. Putrajaya,04,2025,137.72,Housing & Utilities
+W.P. Putrajaya,05,2010,99.99,Furnishings & Household
+W.P. Putrajaya,05,2011,101.16,Furnishings & Household
+W.P. Putrajaya,05,2012,106.52,Furnishings & Household
+W.P. Putrajaya,05,2013,108.09,Furnishings & Household
+W.P. Putrajaya,05,2014,108.63,Furnishings & Household
+W.P. Putrajaya,05,2015,115.92,Furnishings & Household
+W.P. Putrajaya,05,2016,122.95,Furnishings & Household
+W.P. Putrajaya,05,2017,124.01,Furnishings & Household
+W.P. Putrajaya,05,2018,123.67,Furnishings & Household
+W.P. Putrajaya,05,2019,125.6,Furnishings & Household
+W.P. Putrajaya,05,2020,122.3,Furnishings & Household
+W.P. Putrajaya,05,2021,129.92,Furnishings & Household
+W.P. Putrajaya,05,2022,133.55,Furnishings & Household
+W.P. Putrajaya,05,2023,136.89,Furnishings & Household
+W.P. Putrajaya,05,2024,137.54,Furnishings & Household
+W.P. Putrajaya,05,2025,134.66,Furnishings & Household
+W.P. Putrajaya,06,2010,99.99,Health
+W.P. Putrajaya,06,2011,101.0,Health
+W.P. Putrajaya,06,2012,104.27,Health
+W.P. Putrajaya,06,2013,104.22,Health
+W.P. Putrajaya,06,2014,104.5,Health
+W.P. Putrajaya,06,2015,109.08,Health
+W.P. Putrajaya,06,2016,107.21,Health
+W.P. Putrajaya,06,2017,111.28,Health
+W.P. Putrajaya,06,2018,109.48,Health
+W.P. Putrajaya,06,2019,109.09,Health
+W.P. Putrajaya,06,2020,108.92,Health
+W.P. Putrajaya,06,2021,109.68,Health
+W.P. Putrajaya,06,2022,111.29,Health
+W.P. Putrajaya,06,2023,113.37,Health
+W.P. Putrajaya,06,2024,117.19,Health
+W.P. Putrajaya,06,2025,120.96,Health
+W.P. Putrajaya,07,2010,100.01,Transport
+W.P. Putrajaya,07,2011,106.14,Transport
+W.P. Putrajaya,07,2012,106.78,Transport
+W.P. Putrajaya,07,2013,108.91,Transport
+W.P. Putrajaya,07,2014,115.03,Transport
+W.P. Putrajaya,07,2015,109.46,Transport
+W.P. Putrajaya,07,2016,104.95,Transport
+W.P. Putrajaya,07,2017,115.86,Transport
+W.P. Putrajaya,07,2018,117.61,Transport
+W.P. Putrajaya,07,2019,116.26,Transport
+W.P. Putrajaya,07,2020,108.32,Transport
+W.P. Putrajaya,07,2021,117.07,Transport
+W.P. Putrajaya,07,2022,132.73,Transport
+W.P. Putrajaya,07,2023,133.58,Transport
+W.P. Putrajaya,07,2024,135.92,Transport
+W.P. Putrajaya,07,2025,136.49,Transport
+W.P. Putrajaya,08,2010,100.01,Information & Communication
+W.P. Putrajaya,08,2011,99.02,Information & Communication
+W.P. Putrajaya,08,2012,98.28,Information & Communication
+W.P. Putrajaya,08,2013,97.6,Information & Communication
+W.P. Putrajaya,08,2014,96.42,Information & Communication
+W.P. Putrajaya,08,2015,99.0,Information & Communication
+W.P. Putrajaya,08,2016,99.5,Information & Communication
+W.P. Putrajaya,08,2017,99.5,Information & Communication
+W.P. Putrajaya,08,2018,96.88,Information & Communication
+W.P. Putrajaya,08,2019,96.6,Information & Communication
+W.P. Putrajaya,08,2020,96.6,Information & Communication
+W.P. Putrajaya,08,2021,96.3,Information & Communication
+W.P. Putrajaya,08,2022,96.03,Information & Communication
+W.P. Putrajaya,08,2023,90.62,Information & Communication
+W.P. Putrajaya,08,2024,88.62,Information & Communication
+W.P. Putrajaya,08,2025,85.0,Information & Communication
+W.P. Putrajaya,09,2010,100.0,Recreation & Culture
+W.P. Putrajaya,09,2011,100.12,Recreation & Culture
+W.P. Putrajaya,09,2012,101.55,Recreation & Culture
+W.P. Putrajaya,09,2013,100.91,Recreation & Culture
+W.P. Putrajaya,09,2014,102.62,Recreation & Culture
+W.P. Putrajaya,09,2015,103.45,Recreation & Culture
+W.P. Putrajaya,09,2016,106.48,Recreation & Culture
+W.P. Putrajaya,09,2017,108.59,Recreation & Culture
+W.P. Putrajaya,09,2018,106.98,Recreation & Culture
+W.P. Putrajaya,09,2019,106.31,Recreation & Culture
+W.P. Putrajaya,09,2020,106.77,Recreation & Culture
+W.P. Putrajaya,09,2021,106.91,Recreation & Culture
+W.P. Putrajaya,09,2022,107.49,Recreation & Culture
+W.P. Putrajaya,09,2023,108.65,Recreation & Culture
+W.P. Putrajaya,09,2024,112.31,Recreation & Culture
+W.P. Putrajaya,09,2025,114.92,Recreation & Culture
+W.P. Putrajaya,10,2010,99.97,Education
+W.P. Putrajaya,10,2011,101.92,Education
+W.P. Putrajaya,10,2012,103.62,Education
+W.P. Putrajaya,10,2013,104.31,Education
+W.P. Putrajaya,10,2014,107.65,Education
+W.P. Putrajaya,10,2015,115.72,Education
+W.P. Putrajaya,10,2016,116.97,Education
+W.P. Putrajaya,10,2017,118.98,Education
+W.P. Putrajaya,10,2018,119.0,Education
+W.P. Putrajaya,10,2019,125.79,Education
+W.P. Putrajaya,10,2020,121.59,Education
+W.P. Putrajaya,10,2021,126.7,Education
+W.P. Putrajaya,10,2022,129.42,Education
+W.P. Putrajaya,10,2023,130.5,Education
+W.P. Putrajaya,10,2024,130.5,Education
+W.P. Putrajaya,10,2025,131.64,Education
+W.P. Putrajaya,11,2010,99.99,Restaurants & Accommodation
+W.P. Putrajaya,11,2011,107.52,Restaurants & Accommodation
+W.P. Putrajaya,11,2012,112.2,Restaurants & Accommodation
+W.P. Putrajaya,11,2013,112.57,Restaurants & Accommodation
+W.P. Putrajaya,11,2014,112.95,Restaurants & Accommodation
+W.P. Putrajaya,11,2015,119.89,Restaurants & Accommodation
+W.P. Putrajaya,11,2016,125.22,Restaurants & Accommodation
+W.P. Putrajaya,11,2017,134.95,Restaurants & Accommodation
+W.P. Putrajaya,11,2018,132.78,Restaurants & Accommodation
+W.P. Putrajaya,11,2019,134.49,Restaurants & Accommodation
+W.P. Putrajaya,11,2020,138.41,Restaurants & Accommodation
+W.P. Putrajaya,11,2021,138.99,Restaurants & Accommodation
+W.P. Putrajaya,11,2022,164.6,Restaurants & Accommodation
+W.P. Putrajaya,11,2023,173.62,Restaurants & Accommodation
+W.P. Putrajaya,11,2024,175.28,Restaurants & Accommodation
+W.P. Putrajaya,11,2025,172.88,Restaurants & Accommodation
+W.P. Putrajaya,12,2010,100.0,Insurance & Financial
+W.P. Putrajaya,12,2011,99.83,Insurance & Financial
+W.P. Putrajaya,12,2012,101.82,Insurance & Financial
+W.P. Putrajaya,12,2013,102.7,Insurance & Financial
+W.P. Putrajaya,12,2014,101.99,Insurance & Financial
+W.P. Putrajaya,12,2015,103.56,Insurance & Financial
+W.P. Putrajaya,12,2016,104.3,Insurance & Financial
+W.P. Putrajaya,12,2017,104.3,Insurance & Financial
+W.P. Putrajaya,12,2018,101.21,Insurance & Financial
+W.P. Putrajaya,12,2019,103.6,Insurance & Financial
+W.P. Putrajaya,12,2020,108.42,Insurance & Financial
+W.P. Putrajaya,12,2021,109.1,Insurance & Financial
+W.P. Putrajaya,12,2022,109.1,Insurance & Financial
+W.P. Putrajaya,12,2023,109.56,Insurance & Financial
+W.P. Putrajaya,12,2024,109.6,Insurance & Financial
+W.P. Putrajaya,12,2025,114.7,Insurance & Financial
+W.P. Putrajaya,13,2010,100.0,Personal Care & Misc
+W.P. Putrajaya,13,2011,101.69,Personal Care & Misc
+W.P. Putrajaya,13,2012,103.14,Personal Care & Misc
+W.P. Putrajaya,13,2013,105.06,Personal Care & Misc
+W.P. Putrajaya,13,2014,105.0,Personal Care & Misc
+W.P. Putrajaya,13,2015,107.19,Personal Care & Misc
+W.P. Putrajaya,13,2016,109.8,Personal Care & Misc
+W.P. Putrajaya,13,2017,110.89,Personal Care & Misc
+W.P. Putrajaya,13,2018,106.08,Personal Care & Misc
+W.P. Putrajaya,13,2019,107.45,Personal Care & Misc
+W.P. Putrajaya,13,2020,115.99,Personal Care & Misc
+W.P. Putrajaya,13,2021,117.01,Personal Care & Misc
+W.P. Putrajaya,13,2022,121.27,Personal Care & Misc
+W.P. Putrajaya,13,2023,122.96,Personal Care & Misc
+W.P. Putrajaya,13,2024,127.64,Personal Care & Misc
+W.P. Putrajaya,13,2025,133.85,Personal Care & Misc
+W.P. Putrajaya,overall,2010,100.01,Overall
+W.P. Putrajaya,overall,2011,103.32,Overall
+W.P. Putrajaya,overall,2012,105.06,Overall
+W.P. Putrajaya,overall,2013,107.02,Overall
+W.P. Putrajaya,overall,2014,110.55,Overall
+W.P. Putrajaya,overall,2015,112.81,Overall
+W.P. Putrajaya,overall,2016,115.45,Overall
+W.P. Putrajaya,overall,2017,118.71,Overall
+W.P. Putrajaya,overall,2018,118.99,Overall
+W.P. Putrajaya,overall,2019,120.32,Overall
+W.P. Putrajaya,overall,2020,120.04,Overall
+W.P. Putrajaya,overall,2021,124.73,Overall
+W.P. Putrajaya,overall,2022,133.82,Overall
+W.P. Putrajaya,overall,2023,138.28,Overall
+W.P. Putrajaya,overall,2024,140.27,Overall
+W.P. Putrajaya,overall,2025,141.29,Overall
