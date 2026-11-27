@@ -2,7 +2,7 @@
 
 **Who got richer, who fell behind, what is squeezing the B40, and where a fintech should look first. Built on official DOSM data.**
 
-[![ci](https://github.com/zeeqy/my-household-spending/actions/workflows/ci.yml/badge.svg)](https://github.com/zeeqy/my-household-spending/actions) · **Live dashboard:** _deploying to Streamlit Community Cloud. Link goes here_ · Power BI report: _screenshots coming (built from [`powerbi/BUILD_GUIDE.md`](powerbi/BUILD_GUIDE.md))_
+[![ci](https://github.com/zeeqy/my-household-spending/actions/workflows/ci.yml/badge.svg)](https://github.com/zeeqy/my-household-spending/actions) · **Live dashboard:** [my-household-spending.streamlit.app](https://my-household-spending.streamlit.app) · Power BI report: _screenshots coming (built from [`powerbi/BUILD_GUIDE.md`](powerbi/BUILD_GUIDE.md))_
 
 ![Streamlit dashboard, fintech opportunity tab](docs/app_q4.jpg)
 
